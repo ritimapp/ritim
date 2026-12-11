@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Ritim · Grup gezisi daveti</title>
+<!--
+  Ritim grup gezisi davet sayfası. Adresi: https://ritimapp.github.io/ritim/g/#1<kod>
+  Davet kodu adresin "#" işaretinden sonraki parçasındadır; tarayıcılar o parçayı sunucuya göndermez. Bu sayfa hiçbir
+  yere istek atmaz, dış dosya yüklemez, çerez ya da yerel kayıt kullanmaz: kodu yalnızca "Ritim'de aç" düğmesine ve
+  panoya koyar.
+-->
+<style>
+  :root {
+    --bg: #f7f6f2; --surface: #ffffff; --ink: #1d2126; --ink-2: #4b535d; --line: #e2dfd7;
+    --accent: #1d6b58; --accent-ink: #ffffff; --accent-soft: #e5f1ec; --warn-soft: #fbf3df; --warn-line: #e8d6a6;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111417; --surface: #181c21; --ink: #e7ebf0; --ink-2: #a7b0bb; --line: #2b3139;
+      --accent: #63c5a8; --accent-ink: #0d1512; --accent-soft: #15302a; --warn-soft: #2b2617; --warn-line: #4d4224;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    display: flex; align-items: center; justify-content: center; padding: 20px 16px;
+  }
+  main {
+    width: 100%; max-width: 27rem; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 20px; padding: 26px 22px 22px;
+  }
+  .brand { font-weight: 700; letter-spacing: .02em; color: var(--accent); font-size: 15px; margin: 0 0 6px; }
+  h1 { font-size: 24px; line-height: 1.25; margin: 0 0 10px; }
+  p { margin: 0 0 14px; color: var(--ink-2); }
+  .btn {
+    display: block; width: 100%; text-align: center; text-decoration: none; cursor: pointer;
+    font: inherit; font-weight: 700; padding: 14px 16px; border-radius: 14px; margin: 0 0 10px;
+    border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink);
+  }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  ol { margin: 0 0 14px; padding-left: 22px; color: var(--ink-2); }
+  ol li { margin: 0 0 4px; }
+  .code {
+    font: 15px/1.4 ui-monospace, "Cascadia Mono", Consolas, monospace; word-break: break-all;
+    background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; margin: 0 0 14px; color: var(--ink);
+  }
+  .note { background: var(--warn-soft); border: 1px solid var(--warn-line); border-radius: 12px; padding: 10px 12px; font-size: 15px; }
+  .small { font-size: 14px; margin: 14px 0 0; }
+  .langs { display: flex; gap: 6px; justify-content: flex-end; margin: 0 0 8px; }
+  .langs button {
+    font: inherit; font-size: 14px; font-weight: 600; padding: 3px 11px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: transparent; color: var(--ink-2);
+  }
+  .langs button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="langs">
+    <button type="button" data-set="tr" aria-pressed="true">Türkçe</button>
+    <button type="button" data-set="en" aria-pressed="false">English</button>
+  </div>
+  <p class="brand">Ritim</p>
+
+  <div id="ok" hidden>
+    <h1 data-tr="Bir grup gezisine davet edildin" data-en="You are invited to a group trip">Bir grup gezisine davet edildin</h1>
+    <p data-tr="Geziye katılınca gezideki herkes birbirini haritada görür. Konumun yalnızca gezi boyunca ve yalnızca gezideki kişilerle paylaşılır; katılmadan önce Ritim sana sorar."
+       data-en="When you join, everyone in the trip sees each other on the map. Your location is shared only during the trip and only with its members; Ritim asks you before you join.">Geziye katılınca gezideki herkes birbirini haritada görür. Konumun yalnızca gezi boyunca ve yalnızca gezideki kişilerle paylaşılır; katılmadan önce Ritim sana sorar.</p>
+    <a class="btn" id="open" href="#" data-tr="Ritim'de aç" data-en="Open in Ritim">Ritim'de aç</a>
+    <button class="btn ghost" id="copy" type="button" data-tr="Davet bağlantısını kopyala" data-en="Copy the invite link">Davet bağlantısını kopyala</button>
+    <p id="copied" class="note" role="status" hidden data-tr="Kopyalandı. Ritim'de yapıştırabilirsin." data-en="Copied. You can paste it in Ritim.">Kopyalandı. Ritim'de yapıştırabilirsin.</p>
+    <p data-tr="Düğme Ritim'i açmazsa:" data-en="If the button does not open Ritim:">Düğme Ritim'i açmazsa:</p>
+    <ol>
+      <li data-tr="Davet bağlantısını kopyala." data-en="Copy the invite link.">Davet bağlantısını kopyala.</li>
+      <li data-tr="Ritim'i aç, Harita sekmesine geç." data-en="Open Ritim and go to the Map tab.">Ritim'i aç, Harita sekmesine geç.</li>
+      <li data-tr="“Bağlantıyla katıl”a dokun, sonra “Yapıştır”." data-en="Tap “Join with a link”, then “Paste”.">“Bağlantıyla katıl”a dokun, sonra “Yapıştır”.</li>
+    </ol>
+    <p class="code" id="code"></p>
+    <p id="notandroid" class="note" hidden data-tr="Grup gezisi şimdilik yalnızca Android telefondaki Ritim'de çalışır. Bu bağlantıyı Android telefonunda aç."
+       data-en="Group trips currently work only in Ritim on an Android phone. Open this link on your Android phone.">Grup gezisi şimdilik yalnızca Android telefondaki Ritim'de çalışır. Bu bağlantıyı Android telefonunda aç.</p>
+  </div>
+
+  <div id="bad" hidden>
+    <h1 data-tr="Bu davet bağlantısı eksik" data-en="This invite link is incomplete">Bu davet bağlantısı eksik</h1>
+    <p data-tr="Bağlantının sonundaki kod görünmüyor ya da bozulmuş. Geziyi kuran kişiden bağlantıyı yeniden göndermesini iste."
+       data-en="The code at the end of the link is missing or damaged. Ask the person who set up the trip to send the link again.">Bağlantının sonundaki kod görünmüyor ya da bozulmuş. Geziyi kuran kişiden bağlantıyı yeniden göndermesini iste.</p>
+  </div>
+
+  <p class="small" data-tr="Bu sayfa davet kodunu hiçbir yere göndermez; kod yalnızca senin telefonunda kalır."
+     data-en="This page does not send the invite code anywhere; the code stays on your phone.">Bu sayfa davet kodunu hiçbir yere göndermez; kod yalnızca senin telefonunda kalır.</p>
+</main>
+<script>
+(function () {
+  'use strict';
+  var PACKAGE = 'com.ritim.kadran';
+  var code = (location.hash || '').replace(/^#/, '');
+  var valid = /^1[A-Za-z0-9_-]{22}$/.test(code);              // sürüm rakamı + 22 base64url harf; başka hiçbir şey kabul edilmez
+  var link = 'https://ritimapp.github.io/ritim/g/#' + code;
+
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    var nodes = document.querySelectorAll('[data-tr]');
+    for (var i = 0; i < nodes.length; i++) nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
+    var buttons = document.querySelectorAll('.langs button');
+    for (var j = 0; j < buttons.length; j++) buttons[j].setAttribute('aria-pressed', String(buttons[j].getAttribute('data-set') === lang));
+    document.title = lang === 'tr' ? 'Ritim · Grup gezisi daveti' : 'Ritim · Group trip invite';
+  }
+  var langButtons = document.querySelectorAll('.langs button');
+  for (var k = 0; k < langButtons.length; k++) langButtons[k].addEventListener('click', function () { setLang(this.getAttribute('data-set')); });
+  setLang(/^tr\b/i.test(navigator.language || '') ? 'tr' : 'en');
+
+  if (!valid) { document.getElementById('bad').hidden = false; return; }
+  document.getElementById('ok').hidden = false;
+  document.getElementById('code').textContent = link;
+
+  var android = /Android/i.test(navigator.userAgent || '');
+  var open = document.getElementById('open');
+  if (android) {
+    // Android: uygulama yüklüyse Ritim açılır; yüklü değilse tarayıcı mağaza sayfasını gösterir.
+    open.setAttribute('href', 'intent://grup/' + code + '#Intent;scheme=ritim;package=' + PACKAGE + ';end');
+  } else {
+    open.hidden = true;
+    document.getElementById('notandroid').hidden = false;
+  }
+
+  document.getElementById('copy').addEventListener('click', function () {
+    var done = function () { document.getElementById('copied').hidden = false; };
+    var fallback = function () {
+      var box = document.createElement('textarea');
+      box.value = link; box.setAttribute('readonly', ''); box.style.position = 'fixed'; box.style.opacity = '0';
+      document.body.appendChild(box); box.select();
+      try { if (document.execCommand('copy')) done(); } catch (e) { }
+      document.body.removeChild(box);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(done, fallback);
+    else fallback();
+  });
+})();
+</script>
+</body>
+</html>
