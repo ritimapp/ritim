@@ -46,7 +46,7 @@
   }
   .btn.ghost { background: transparent; color: var(--accent); }
   .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-  ol { margin: 0 0 14px; padding-left: 22px; color: var(--ink-2); }
+  ol { margin: 0 0 14px; padding-inline-start: 22px; color: var(--ink-2); }
   ol li { margin: 0 0 4px; }
   .code {
     font: 15px/1.4 ui-monospace, "Cascadia Mono", Consolas, monospace; word-break: break-all;
@@ -54,51 +54,125 @@
   }
   .note { background: var(--warn-soft); border: 1px solid var(--warn-line); border-radius: 12px; padding: 10px 12px; font-size: 15px; }
   .small { font-size: 14px; margin: 14px 0 0; }
-  .langs { display: flex; gap: 6px; justify-content: flex-end; margin: 0 0 8px; }
-  .langs button {
-    font: inherit; font-size: 14px; font-weight: 600; padding: 3px 11px; border-radius: 999px; cursor: pointer;
-    border: 1px solid var(--line); background: transparent; color: var(--ink-2);
+  .langs { display: flex; justify-content: flex-end; margin: 0 0 8px; }
+  .langs select {
+    font: inherit; font-size: 14px; font-weight: 600; padding: 3px 10px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
   }
-  .langs button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .langs select:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
   [hidden] { display: none !important; }
 </style>
 </head>
 <body>
 <main>
   <div class="langs">
-    <button type="button" data-set="tr" aria-pressed="true">Türkçe</button>
-    <button type="button" data-set="en" aria-pressed="false">English</button>
+    <select id="lang" aria-label="Dil">
+      <option value="tr" lang="tr">Türkçe</option>
+      <option value="en" lang="en">English</option>
+      <option value="de" lang="de">Deutsch</option>
+      <option value="es" lang="es">Español</option>
+      <option value="fr" lang="fr">Français</option>
+      <option value="it" lang="it">Italiano</option>
+      <option value="pt" lang="pt">Português</option>
+      <option value="ru" lang="ru">Русский</option>
+      <option value="ar" lang="ar">العربية</option>
+      <option value="hi" lang="hi">हिन्दी</option>
+      <option value="id" lang="id">Bahasa Indonesia</option>
+      <option value="ja" lang="ja">日本語</option>
+      <option value="ko" lang="ko">한국어</option>
+      <option value="zh" lang="zh-CN">简体中文</option>
+    </select>
   </div>
-  <p class="brand">Ritim Aile</p>
+  <p class="brand" data-tr="Ritim Aile" data-en="Ritim Family" data-ar="Ritim Family" data-de="Ritim Family" data-es="Ritim Family" data-fr="Ritim Family" data-hi="Ritim Family" data-id="Ritim Family" data-it="Ritim Family" data-ja="Ritim Family" data-ko="Ritim Family" data-pt="Ritim Family" data-ru="Ritim Family" data-zh="Ritim Family">Ritim Aile</p>
 
   <div id="ok" hidden>
-    <h1 id="title" data-tr="Bir aileye davet edildin" data-en="You are invited to a family">Bir aileye davet edildin</h1>
+    <h1 id="title" data-tr="Bir aileye davet edildin" data-en="You are invited to a family" data-ar="تمت دعوتك للانضمام إلى عائلة" data-de="Du wurdest zu einer Familie eingeladen" data-es="Te han invitado a una familia" data-fr="On vous invite à rejoindre une famille" data-hi="आपको एक परिवार से जुड़ने का आमंत्रण मिला है" data-id="Anda diundang ke sebuah keluarga" data-it="Hai ricevuto un invito a unirti a una famiglia" data-ja="家族に招待されました" data-ko="가족에 초대되었습니다" data-pt="Você recebeu um convite para entrar em uma família" data-ru="Вас пригласили в семью" data-zh="你受邀加入一个家庭">Bir aileye davet edildin</h1>
     <p id="child" hidden data-tr="Bu davet bir çocuğun telefonu içindir. Kurulumu ebeveyn yapar: telefonun konumu, pil düzeyi ve son 30 günün rotası yalnızca ailedeki ebeveynlere gösterilir. Paylaşım gizli değildir; telefonda kalıcı bir bildirim görünür. Onaydan önce Ritim Aile hepsini ekranda yazar."
-       data-en="This invite is for a child's phone. A parent does the setup: the phone's location, battery level and the route of the last 30 days are shown only to the parents in the family. Sharing is not hidden; a permanent notification stays on the phone. Ritim Family shows all of this on screen before you approve.">Bu davet bir çocuğun telefonu içindir. Kurulumu ebeveyn yapar: telefonun konumu, pil düzeyi ve son 30 günün rotası yalnızca ailedeki ebeveynlere gösterilir. Paylaşım gizli değildir; telefonda kalıcı bir bildirim görünür. Onaydan önce Ritim Aile hepsini ekranda yazar.</p>
+       data-en="This invite is for a child's phone. A parent does the setup: the phone's location, battery level and the route of the last 30 days are shown only to the parents in the family. Sharing is not hidden; a permanent notification stays on the phone. Ritim Family shows all of this on screen before you approve."
+       data-ar="هذه الدعوة لهاتف طفل. يتولّى أحد الوالدين الإعداد: يُعرض موقع الهاتف ومستوى بطاريته ومساره في آخر 30 يومًا على الوالدين في العائلة فقط. المشاركة ليست مخفية؛ إذ يظهر على الهاتف إشعار ثابت. وقبل الموافقة يعرض Ritim Family كل ذلك على الشاشة."
+       data-de="Diese Einladung ist für das Telefon eines Kindes. Die Einrichtung übernimmt ein Elternteil: Der Standort des Telefons, sein Akkustand und seine Route der letzten 30 Tage werden nur den Eltern in der Familie angezeigt. Das Teilen ist nicht versteckt; auf dem Telefon ist eine dauerhafte Benachrichtigung zu sehen. Vor der Bestätigung zeigt Ritim Family all das auf dem Bildschirm an."
+       data-es="Esta invitación es para el teléfono de un hijo. La configuración la hace el padre o la madre: la ubicación del teléfono, su nivel de batería y la ruta de los últimos 30 días solo se muestran a los padres de la familia. El uso compartido no está oculto: en el teléfono se ve una notificación permanente. Antes de la aprobación, Ritim Family muestra todo esto en pantalla."
+       data-fr="Cette invitation est destinée au téléphone d’un enfant. C’est un parent qui effectue la configuration : la position du téléphone, son niveau de batterie et ses trajets des 30 derniers jours sont montrés uniquement aux parents de la famille. Le partage n’est pas caché ; une notification permanente est visible sur le téléphone. Avant l’approbation, Ritim Family affiche tout cela à l’écran."
+       data-hi="यह आमंत्रण किसी बच्चे के फ़ोन के लिए है। सेटअप अभिभावक करते हैं: फ़ोन की जगह, बैटरी का स्तर और पिछले 30 दिनों का रास्ता केवल परिवार के अभिभावकों को दिखाया जाता है। साझाकरण छिपा नहीं होता; फ़ोन पर एक स्थायी सूचना दिखती है। स्वीकृति से पहले Ritim Family यह सब स्क्रीन पर दिखाता है।"
+       data-id="Undangan ini untuk ponsel anak. Penyiapan dilakukan oleh orang tua: lokasi, tingkat baterai, dan rute 30 hari terakhir ponsel tersebut hanya ditampilkan kepada orang tua dalam keluarga ini. Berbagi lokasi tidak disembunyikan; notifikasi permanen terlihat di ponsel tersebut. Sebelum persetujuan, Ritim Family menampilkan semua ini di layar."
+       data-it="Questo invito è per il telefono di un figlio. La configurazione la fa un genitore: la posizione del telefono, il livello della batteria e il percorso degli ultimi 30 giorni vengono mostrati solo ai genitori della famiglia. La condivisione non è nascosta; sul telefono è visibile una notifica permanente. Prima dell’approvazione, Ritim Family mostra tutto questo sullo schermo."
+       data-ja="この招待はお子さまのスマートフォン用です。セットアップは保護者が行います。そのスマートフォンの位置情報、バッテリー残量、過去30日間のルートは、この家族の保護者にだけ表示されます。共有は隠れて行われません。スマートフォンには常駐通知が表示されます。同意の前に、Ritim Family がこれらすべてを画面に表示します。"
+       data-ko="이 초대는 자녀의 휴대전화용입니다. 설정은 보호자가 합니다. 휴대전화의 위치, 배터리 잔량, 최근 30일간의 경로는 가족의 보호자들에게만 표시됩니다. 공유는 숨겨지지 않으며, 휴대전화에 고정 알림이 표시됩니다. 동의하기 전에 Ritim Family가 이 모든 내용을 화면에 보여 줍니다."
+       data-pt="Este convite é para o celular de uma criança. A configuração é feita pelo pai ou pela mãe: a localização do celular, o nível de bateria e o trajeto dos últimos 30 dias são mostrados somente aos pais da família. O compartilhamento não é oculto: uma notificação permanente fica visível no celular. O Ritim Family mostra tudo isso na tela antes da autorização."
+       data-ru="Это приглашение для телефона ребёнка. Настройку выполняет родитель: местоположение телефона, уровень заряда батареи и маршрут за последние 30 дней показываются только родителям этой семьи. Передача не скрыта: на телефоне отображается постоянное уведомление. Перед подтверждением Ritim Family показывает всё это на экране."
+       data-zh="此邀请用于孩子的手机。设置由家长完成：这部手机的位置、电池电量和最近30天的路线只会显示给这个家庭中的家长。共享不是隐藏的；这部手机上会显示一条常驻通知。同意之前，Ritim Family 会在屏幕上写明以上所有内容。">Bu davet bir çocuğun telefonu içindir. Kurulumu ebeveyn yapar: telefonun konumu, pil düzeyi ve son 30 günün rotası yalnızca ailedeki ebeveynlere gösterilir. Paylaşım gizli değildir; telefonda kalıcı bir bildirim görünür. Onaydan önce Ritim Aile hepsini ekranda yazar.</p>
     <p id="parent" hidden data-tr="Bu davet ikinci ebeveyn içindir. Katılınca ailedeki çocukları haritada görürsün; kendi konumun kimseyle paylaşılmaz."
-       data-en="This invite is for the second parent. After you join you see the children of the family on the map; your own location is not shared with anyone.">Bu davet ikinci ebeveyn içindir. Katılınca ailedeki çocukları haritada görürsün; kendi konumun kimseyle paylaşılmaz.</p>
-    <a class="btn" id="open" href="#" data-tr="Ritim Aile'de aç" data-en="Open in Ritim Family">Ritim Aile'de aç</a>
-    <button class="btn ghost" id="copy" type="button" data-tr="Davet bağlantısını kopyala" data-en="Copy the invite link">Davet bağlantısını kopyala</button>
-    <p id="copied" class="note" role="status" hidden data-tr="Kopyalandı. Ritim Aile'de yapıştırabilirsin." data-en="Copied. You can paste it in Ritim Family.">Kopyalandı. Ritim Aile'de yapıştırabilirsin.</p>
-    <p data-tr="Düğme Ritim Aile'yi açmazsa:" data-en="If the button does not open Ritim Family:">Düğme Ritim Aile'yi açmazsa:</p>
+       data-en="This invite is for the second parent. After you join you see the children of the family on the map; your own location is not shared with anyone."
+       data-ar="هذه الدعوة للوالد الثاني. عندما تنضم سترى أطفال العائلة على الخريطة؛ ولا يُشارَك موقعك أنت مع أي أحد."
+       data-de="Diese Einladung ist für das zweite Elternteil. Wenn du beitrittst, siehst du die Kinder der Familie auf der Karte; dein eigener Standort wird mit niemandem geteilt."
+       data-es="Esta invitación es para el otro padre o madre. Al unirte, verás a los hijos de la familia en el mapa; tu propia ubicación no se comparte con nadie."
+       data-fr="Cette invitation est destinée au deuxième parent. Après avoir rejoint la famille, vous verrez ses enfants sur la carte ; votre propre position n’est partagée avec personne."
+       data-hi="यह आमंत्रण दूसरे अभिभावक के लिए है। जुड़ने के बाद आप परिवार के बच्चों को नक्शे पर देखेंगे; आपकी अपनी जगह किसी के साथ साझा नहीं होती।"
+       data-id="Undangan ini untuk orang tua kedua. Setelah bergabung, Anda akan melihat anak-anak dalam keluarga ini di peta; lokasi Anda sendiri tidak dibagikan kepada siapa pun."
+       data-it="Questo invito è per il secondo genitore. Quando ti unisci, vedrai sulla mappa i figli della famiglia; la tua posizione non viene condivisa con nessuno."
+       data-ja="この招待は2人目の保護者用です。参加すると、この家族のお子さまが地図に表示されます。あなた自身の位置情報は誰とも共有されません。"
+       data-ko="이 초대는 두 번째 보호자용입니다. 참여하면 가족의 자녀들을 지도에서 볼 수 있습니다. 내 위치는 누구와도 공유되지 않습니다."
+       data-pt="Este convite é para o segundo pai ou mãe. Ao entrar, você vê as crianças da família no mapa; sua própria localização não é compartilhada com ninguém."
+       data-ru="Это приглашение для второго родителя. Присоединившись, вы будете видеть детей этой семьи на карте; ваше собственное местоположение никому не передаётся."
+       data-zh="此邀请面向第二位家长。加入后，你会在地图上看到这个家庭的孩子；你自己的位置不会与任何人共享。">Bu davet ikinci ebeveyn içindir. Katılınca ailedeki çocukları haritada görürsün; kendi konumun kimseyle paylaşılmaz.</p>
+    <a class="btn" id="open" href="#" data-tr="Ritim Aile'de aç" data-en="Open in Ritim Family" data-ar="فتح في Ritim Family" data-de="In Ritim Family öffnen" data-es="Abrir en Ritim Family" data-fr="Ouvrir dans Ritim Family" data-hi="Ritim Family में खोलें" data-id="Buka di Ritim Family" data-it="Apri in Ritim Family" data-ja="Ritim Family で開く" data-ko="Ritim Family에서 열기" data-pt="Abrir no Ritim Family" data-ru="Открыть в Ritim Family" data-zh="在 Ritim Family 中打开">Ritim Aile'de aç</a>
+    <button class="btn ghost" id="copy" type="button" data-tr="Davet bağlantısını kopyala" data-en="Copy the invite link" data-ar="نسخ رابط الدعوة" data-de="Einladungslink kopieren" data-es="Copiar el enlace de invitación" data-fr="Copier le lien d’invitation" data-hi="आमंत्रण लिंक कॉपी करें" data-id="Salin tautan undangan" data-it="Copia il link di invito" data-ja="招待リンクをコピー" data-ko="초대 링크 복사" data-pt="Copiar link de convite" data-ru="Копировать ссылку приглашения" data-zh="复制邀请链接">Davet bağlantısını kopyala</button>
+    <p id="copied" class="note" role="status" hidden data-tr="Kopyalandı. Ritim Aile'de yapıştırabilirsin." data-en="Copied. You can paste it in Ritim Family." data-ar="تم النسخ. يمكنك لصقه في Ritim Family." data-de="Kopiert. Du kannst den Link in Ritim Family einfügen." data-es="Copiado. Puedes pegarlo en Ritim Family." data-fr="Copié. Vous pouvez le coller dans Ritim Family." data-hi="कॉपी हो गया। आप इसे Ritim Family में चिपका सकते हैं।" data-id="Disalin. Anda dapat menempelnya di Ritim Family." data-it="Copiato. Puoi incollarlo in Ritim Family." data-ja="コピーしました。Ritim Family に貼り付けられます。" data-ko="복사되었습니다. Ritim Family에 붙여넣을 수 있습니다." data-pt="Copiado. Você pode colá-lo no Ritim Family." data-ru="Ссылка скопирована. Вы можете вставить её в Ritim Family." data-zh="已复制。你可以在 Ritim Family 中粘贴。">Kopyalandı. Ritim Aile'de yapıştırabilirsin.</p>
+    <p data-tr="Düğme Ritim Aile'yi açmazsa:" data-en="If the button does not open Ritim Family:" data-ar="إذا لم يفتح الزر Ritim Family:" data-de="Falls die Schaltfläche Ritim Family nicht öffnet:" data-es="Si el botón no abre Ritim Family:" data-fr="Si le bouton n’ouvre pas Ritim Family :" data-hi="अगर बटन से Ritim Family नहीं खुलता:" data-id="Jika tombol tidak membuka Ritim Family:" data-it="Se il pulsante non apre Ritim Family:" data-ja="ボタンで Ritim Family が開かない場合：" data-ko="버튼을 눌러도 Ritim Family가 열리지 않으면:" data-pt="Se o botão não abrir o Ritim Family:" data-ru="Если кнопка не открывает Ritim Family:" data-zh="如果按钮无法打开 Ritim Family：">Düğme Ritim Aile'yi açmazsa:</p>
     <ol>
-      <li data-tr="Davet bağlantısını kopyala." data-en="Copy the invite link.">Davet bağlantısını kopyala.</li>
-      <li data-tr="Ritim Aile'yi aç (kurulu değilse önce kur)." data-en="Open Ritim Family (install it first if it is not installed).">Ritim Aile'yi aç (kurulu değilse önce kur).</li>
-      <li data-tr="İlk ekrandaki “Davet kodu” alanına yapıştır, sonra “Devam”." data-en="Paste it into the “Invite code” field on the first screen, then tap “Continue”.">İlk ekrandaki “Davet kodu” alanına yapıştır, sonra “Devam”.</li>
+      <li data-tr="Davet bağlantısını kopyala." data-en="Copy the invite link." data-ar="انسخ رابط الدعوة." data-de="Kopiere den Einladungslink." data-es="Copia el enlace de invitación." data-fr="Copiez le lien d’invitation." data-hi="आमंत्रण लिंक कॉपी करें।" data-id="Salin tautan undangan." data-it="Copia il link di invito." data-ja="招待リンクをコピーします。" data-ko="초대 링크를 복사하세요." data-pt="Copie o link de convite." data-ru="Скопируйте ссылку приглашения." data-zh="复制邀请链接。">Davet bağlantısını kopyala.</li>
+      <li data-tr="Ritim Aile'yi aç (kurulu değilse önce kur)." data-en="Open Ritim Family (install it first if it is not installed)." data-ar="افتح Ritim Family (ثبّته أولًا إن لم يكن مثبّتًا)." data-de="Öffne Ritim Family (falls die App noch nicht installiert ist, installiere sie zuerst)." data-es="Abre Ritim Family (si no está instalada, instálala primero)." data-fr="Ouvrez Ritim Family (installez-la d’abord si elle n’est pas installée)." data-hi="Ritim Family खोलें (इंस्टॉल नहीं है तो पहले इंस्टॉल करें)।" data-id="Buka Ritim Family (pasang dulu jika belum terpasang)." data-it="Apri Ritim Family (se non è installata, installala prima)." data-ja="Ritim Family を開きます（インストールされていない場合は、先にインストールします）。" data-ko="Ritim Family를 여세요(설치되어 있지 않다면 먼저 설치하세요)." data-pt="Abra o Ritim Family (se não estiver instalado, instale primeiro)." data-ru="Откройте Ritim Family (если приложение не установлено, сначала установите его)." data-zh="打开 Ritim Family（如果尚未安装，请先安装）。">Ritim Aile'yi aç (kurulu değilse önce kur).</li>
+      <li data-tr="İlk ekrandaki “Davet kodu” alanına yapıştır, sonra “Devam”." data-en="Paste it into the “Invite code” field on the first screen, then tap “Continue”." data-ar="الصقه في حقل «رمز الدعوة» في الشاشة الأولى، ثم المس «متابعة»." data-de="Füge den Link auf dem ersten Bildschirm in das Feld „Einladungscode“ ein und tippe dann auf „Weiter“." data-es="Pégalo en el campo «Código de invitación» de la primera pantalla y luego toca «Continuar»." data-fr="Collez-le dans le champ « Code d’invitation » du premier écran, puis touchez « Continuer »." data-hi="पहली स्क्रीन पर “आमंत्रण कोड” फ़ील्ड में चिपकाएँ, फिर “आगे बढ़ें” को छुएँ।" data-id="Tempel di kolom “Kode undangan” pada layar pertama, lalu ketuk “Lanjut”." data-it="Incollalo nel campo «Codice di invito» della prima schermata, poi tocca «Continua»." data-ja="最初の画面の「招待コード」欄に貼り付けて、「続ける」をタップします。" data-ko="첫 화면의 ‘초대 코드’ 칸에 붙여넣은 다음 ‘계속’을 탭하세요." data-pt="Cole no campo “Código de convite” da primeira tela e depois toque em “Continuar”." data-ru="Вставьте ссылку в поле «Код приглашения» на первом экране, затем нажмите «Продолжить»." data-zh="粘贴到首个界面的“邀请码”输入框中，然后轻触“继续”。">İlk ekrandaki “Davet kodu” alanına yapıştır, sonra “Devam”.</li>
     </ol>
-    <p class="code" id="code"></p>
+    <p class="code" id="code" dir="ltr"></p>
     <p id="notandroid" class="note" hidden data-tr="Ritim Aile şimdilik yalnızca Android telefonda çalışır. Bu bağlantıyı Android telefonda aç."
-       data-en="Ritim Family currently works only on an Android phone. Open this link on the Android phone.">Ritim Aile şimdilik yalnızca Android telefonda çalışır. Bu bağlantıyı Android telefonda aç.</p>
+       data-en="Ritim Family currently works only on an Android phone. Open this link on the Android phone."
+       data-ar="يعمل Ritim Family حاليًا على هواتف Android فقط. افتح هذا الرابط على هاتف Android."
+       data-de="Ritim Family funktioniert vorerst nur auf Android-Telefonen. Öffne diesen Link auf einem Android-Telefon."
+       data-es="Por ahora, Ritim Family solo funciona en teléfonos Android. Abre este enlace en el teléfono Android."
+       data-fr="Ritim Family ne fonctionne pour l’instant que sur les téléphones Android. Ouvrez ce lien sur un téléphone Android."
+       data-hi="Ritim Family अभी केवल Android फ़ोन पर चलता है। यह लिंक Android फ़ोन पर खोलें।"
+       data-id="Saat ini Ritim Family hanya berfungsi di ponsel Android. Buka tautan ini di ponsel Android."
+       data-it="Per ora Ritim Family funziona solo sui telefoni Android. Apri questo link su un telefono Android."
+       data-ja="Ritim Family は今のところ、Android スマートフォンでのみ動作します。このリンクは Android スマートフォンで開いてください。"
+       data-ko="Ritim Family는 현재 Android 휴대전화에서만 작동합니다. 이 링크를 Android 휴대전화에서 여세요."
+       data-pt="Por enquanto, o Ritim Family só funciona em celulares Android. Abra este link em um celular Android."
+       data-ru="Ritim Family пока работает только на телефонах Android. Откройте эту ссылку на телефоне Android."
+       data-zh="Ritim Family 目前只能在 Android 手机上使用。请在 Android 手机上打开此链接。">Ritim Aile şimdilik yalnızca Android telefonda çalışır. Bu bağlantıyı Android telefonda aç.</p>
   </div>
 
   <div id="bad" hidden>
-    <h1 data-tr="Bu davet bağlantısı eksik" data-en="This invite link is incomplete">Bu davet bağlantısı eksik</h1>
+    <h1 data-tr="Bu davet bağlantısı eksik" data-en="This invite link is incomplete" data-ar="رابط الدعوة هذا غير مكتمل" data-de="Dieser Einladungslink ist unvollständig" data-es="Este enlace de invitación está incompleto" data-fr="Ce lien d’invitation est incomplet" data-hi="यह आमंत्रण लिंक अधूरा है" data-id="Tautan undangan ini tidak lengkap" data-it="Questo link di invito è incompleto" data-ja="この招待リンクは不完全です" data-ko="이 초대 링크는 불완전합니다" data-pt="Este link de convite está incompleto" data-ru="Эта ссылка приглашения неполная" data-zh="此邀请链接不完整">Bu davet bağlantısı eksik</h1>
     <p data-tr="Bağlantının sonundaki kod görünmüyor ya da bozulmuş. Aileyi kuran ebeveynin telefonundaki QR kodu yeniden okut."
-       data-en="The code at the end of the link is missing or damaged. Scan the QR code on the phone of the parent who set up the family again.">Bağlantının sonundaki kod görünmüyor ya da bozulmuş. Aileyi kuran ebeveynin telefonundaki QR kodu yeniden okut.</p>
+       data-en="The code at the end of the link is missing or damaged. Scan the QR code on the phone of the parent who set up the family again."
+       data-ar="الرمز في نهاية الرابط مفقود أو تالف. امسح مرة أخرى رمز QR المعروض على هاتف الوالد الذي أنشأ العائلة."
+       data-de="Der Code am Ende des Links fehlt oder ist beschädigt. Scanne den QR-Code auf dem Telefon des Elternteils, das die Familie eingerichtet hat, erneut."
+       data-es="El código del final del enlace no aparece o está dañado. Vuelve a escanear el código QR que aparece en el teléfono del padre o la madre que creó la familia."
+       data-fr="Le code à la fin du lien est absent ou endommagé. Scannez à nouveau le code QR affiché sur le téléphone du parent qui a créé la famille."
+       data-hi="लिंक के अंत में दिया गया कोड दिख नहीं रहा या ख़राब हो गया है। परिवार बनाने वाले अभिभावक के फ़ोन पर दिखाया गया QR कोड दोबारा स्कैन करें।"
+       data-id="Kode di akhir tautan tidak terlihat atau rusak. Pindai ulang kode QR di ponsel orang tua yang membuat keluarga ini."
+       data-it="Il codice alla fine del link manca o è danneggiato. Inquadra di nuovo il codice QR sul telefono del genitore che ha creato la famiglia."
+       data-ja="リンクの末尾にあるコードが欠けているか、壊れています。家族を作成した保護者のスマートフォンに表示されているQRコードを、もう一度読み取ってください。"
+       data-ko="링크 끝에 있는 코드가 보이지 않거나 손상되었습니다. 가족을 만든 보호자의 휴대전화에 표시된 QR 코드를 다시 스캔하세요."
+       data-pt="O código no final do link não aparece ou está corrompido. Leia de novo o código QR no celular do pai ou da mãe que criou a família."
+       data-ru="Код в конце ссылки отсутствует или повреждён. Ещё раз отсканируйте QR-код на телефоне родителя, который создал семью."
+       data-zh="链接末尾的代码缺失或已损坏。请重新扫描创建家庭的那位家长手机上的二维码。">Bağlantının sonundaki kod görünmüyor ya da bozulmuş. Aileyi kuran ebeveynin telefonundaki QR kodu yeniden okut.</p>
   </div>
 
   <p class="small" data-tr="Bu sayfa davet kodunu hiçbir yere göndermez; kod yalnızca senin telefonunda kalır."
-     data-en="This page does not send the invite code anywhere; the code stays on your phone.">Bu sayfa davet kodunu hiçbir yere göndermez; kod yalnızca senin telefonunda kalır.</p>
+     data-en="This page does not send the invite code anywhere; the code stays on your phone."
+     data-ar="لا ترسل هذه الصفحة رمز الدعوة إلى أي مكان؛ يبقى الرمز على هاتفك فقط."
+     data-de="Diese Seite sendet den Einladungscode nirgendwohin; der Code bleibt nur auf deinem Telefon."
+     data-es="Esta página no envía el código de invitación a ninguna parte; el código solo se queda en tu teléfono."
+     data-fr="Cette page n’envoie le code d’invitation nulle part ; le code reste uniquement sur votre téléphone."
+     data-hi="यह पेज आमंत्रण कोड को कहीं नहीं भेजता; कोड केवल आपके फ़ोन पर रहता है।"
+     data-id="Halaman ini tidak mengirim kode undangan ke mana pun; kode tetap hanya ada di ponsel Anda."
+     data-it="Questa pagina non invia il codice di invito da nessuna parte; il codice resta solo sul tuo telefono."
+     data-ja="このページは招待コードをどこにも送信しません。コードはあなたのスマートフォンにだけ残ります。"
+     data-ko="이 페이지는 초대 코드를 어디에도 전송하지 않습니다. 코드는 내 휴대전화에만 남습니다."
+     data-pt="Esta página não envia o código de convite para lugar nenhum; o código fica só no seu celular."
+     data-ru="Эта страница никуда не отправляет код приглашения; код остаётся только на вашем телефоне."
+     data-zh="此页面不会将邀请码发送到任何地方；邀请码只会留在你的手机上。">Bu sayfa davet kodunu hiçbir yere göndermez; kod yalnızca senin telefonunda kalır.</p>
 </main>
 <script>
 (function () {
@@ -108,17 +182,34 @@
   var valid = /^1[A-Za-z0-9_-]{22}[cp]$/.test(code);          // sürüm rakamı + 22 base64url harf + rol (c: çocuk, p: ebeveyn); başka hiçbir şey kabul edilmez
   var link = 'https://ritimapp.github.io/ritim/a/#' + code;
 
+  // Diller uygulamanınkilerle aynı (Ritim Family'nin 14 dili). Metinler öğelerin data-<dil> özniteliklerinde.
+  var LANGS = ["tr", "en", "ar", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "pt", "ru", "zh"];
+  var TITLE = { tr: "Ritim Aile · Davet", en: "Ritim Family · Invite", ar: "Ritim Family · دعوة", de: "Ritim Family · Einladung", es: "Ritim Family · Invitación", fr: "Ritim Family · Invitation", hi: "Ritim Family · आमंत्रण", id: "Ritim Family · Undangan", it: "Ritim Family · Invito", ja: "Ritim Family · 招待", ko: "Ritim Family · 초대", pt: "Ritim Family · Convite", ru: "Ritim Family · Приглашение", zh: "Ritim Family · 邀请" };
+  var LABEL = { tr: "Dil", en: "Language", ar: "اللغة", de: "Sprache", es: "Idioma", fr: "Langue", hi: "भाषा", id: "Bahasa", it: "Lingua", ja: "言語", ko: "언어", pt: "Idioma", ru: "Язык", zh: "语言" };
   function setLang(lang) {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     var nodes = document.querySelectorAll('[data-tr]');
     for (var i = 0; i < nodes.length; i++) nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
-    var buttons = document.querySelectorAll('.langs button');
-    for (var j = 0; j < buttons.length; j++) buttons[j].setAttribute('aria-pressed', String(buttons[j].getAttribute('data-set') === lang));
-    document.title = lang === 'tr' ? 'Ritim Aile · Davet' : 'Ritim Family · Invite';
+    var picker = document.getElementById('lang');
+    picker.value = lang;
+    picker.setAttribute('aria-label', LABEL[lang]);
+    document.title = TITLE[lang];
   }
-  var langButtons = document.querySelectorAll('.langs button');
-  for (var k = 0; k < langButtons.length; k++) langButtons[k].addEventListener('click', function () { setLang(this.getAttribute('data-set')); });
-  setLang(/^tr\b/i.test(navigator.language || '') ? 'tr' : 'en');
+  // Tarayıcının dil listesinde bilinen ilk dil; hiçbiri bilinmiyorsa İngilizce. Çincede yalnız basitleştirilmiş Çince
+  // (zh, zh-CN, zh-SG, zh-Hans) seçilir; geleneksel Çince (zh-TW, zh-HK, zh-Hant) uygulamada olduğu gibi İngilizceye düşer.
+  function pickLang(list) {
+    for (var i = 0; i < list.length; i++) {
+      var tag = String(list[i] || '').toLowerCase().replace(/_/g, '-');
+      var base = tag.split('-')[0];
+      if (base === 'in') base = 'id';
+      if (base === 'zh') { if (/^zh(-(cn|sg|hans)(-.*)?)?$/.test(tag)) return 'zh'; continue; }
+      if (LANGS.indexOf(base) >= 0) return base;
+    }
+    return 'en';
+  }
+  document.getElementById('lang').addEventListener('change', function () { setLang(this.value); });
+  setLang(pickLang(navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']));
 
   if (!valid) { document.getElementById('bad').hidden = false; return; }
   document.getElementById('ok').hidden = false;
