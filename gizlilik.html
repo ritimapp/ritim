@@ -152,6 +152,7 @@
     <li>Takvim ve Health Connect (yalnızca uyku) yalnızca okunur. Ritim bunlara yazmaz, onları değiştirmez ya da silmez.</li>
     <li>Verilerini silmek için uygulamayı kaldırman ya da uygulama verilerini temizlemen yeter.</li>
     <li>Bize yalnızca sen e-posta yazarsan e-postan ulaşır.</li>
+    <li>Deneme sürümündeki grup gezisi ayrıdır: orada konumun, onayınla ve şifreli olarak gezi üyeleriyle paylaşılır (bkz. <a href="#tr-grup">bölüm 15</a>). Google Play sürümünde bu özellik yoktur.</li>
   </ul>
 </div>
 
@@ -171,6 +172,7 @@
     <li><a href="#tr-kvkk">KVKK aydınlatma metni</a></li>
     <li><a href="#tr-degisiklik">Değişiklikler</a></li>
     <li><a href="#tr-iletisim">İletişim</a></li>
+    <li><a href="#tr-grup">Deneme sürümü: grup gezisi</a></li>
   </ol>
 </nav>
 
@@ -479,6 +481,18 @@ Veri sorumlusu temsilcisi yoktur.</p>
 <h2 id="tr-iletisim">14. İletişim</h2>
 <p>Adil Baştuğ · <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
+<h2 id="tr-grup">15. Deneme sürümü: grup gezisi</h2>
+<p class="note">Bu bölüm yalnızca Ritim'in deneme sürümündeki "Grup gezisi" özelliğini anlatır. Google Play'deki sürümde bu özellik yoktur; o sürüm için yukarıdaki bölümler aynen geçerlidir. Deneme sürümünde bir geziye katılırsan, yukarıdaki "Ritim'in kendi sunucusu yoktur" ve "konumun yalnızca Ritim açıkken okunur" cümlelerinin yerine gezi boyunca bu bölüm geçerlidir.</p>
+<p>Bir grup gezisi kurduğunda ya da bir geziye katıldığında Ritim; konumunu, adını ve yazdıysan telefon numaranı o gezideki üyelere gönderir. Bunu senin onayınla yapar: geziye başlamadan önce ne paylaşılacağını gösterir ve onay kutusunu işaretlemeni ister.</p>
+<ul>
+  <li><strong>Ne zaman:</strong> Yalnızca gezi boyunca. Gezi sürerken konumun Ritim ekranda değilken de paylaşılır; bu sırada sürekli bir bildirim görünür. Gezi, rehber bitirince ya da seçilen bitiş saati gelince herkes için kapanır. Paylaşımı bildirimden istediğin an duraklatabilir, geziden istediğin an ayrılabilirsin.</li>
+  <li><strong>Kim görür:</strong> Yalnızca davet bağlantısına sahip olan ve geziye katılan kişiler.</li>
+  <li><strong>Nasıl korunur:</strong> Veriler telefonunda şifrelenir (AES-256-GCM). Şifre anahtarı yalnızca davet bağlantısının içindedir ve sunucuya gönderilmez; sunucu konumunu, adını ve telefon numaranı okuyamaz. Biz de okuyamayız.</li>
+  <li><strong>Nerede durur:</strong> Şifreli kayıtlar Google Firebase Realtime Database üzerinde (Belçika, AB), geliştiricinin Firebase projesinde tutulur. Her üye için yalnızca en son konum, kişi kartı ve varsa yardım çağrısı bulunur; konum geçmişi tutulmaz.</li>
+  <li><strong>Ne zaman silinir:</strong> Sen ayrılınca kendi kayıtların silinir. Rehber geziyi bitirince ya da süre dolunca gezinin kayıtlarını rehberin telefonu, her üyenin kendi kayıtlarını o üyenin telefonu siler. Telefon o an internete bağlı değilse silme, yeniden bağlandığında yapılır.</li>
+  <li><strong>Bağlantı bilgisi:</strong> Her internet bağlantısında olduğu gibi Google, sunucuya bağlanan telefonun IP adresini ve istemci bilgisini güvenlik ve hizmetin işletilmesi amacıyla kısa süreli olarak işleyebilir. Davet sayfası GitHub Pages üzerindedir; sayfayı açan telefonun IP adresini GitHub görür, davet kodunu görmez.</li>
+</ul>
+
 <p class="top"><a href="#tr">↑ Başa dön</a> · <a href="#en" hreflang="en" lang="en">English version</a></p>
 </section>
 
@@ -500,6 +514,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
     <li>Your calendar and Health Connect (sleep only) are read only. Ritim never writes to, changes or deletes them.</li>
     <li>To delete your data, uninstall the app or clear its data.</li>
     <li>We only receive your e-mail if you write to us.</li>
+    <li>The group trip of the test version is separate: there your location is shared with the trip members, with your consent and encrypted (see <a href="#en-group">section 15</a>). The Google Play version does not have this feature.</li>
   </ul>
 </div>
 
@@ -519,6 +534,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
     <li><a href="#en-kvkk">KVKK notice (Türkiye)</a></li>
     <li><a href="#en-changes">Changes</a></li>
     <li><a href="#en-contact">Contact</a></li>
+    <li><a href="#en-group">Test version: group trip</a></li>
   </ol>
 </nav>
 
@@ -827,6 +843,18 @@ There is no data controller representative.</p>
 
 <h2 id="en-contact">14. Contact</h2>
 <p>Adil Baştuğ · <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
+
+<h2 id="en-group">15. Test version: group trip</h2>
+<p class="note">This section describes only the "Group trip" feature of the test version of Ritim. The version on Google Play does not have this feature; for that version the sections above apply unchanged. If you join a trip in the test version, this section applies during the trip in place of the statements above that "Ritim has no server of its own" and that "your location is read only while Ritim is open".</p>
+<p>When you set up or join a group trip, Ritim sends your location, your name and, if you entered it, your phone number to the members of that trip. It does so with your consent: before the trip starts it shows what will be shared and asks you to tick the consent box.</p>
+<ul>
+  <li><strong>When:</strong> Only during the trip. While the trip is on, your location is shared even when Ritim is not on screen; an ongoing notification is shown during that time. The trip closes for everyone when the guide ends it or when the chosen end time arrives. You can pause sharing from the notification at any time, and leave the trip whenever you want.</li>
+  <li><strong>Who sees it:</strong> Only people who have the invite link and have joined the trip.</li>
+  <li><strong>How it is protected:</strong> Data is encrypted on your phone (AES-256-GCM). The key exists only inside the invite link and is never sent to the server; the server cannot read your location, name or phone number. Neither can we.</li>
+  <li><strong>Where it is kept:</strong> Encrypted records are stored in Google Firebase Realtime Database (Belgium, EU), in the developer's Firebase project. For each member only the latest location, the profile card and, if any, the help call are kept; no location history is kept.</li>
+  <li><strong>When it is deleted:</strong> Your own records are deleted when you leave. When the guide ends the trip or its time is up, the guide's phone deletes the records of the trip and each member's phone deletes that member's own records. If a phone is offline at that moment, the deletion happens when it is next online.</li>
+  <li><strong>Connection data:</strong> As with any internet connection, Google may process the IP address and client information of the connecting phone for a short time for security and to operate the service. The invite page is hosted on GitHub Pages; GitHub sees the IP address of the phone that opens the page, not the invite code.</li>
+</ul>
 
 <p class="top"><a href="#en">↑ Back to top</a> · <a href="#tr" hreflang="tr" lang="tr">Türkçe sürüm</a></p>
 </section>
