@@ -138,7 +138,7 @@
 <section class="lang" id="tr" lang="tr">
 
 <h1>Ritim Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 13 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 22 Aralık 2026</p>
 
 <p>Bu politika, Ritim uygulamasının hangi verileri nasıl işlediğini anlatır. Kapsam: Ritim Android telefon uygulaması, Ritim Wear OS saat uygulaması ve Ritim saat kadranı (paket adı <code>com.ritim.kadran</code>). Ritim'in geliştiricisi Adil Baştuğ'dur (bireysel geliştirici, Türkiye). Bu metinde "biz" geliştiriciyi, "sen" uygulamayı kullanan kişiyi anlatır.</p>
 
@@ -202,7 +202,7 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>Konum yalnızca Ritim açıkken okunur: uygulamayı açtığında ve açık kaldığı sürece aralıklarla. Ritim arka planda konum iznini ("Her zaman izin ver") istemez; uygulama kapalıyken konumuna bakılmaz.</li>
   <li>Kayıtlı yerlerin adı ve konumu saklanır. Bir yeri kaydederken o an bir Wi‑Fi ağına bağlıysan ağın adı da varsayılan olarak o yerle birlikte saklanır; bunu kayıt penceresindeki "… ağına bağlıyken de tanı" anahtarıyla kapatabilirsin. Android bağlı Wi‑Fi ağının adını yalnızca kesin konum izni olan uygulamalara verir. Ritim bu adı yalnızca kayıtlı bir yeri tanımak için kullanır.</li>
   <li>Son kontrolün durumu, yedeğe girmeyen ayrı bir dosyada tutulur: hangi kayıtlı yerde olduğun, en son durduğun noktanın konumu ve oraya varış saatin, yanıt bekleyen bir "Hangisindesin?" sorusu varsa onun konumu. Bu durum her kontrolde yenilenir; konumdan öğrenmeyi kapatınca silinir.</li>
-  <li>Her kontrolün kaydı (an, konum ve hangi kayıtlı yerde olduğun) ve sürüşlerinin başlangıç ve bitiş saatleri konum günlüğüne yazılır. Bu günlük <strong>35 gün</strong> sonra kendiliğinden silinir; konumdan öğrenmeyi kapatsan da bu süre işler.</li>
+  <li>Her kontrolün kaydı (an, konum ve hangi kayıtlı yerde olduğun) ve sürüşlerinin başlangıç ve bitiş saatleri konum günlüğüne yazılır. Bu günlük <strong>35 gün</strong> sonra kendiliğinden silinir; konumdan öğrenmeyi kapatsan da bu süre işler. Konumdan bilinen yerlerin adları ve oradaki saatlerin ise günün halkasının parçası olarak geçmiş günler arşivinde yaklaşık 14 ay kalır (bkz. <a href="#tr-gecmis">Geçmiş günler</a>).</li>
   <li>Günlükten çıkan günlük özet saatler (işe varış ve çıkış, evden çıkış ve eve varış) 60 gün tutulur. Son 30 ziyaretin listesi (yer adı ve saatler) de aynı ayrı dosyada saklanır; 35 günden eski ziyaretler silinir.</li>
   <li>Harita sekmesinde konum kayıtlarını görebilirsin. İstersen GPX dosyası olarak dışa aktarabilirsin; dosyanın nereye kaydedileceğini sen seçersin.</li>
   <li>Navigasyon sırasında konumun yalnızca uygulama ekrandayken izlenir. Navigasyonun konum dinlemesi arka planda başlamaz; uygulama arkaya geçince durur. Rota ve navigasyon geçmişi saklanmaz.</li>
@@ -222,7 +222,8 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>Bunu yalnızca uygulama açıkken yapar. Amaç, uyku dilimini halkaya yerleştirmek, dün geceki uykunu ve alışılmış yatma ve kalkma saatini göstermektir. "Uyku saatlerini kayıtlardan kendiliğinden al" seçeneği açıksa öğrenilen saatler halkaya doğrudan işlenir; bu seçeneği istediğin an kapatabilirsin. Seçenek kapalıysa planındaki uyku saatini gerçek saatlerine kaydırmak öneri olarak gelir; öneriyi sen uygular ya da reddedersin. Bir öneriyi uygularsan o saatler planına yazılır ve planınla birlikte yedeğe ve saatine gider. Reddettiğin öneriler yeniden sorulmasın diye yedeğe girmeyen ayrı bir dosyada tutulur.</li>
   <li>Ham kayıtlar saklanmaz. Bunlardan çıkan kısa özet (alışılmış yatma ve kalkma saati, kaç geceye dayandığı ve son gecenin saatleri) yalnızca telefonunda, Android yedeğine ve yedek dosyasına girmeyen ayrı bir dosyada durur. Halkaya işlenen uyku dilimi (başlangıç ve bitiş saati) günün halkasıyla birlikte geçmiş günler arşivine de yazılır; bu arşiv de yalnızca telefonda durur, yedeğe girmez ve yaklaşık 14 ay sonra silinir (bkz. <a href="#tr-gecmis">Geçmiş günler</a>). Eşleşmiş bir saatin varsa uyku dilimi günün halkasıyla birlikte saatine de gider (bkz. <a href="#tr-saat">Akıllı saat</a>).</li>
   <li>Ritim Health Connect'e veri yazmaz, oradaki kayıtları değiştirmez ya da silmez.</li>
-  <li>Health Connect'ten okunan kayıtlar ve onlardan öğrenilen uyku saatleri hiçbir internet servisine gönderilmez ve kimseyle paylaşılmaz. Telefondan yalnızca uçtan uca şifreli olarak çıkabilirler: uyku dilimi kendi saatine gider; uyguladığın bir öneri planının parçası olur ve Android yedeği açıksa planınla birlikte şifreli Google yedeğine girer. Reklam, profil çıkarma, kredi, sigorta ya da işe alım değerlendirmesi için kullanılmaz. Yalnızca sana gösterilen bu özellikler için kullanılır.</li>
+  <li>Ritim, Health Connect'in telefonunda kurulu ve kullanılabilir olup olmadığına bakar. Uyku takibi sayfası ayrıca uyku kaydı yazabilen dokuz yaygın sağlık uygulamasının (Samsung Health, Huawei Health, Google Fit, Fitbit, Mi Fitness, Zepp, Garmin Connect, Sleep as Android, Health Sync) telefonunda kurulu olup olmadığına bakar; kurulu olanları "Telefondaki sağlık uygulamaları" bölümünde, Health Connect'e uyku kaydı yazıp yazmadıklarıyla birlikte gösterir. Ritim bunun için yalnızca bu uygulamalara adlarıyla tek tek bakar; telefonundaki bütün uygulamaların listesini almaz. Sonuç yalnızca ekranda gösterilir: saklanmaz, bize ya da başka bir yere gönderilmez.</li>
+  <li>Health Connect'ten okunan kayıtlar ve onlardan öğrenilen uyku saatleri hiçbir internet servisine gönderilmez ve kimseyle paylaşılmaz. Telefondan yalnızca uçtan uca şifreli olarak çıkabilirler: uyku dilimi kendi saatine gider; uyguladığın bir öneri planının parçası olur ve Android yedeği açıksa planınla birlikte şifreli Google yedeğine girer. Bunun tek istisnası kendin oluşturduğun yedek dosyasıdır: uyguladığın öneriler planınla birlikte bu şifresiz dosyaya da yazılır (bkz. <a href="#tr-yedek">Yedekleme</a>). Reklam, profil çıkarma, kredi, sigorta ya da işe alım değerlendirmesi için kullanılmaz. Yalnızca sana gösterilen bu özellikler için kullanılır.</li>
   <li>Ritim tıbbi bir cihaz değildir. Uyku kayıtlarını teşhis ya da tedavi için kullanmaz.</li>
   <li>İzni istediğin an Health Connect ayarlarından geri alabilirsin.</li>
 </ul>
@@ -360,12 +361,12 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <thead><tr><th>Veri</th><th>Nerede, ne kadar</th></tr></thead>
   <tbody>
     <tr><td>Programlar, planlar, kayıtlı yerler, ayarlar</td><td>Telefonda, sen silene ya da uygulamayı kaldırana kadar</td></tr>
-    <tr><td>Konum günlüğü (konum kontrolleri, sürüşler)</td><td>Telefonda, 35 gün</td></tr>
+    <tr><td>Konum günlüğü (konum kontrolleri, sürüşler)</td><td>Telefonda, 35 gün; yedeğe girmez. Konumdan bilinen yer adları ve saatler ayrıca geçmiş günler arşivinde kalır (aşağıda)</td></tr>
     <tr><td>Günlük özet saatler (işe varış ve çıkış, evden çıkış ve eve varış)</td><td>Telefonda, 60 gün</td></tr>
     <tr><td>Son ziyaretler</td><td>Telefonda, yedeğe girmeyen ayrı dosyada; son 30 ziyaret, 35 günden eskisi silinir</td></tr>
     <tr><td>Geçmiş günler arşivi (Takvim sekmesi; her günün halkası: programlar, takvim etkinlikleri, konumdan bilinen yer adları ve saatleri, uyku dilimi)</td><td>Yalnızca telefonda, yaklaşık 14 ay; yedeğe girmez</td></tr>
     <tr><td>O anki konum durumu (bulunduğun kayıtlı yer, son durak, yanıt bekleyen "Hangisindesin?" sorusu)</td><td>Telefonda, yedeğe girmeyen ayrı dosyada; her kontrolde yenilenir, konumdan öğrenmeyi kapatınca silinir</td></tr>
-    <tr><td>Yol önbelleği (yolları izleyen çizgi)</td><td>Telefonda, en fazla 700 yol parçası; eskiler silinir</td></tr>
+    <tr><td>Yol önbelleği (yolları izleyen çizgi)</td><td>Telefonda; her yol parçası onu kullanan son günden 35 gün sonra silinir (konum kayıtları gibi), en fazla 700 parça</td></tr>
     <tr><td>Takvim etkinliklerine verdiğin yanıtlar ve bildirilen tüm gün etkinliklerinin adları</td><td>Telefonda ayar dosyasında, birkaç gün (yanıtlar 3 gün)</td></tr>
     <tr><td>Health Connect kayıtları</td><td>Saklanmaz; her okumada son 28 gün yeniden okunur</td></tr>
     <tr><td>Öğrenilen uyku saatleri özeti</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı bir dosyada; her okumada yenilenir. Bunun dışında yalnızca günün halkasındaki uyku dilimi olarak: saatte bir sonraki gönderime kadar, geçmiş günler arşivinde yaklaşık 14 ay</td></tr>
@@ -416,7 +417,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
   <li><strong>Konum verisi:</strong> kayıtlı yerler, son ziyaretler, o anki konum durumu, konum günlüğü, geçmiş günler arşivindeki yer adları ve saatleri, navigasyon sırasındaki konum, servislere giden yuvarlanmış konum.</li>
   <li><strong>Sağlık verisi (özel nitelikli kişisel veri):</strong> Health Connect'teki uyku oturumlarının başlangıç ve bitiş saatleri, bunlardan çıkan uyku saatleri özeti, halkadaki ve geçmiş günler arşivindeki uyku dilimi, uyguladığın önerilerle planına yazılan uyku saatleri.</li>
   <li><strong>Takvim verisi:</strong> etkinlik adları ve saatleri.</li>
-  <li><strong>Cihaz ve bağlantı verisi:</strong> Wi‑Fi ağ adı, araç Bluetooth cihazının adı ve adresi; internet isteklerinde servislerin gördüğü IP adresi.</li>
+  <li><strong>Cihaz ve bağlantı verisi:</strong> Wi‑Fi ağ adı, araç Bluetooth cihazının adı ve adresi, Health Connect'in ve Uyku takibi sayfasındaki sağlık uygulamalarının kurulu olup olmadığı (yalnızca ekranda gösterilir); internet isteklerinde servislerin gördüğü IP adresi.</li>
   <li><strong>Senin girdiğin içerik:</strong> program, plan ve yer adları, arama metinleri.</li>
   <li><strong>İletişim verisi:</strong> bize yazarsan e-posta adresin ve yazışmanın içeriği.</li>
 </ul>
@@ -500,7 +501,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
 <section class="lang" id="en" lang="en">
 
 <h1>Ritim Privacy Policy</h1>
-<p class="meta">Effective date: 28 November 2026 · Last updated: 13 December 2026</p>
+<p class="meta">Effective date: 28 November 2026 · Last updated: 22 December 2026</p>
 
 <p>This policy explains what data the Ritim app processes and how. It covers the Ritim Android phone app, the Ritim Wear OS watch app and the Ritim watch face (package name <code>com.ritim.kadran</code>). Ritim is developed by Adil Baştuğ, an individual developer in Türkiye. In this text, "we" means the developer and "you" means the person using the app. If the Turkish and English texts differ, the Turkish text prevails.</p>
 
@@ -564,7 +565,7 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>Location is read only while Ritim is open: when you open the app and at intervals while it stays open. Ritim does not ask for background location ("Allow all the time"); your location is not checked while the app is closed.</li>
   <li>The name and location of your saved places are stored. If you are connected to a Wi‑Fi network when you save a place, the network name is stored with that place by default; you can turn this off with the "Also recognise it when connected to …" switch in the save window. Android only gives the name of the connected Wi‑Fi network to apps with precise location permission. Ritim uses it only to recognise a saved place.</li>
   <li>The state of the last check is kept in a separate file that is not backed up: which saved place you are at, the location of the last spot where you stopped and when you arrived there, and, if a "Which one are you at?" question is waiting for your answer, its location. This state is renewed at each check and deleted when you turn off learning from location.</li>
-  <li>Each check (time, location and which saved place you were at) and the start and end times of your drives are written to a location log. This log is deleted automatically after <strong>35 days</strong>, even if you turn off learning from location.</li>
+  <li>Each check (time, location and which saved place you were at) and the start and end times of your drives are written to a location log. This log is deleted automatically after <strong>35 days</strong>, even if you turn off learning from location. The names of places known from your location and your times there, however, stay in the archive of past days as part of the day's ring for about 14 months (see <a href="#en-past">Past days</a>).</li>
   <li>Daily summary times derived from the log (arriving at and leaving work, leaving and returning home) are kept for 60 days. A list of your last 30 visits (place name and times) is also kept in that same separate file; visits older than 35 days are deleted.</li>
   <li>You can view your location records on the Map tab and, if you want, export them as a GPX file; you choose where the file is saved.</li>
   <li>During navigation your location is followed only while the app is on screen. Navigation does not start listening to your location in the background, and it stops when the app goes to the background. Routes and navigation history are not stored.</li>
@@ -584,7 +585,8 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>It does this only while the app is open. The purpose is to place your sleep on the ring and show last night's sleep and your usual bedtime and wake-up time. If "Take sleep times from records automatically" is on, the learned times go onto the ring directly; you can turn this option off at any time. When the option is off, moving the sleep time in your plan to your real times is offered as a suggestion, which you apply or reject. If you apply a suggestion, those times are written to your plan and go with your plan into the backup and to your watch. Suggestions you reject are kept in a separate file that is not backed up, so that they are not offered again.</li>
   <li>Raw records are not stored. The short summary derived from them (your usual bedtime and wake-up time, how many nights it is based on, and last night's times) is kept only on your phone, in a separate file that is not included in the Android backup or in the backup file. The sleep slice placed on the ring (its start and end time) is also written, with the day's ring, to the archive of past days; this archive also stays only on your phone, is not backed up and is deleted after about 14 months (see <a href="#en-past">Past days</a>). If you paired a watch, the sleep slice also goes to it with the day's ring (see <a href="#en-watch">Smartwatch</a>).</li>
   <li>Ritim does not write data to Health Connect and does not change or delete records there.</li>
-  <li>Records read from Health Connect and the sleep times learned from them are not sent to any internet service and are not shared with anyone. They can leave your phone only end-to-end encrypted: the sleep slice goes to your own watch, and a suggestion you apply becomes part of your plan, which goes into the encrypted Google backup with the rest of your plan if Android backup is on. They are not used for advertising, profiling, or credit, insurance or employment decisions. They are used only for these features shown to you.</li>
+  <li>Ritim checks whether Health Connect is installed and available on your phone. The Sleep tracking page also checks whether nine common health apps that can write sleep records (Samsung Health, Huawei Health, Google Fit, Fitbit, Mi Fitness, Zepp, Garmin Connect, Sleep as Android, Health Sync) are installed on your phone, and shows the installed ones in its "Health apps on this phone" section, with whether they have written sleep records to Health Connect. For this, Ritim looks up only these apps, one by one by name; it does not get the list of all apps on your phone. The result is only shown on screen: it is not stored and is not sent to us or anywhere else.</li>
+  <li>Records read from Health Connect and the sleep times learned from them are not sent to any internet service and are not shared with anyone. They can leave your phone only end-to-end encrypted: the sleep slice goes to your own watch, and a suggestion you apply becomes part of your plan, which goes into the encrypted Google backup with the rest of your plan if Android backup is on. The only exception is a backup file you create yourself: suggestions you applied are written to that unencrypted file with your plan (see <a href="#en-backup">Backup</a>). They are not used for advertising, profiling, or credit, insurance or employment decisions. They are used only for these features shown to you.</li>
   <li>Ritim is not a medical device. It does not use sleep records to diagnose or treat anything.</li>
   <li>You can revoke the permission at any time in Health Connect settings.</li>
 </ul>
@@ -722,12 +724,12 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <thead><tr><th>Data</th><th>Where, how long</th></tr></thead>
   <tbody>
     <tr><td>Programs, plans, saved places, settings</td><td>On the phone, until you delete them or uninstall the app</td></tr>
-    <tr><td>Location log (location checks, drives)</td><td>On the phone, 35 days</td></tr>
+    <tr><td>Location log (location checks, drives)</td><td>On the phone, 35 days; not backed up. Place names and times known from location also stay in the archive of past days (below)</td></tr>
     <tr><td>Daily summary times (arriving at and leaving work, leaving and returning home)</td><td>On the phone, 60 days</td></tr>
     <tr><td>Recent visits</td><td>On the phone, in a separate file that is not backed up; last 30 visits, older than 35 days deleted</td></tr>
     <tr><td>Archive of past days (Calendar tab; each day's ring: programs, calendar events, place names and times known from location, sleep slice)</td><td>Only on the phone, about 14 months; not backed up</td></tr>
     <tr><td>Current location state (saved place you are at, last stop, a "Which one are you at?" question waiting for your answer)</td><td>On the phone, in a separate file that is not backed up; renewed at each check, deleted when you turn off learning from location</td></tr>
-    <tr><td>Road cache (line that follows roads)</td><td>On the phone, up to 700 road segments; older ones are removed</td></tr>
+    <tr><td>Road cache (line that follows roads)</td><td>On the phone; each road segment is deleted 35 days after the last day that used it (like the location records), at most 700 segments</td></tr>
     <tr><td>Your answers to calendar events and the titles of notified all-day events</td><td>On the phone in the settings file, a few days (answers 3 days)</td></tr>
     <tr><td>Health Connect records</td><td>Not stored; the last 28 days are read again each time</td></tr>
     <tr><td>Learned sleep-time summary</td><td>Only on the phone, in a separate file that is not backed up; refreshed at each read. Apart from that, only as the sleep slice of the day's ring: on the watch until the next transfer, in the archive of past days for about 14 months</td></tr>
@@ -778,7 +780,7 @@ There is no data controller representative.</p>
   <li><strong>Location data:</strong> saved places, recent visits, your current location state, the location log, place names and times in the archive of past days, your location during navigation, rounded locations sent to services.</li>
   <li><strong>Health data (special category):</strong> the start and end times of sleep sessions from Health Connect, the sleep-time summary derived from them, the sleep slice on the ring and in the archive of past days, and sleep times written to your plan through suggestions you applied.</li>
   <li><strong>Calendar data:</strong> event titles and times.</li>
-  <li><strong>Device and connection data:</strong> Wi‑Fi network name, your car's Bluetooth device name and address; the IP address seen by services in internet requests.</li>
+  <li><strong>Device and connection data:</strong> Wi‑Fi network name, your car's Bluetooth device name and address, whether Health Connect and the health apps named on the Sleep tracking page are installed (only shown on screen); the IP address seen by services in internet requests.</li>
   <li><strong>Content you enter:</strong> program, plan and place names, search text.</li>
   <li><strong>Contact data:</strong> if you write to us, your e-mail address and the content of the correspondence.</li>
 </ul>
