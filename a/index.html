@@ -179,7 +179,10 @@
   'use strict';
   var PACKAGE = 'com.ritim.family';
   var code = (location.hash || '').replace(/^#/, '');
-  var valid = /^1[A-Za-z0-9_-]{22}[cp]$/.test(code);          // sürüm rakamı + 22 base64url harf + rol (c: çocuk, p: ebeveyn); başka hiçbir şey kabul edilmez
+  // Sürüm rakamı + base64url harfler + rol (c: çocuk, p: ebeveyn); başka hiçbir şey kabul edilmez.
+  // 1. sürüm: 22 harf (aile sırrı). 2. sürüm: 44 harf (22 aile sırrı + 22 tek kullanımlık davet anahtarı).
+  // Uygulama 1. sürümle artık katılmıyor ("davet bitti" der); sayfa onu yine uygulamaya iletir, kararı uygulama verir.
+  var valid = /^(1[A-Za-z0-9_-]{22}|2[A-Za-z0-9_-]{44})[cp]$/.test(code);
   var link = 'https://ritimapp.github.io/ritim/a/#' + code;
 
   // Diller uygulamanınkilerle aynı (Ritim Family'nin 14 dili). Metinler öğelerin data-<dil> özniteliklerinde.
