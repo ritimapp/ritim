@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ritim Aile Gizlilik Politikası · Ritim Family Privacy Policy</title>
+<link rel="canonical" href="https://ritimapp.github.io/ritim/family-privacy.html">
+<meta name="description" content="Ritim Aile uygulamasının gizlilik politikası ve KVKK aydınlatma metni. Privacy policy of the Ritim Family app (com.ritim.family).">
+<style>
+  :root {
+    --bg: #f7f6f2;
+    --surface: #ffffff;
+    --ink: #1d2126;
+    --ink-2: #4b535d;
+    --line: #e2dfd7;
+    --accent: #1d6b58;
+    --accent-soft: #e5f1ec;
+    --note-soft: #fbf3df;
+    --note-line: #e8d6a6;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #111417;
+      --surface: #181c21;
+      --ink: #e7ebf0;
+      --ink-2: #a7b0bb;
+      --line: #2b3139;
+      --accent: #63c5a8;
+      --accent-soft: #15302a;
+      --note-soft: #2b2617;
+      --note-line: #4d4224;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #111417;
+    --surface: #181c21;
+    --ink: #e7ebf0;
+    --ink-2: #a7b0bb;
+    --line: #2b3139;
+    --accent: #63c5a8;
+    --accent-soft: #15302a;
+    --note-soft: #2b2617;
+    --note-line: #4d4224;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    overflow-wrap: break-word;
+  }
+  a { color: var(--accent); }
+  .bar {
+    position: sticky; top: 0; z-index: 5;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar-in {
+    max-width: 46rem; margin: 0 auto; padding: 10px 16px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand { font-weight: 700; letter-spacing: .02em; }
+  .langs { display: flex; gap: 6px; }
+  .langs a {
+    text-decoration: none; font-size: 15px; font-weight: 600;
+    padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink);
+    background: var(--surface);
+  }
+  .langs a:hover { border-color: var(--accent); color: var(--accent); }
+  main { max-width: 46rem; margin: 0 auto; padding: 8px 16px 48px; }
+  section.lang { scroll-margin-top: 64px; padding-top: 16px; }
+  section.lang + section.lang { border-top: 3px double var(--line); margin-top: 40px; }
+  h1 { font-size: 1.85rem; line-height: 1.2; margin: 16px 0 6px; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 36px 0 10px; padding-top: 14px; border-top: 1px solid var(--line); scroll-margin-top: 64px; }
+  h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+  p, ul, ol { margin: 8px 0; }
+  ul, ol { padding-left: 1.3rem; }
+  li { margin: 4px 0; }
+  .meta { color: var(--ink-2); font-size: 15px; margin: 0 0 14px; }
+  .summary {
+    background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    border-radius: 14px; padding: 12px 16px; margin: 16px 0;
+  }
+  .summary strong { display: block; margin-bottom: 2px; }
+  .note {
+    background: var(--note-soft); border: 1px solid var(--note-line);
+    border-radius: 12px; padding: 10px 14px; margin: 12px 0; font-size: 16px;
+  }
+  .toc { font-size: 15.5px; columns: 2 16rem; column-gap: 24px; margin: 10px 0 0; }
+  .toc li { break-inside: avoid; }
+  .svc {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 14px; margin: 12px 0;
+  }
+  .svc h3 { margin: 0 0 6px; }
+  .svc dl { margin: 0; display: grid; grid-template-columns: 7.5rem 1fr; gap: 4px 12px; }
+  .svc dt { color: var(--ink-2); font-weight: 600; font-size: 15px; }
+  .svc dd { margin: 0; }
+  @media (max-width: 520px) {
+    .svc dl { grid-template-columns: 1fr; gap: 0; }
+    .svc dt { margin-top: 6px; }
+  }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15.5px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--ink-2); font-weight: 600; background: color-mix(in srgb, var(--surface) 85%, var(--line)); }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { width: 45%; }
+  code { font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; font-size: .92em; overflow-wrap: anywhere; }
+  .top { font-size: 15px; margin-top: 20px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 18px 16px 40px; color: var(--ink-2); font-size: 14.5px; border-top: 1px solid var(--line); }
+  @media print {
+    .bar { position: static; }
+    .top { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <span class="brand">Ritim Aile · Ritim Family</span>
+    <nav class="langs" aria-label="Dil / Language">
+      <a href="#tr" hreflang="tr" lang="tr">Türkçe</a>
+      <a href="#en" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================ TÜRKÇE ============================ -->
+<section class="lang" id="tr" lang="tr">
+
+<h1>Ritim Aile Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 26 Aralık 2026 · Son güncelleme: 26 Aralık 2026</p>
+
+<p>Bu politika, Ritim Aile uygulamasının (Google Play'deki adı "Ritim Family", paket adı <code>com.ritim.family</code>) hangi verileri nasıl işlediğini anlatır. Ritim Aile, ebeveynlerin 13–17 yaşındaki çocuklarının nerede olduğunu görmesi ve çocuğun tek basışla yardım isteyebilmesi için yapılmış bir aile uygulamasıdır. Ritim uygulamasından ayrı bir uygulamadır; Ritim'in gizlilik politikası <a href="gizlilik.html">ayrı bir sayfadadır</a>. Ritim Aile'nin geliştiricisi Adil Baştuğ'dur (bireysel geliştirici, Türkiye). Bu metinde "biz" geliştiriciyi, "sen" uygulamayı kullanan ebeveyni ya da çocuğu anlatır.</p>
+
+<div class="summary">
+  <strong>Kısaca</strong>
+  <ul>
+    <li>Paylaşım çocuktan gizlenmez: paylaşım sürerken çocuğun telefonunda kalıcı bir bildirim görünür. Bildirimler sonradan telefonun ayarlarından kapatılırsa paylaşım sürer ama bildirim görünmez; uygulama açılınca ekranında bunu söyleyen bir uyarı çıkar. Kurulumu ve onayı ebeveyn ya da yasal veli çocuğun telefonunda verir; çocuk da neyin paylaşılacağını kendi ekranında okur.</li>
+    <li>E-posta, parola ya da kullanıcı hesabı yoktur. Reklam yoktur. Kullanım istatistiği (analitik) ya da hata raporu toplanmaz.</li>
+    <li>Çocuğun konumu, pil düzeyi, eklenen yerlere varışı ve oradan ayrılışı, yardım çağrısı ve bir ebeveyn açarsa son 30 günün rotası, ailedeki ebeveynlere gösterilir. Bu veriler telefonda şifrelenir ve Google Firebase sunucusunda (Belçika, AB) şifreli olarak tutulur. Şifre anahtarı yalnızca ailenin telefonlarında ve davet kodlarının içindedir; içeriği ne biz ne de Google okuyabilir.</li>
+    <li>Ebeveynlerin konumu (enlem-boylam) hiçbir zaman gönderilmez.</li>
+    <li>Sunucu bazı teknik bilgileri şifresiz görür: rastgele aile ve üye kimlikleri, roller, bazı zamanlar ve isteklerin geldiği IP adresi (bkz. <a href="#tr-sifre">bölüm 4</a>).</li>
+    <li>Paylaşım, çocuğun 18 yaşına girdiği ayın başında kendiliğinden biter. Aileden ayrılmak, çocuğu çıkarmak, rota geçmişini silmek ve aileyi silmek uygulamanın içinden yapılır (bkz. <a href="#tr-silme">bölüm 11</a>).</li>
+    <li>Bize yalnızca sen e-posta yazarsan e-postan ulaşır.</li>
+  </ul>
+</div>
+
+<nav aria-label="İçindekiler">
+  <ol class="toc">
+    <li><a href="#tr-gelistirici">Geliştirici ve iletişim</a></li>
+    <li><a href="#tr-nasil">Uygulama nasıl çalışır</a></li>
+    <li><a href="#tr-veriler">Ailede paylaşılan veriler</a></li>
+    <li><a href="#tr-sifre">Şifreleme ve sunucunun gördükleri</a></li>
+    <li><a href="#tr-ebeveyn">Ebeveynin telefonu</a></li>
+    <li><a href="#tr-cocuktel">Çocuğun telefonu</a></li>
+    <li><a href="#tr-cihaz">Telefonda saklananlar ve yedekleme</a></li>
+    <li><a href="#tr-bildirim">Bildirimlerin görünürlüğü</a></li>
+    <li><a href="#tr-servis">Kullanılan servisler</a></li>
+    <li><a href="#tr-saklama">Saklama süreleri</a></li>
+    <li><a href="#tr-silme">Silme ve izinleri geri alma</a></li>
+    <li><a href="#tr-guvenlik">Güvenlik</a></li>
+    <li><a href="#tr-cocuk">Çocuklar ve yaş</a></li>
+    <li><a href="#tr-kvkk">KVKK aydınlatma metni</a></li>
+    <li><a href="#tr-ab">AB, Birleşik Krallık ve Brezilya</a></li>
+    <li><a href="#tr-degisiklik">Değişiklikler</a></li>
+    <li><a href="#tr-iletisim">İletişim</a></li>
+  </ol>
+</nav>
+
+<h2 id="tr-gelistirici">1. Geliştirici ve iletişim</h2>
+<p>Geliştirici ve veri sorumlusu: Adil Baştuğ, bireysel geliştirici, Türkiye.<br>
+E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
+<p>Gizlilikle ilgili her soru ve talep için bu adrese yazabilirsin. Ritim Aile şimdilik Avrupa Ekonomik Alanı'nda (AB ülkeleri ile İzlanda, Lihtenştayn ve Norveç), Birleşik Krallık'ta ve Brezilya'da sunulmuyor. Bu ülkelerde sunulmadan önce Avrupa Birliği ve Birleşik Krallık temsilcisinin (GDPR md. 27) ve Brezilya için veri koruma sorumlusunun (encarregado, LGPD md. 41) adı ve iletişim bilgisi bu sayfaya eklenecektir.</p>
+
+<h2 id="tr-nasil">2. Uygulama nasıl çalışır</h2>
+<ul>
+  <li><strong>Roller.</strong> Bir ailede ebeveynler ve çocuklar vardır. Aileyi bir ebeveyn kendi telefonunda kurar; ikinci ebeveyni ve çocukları davet koduyla ekler. Çocuk rolü yalnızca 13–17 yaş içindir. Ebeveynler birbirinin konumunu görmez; çocuk da ebeveynlerin konumunu görmez.</li>
+  <li><strong>Çocuğun kurulumu.</strong> Kurulumu ebeveyn, çocuğun telefonunda yapar. Neyin paylaşılacağını anlatan ekranı okur; çocuğun adını, isterse bu telefonun numarasını, çocuğun doğum ayını ve yılını girer; "Bu çocuğun ebeveyni ya da yasal velisiyim ve bu telefonun konumunun paylaşılmasını onaylıyorum" kutusunu işaretler. Sonra telefonu çocuğa verir; çocuk kendi bilgilendirme ekranını okuyup "Anladım"a dokunur. Bu dokunuşun zamanı, çocuğun bilgilendirildiğinin kaydı olarak çocuğun şifreli kartına yazılır. Ebeveynin kutuyu işaretlemesi ayrıca kaydedilmez.</li>
+  <li><strong>Yaş.</strong> Doğum ayı ve yılı yalnızca telefonda yaş denetimi için kullanılır ve saklanmaz. Saklanan tek şey paylaşımın biteceği aydır, yani çocuğun 18 yaşını doldurduğu ay; bu aydan çocuğun doğum ayı ve yılı çıkarılabilir. 13 yaşından küçük bir çocuk eklenemez ve o telefonda çocuk kurulumu 24 saat kilitlenir. 18 yaşına bu ay ya da daha önce giren biri çocuk olarak eklenemez.</li>
+  <li><strong>Ülke.</strong> Telefon ülkesini SIM kartından, mobil ağdan ya da dil ayarından kendisi anlar; ülke sunucuya gönderilmez. Güney Kore, Rusya, Endonezya, Suudi Arabistan ve Mısır'da çocuk kurulumu şimdilik kapalıdır. Hindistan'da rota geçmişi açılamaz.</li>
+  <li><strong>Hesap.</strong> Kullanıcı hesabı yoktur. Her telefon, sunucuya bağlanabilmek için Google Firebase Authentication'dan rastgele, adsız bir teknik kimlik alır. Bunun için ad, e-posta, telefon numarası ya da cihaz kimliği gönderilmez. Bu kimlik aile kurulurken, bir davet açılırken ya da aileye katılırken alınır. Yaş ya da ülke yüzünden durdurulan bir kurulumda da davet açıldığı için adsız kimlik alınmış ve davet sunucudan okunmuş olur; ad, telefon numarası ve doğum bilgisi ise gönderilmez.</li>
+  <li><strong>İnternet.</strong> Aile kurulmadan ya da bir davet açılmadan uygulama internete bağlanmaz.</li>
+</ul>
+
+<h2 id="tr-veriler">3. Ailede paylaşılan veriler</h2>
+<p>Aşağıdaki kayıtlar, en sondaki ebeveynin "son görülme" zamanı dışında, telefonda şifrelenir ve ailenin sunucudaki alanına şifreli olarak yazılır. Sunucuda şifresiz duran teknik bilgiler <a href="#tr-sifre">bölüm 4</a>'tedir.</p>
+
+<div class="svc">
+  <h3>Çocuğun son konumu ve durumu</h3>
+  <dl>
+    <dt>İçerik</dt><dd>Konum (enlem ve boylam), konumun doğruluğu (metre), ölçüm zamanı, son haber zamanı, paylaşım durumu (paylaşıyor, ebeveyn koduyla durduruldu, konum izni yok ya da konum kapalı), pil yüzdesi, şarj olup olmadığı, hareket edip etmediği.</dd>
+    <dt>Kim görür</dt><dd>Yalnızca ailedeki ebeveynler.</dd>
+    <dt>Ne zaman</dt><dd>Hareket ederken 30–60 saniyede bir; dururken 10 dakikada bir; bir yere varınca, oradan ayrılınca ve paylaşım ebeveyn koduyla durdurulunca ya da sürdürülünce hemen. Konum izni ya da konum kapatılırsa bu, bir sonraki 10 dakikalık yoklamada ya da uygulama açılınca gönderilir. Paylaşım ebeveyn koduyla durdurulursa ya da konum izni veya konum kapatılırsa yeni konum alınmaz; ama 10 dakikada bir son bilinen konum, yeni durum ve pil düzeyi yine gönderilir.</dd>
+    <dt>Silinme</dt><dd>Sunucuda yalnızca son kayıt durur; her gönderim bir öncekinin yerine geçer. Çocuk aileden ayrılınca, çıkarılınca, 18 yaşına girince, bir aydan uzun süre hiçbir ebeveyn telefonu görünmeyince ya da aile silinince silinir.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Varış ve ayrılış kayıtları</h3>
+  <dl>
+    <dt>İçerik</dt><dd>Ebeveynlerin haritada eklediği yerlere (en çok 5 yer, örneğin ev ya da okul) varış ve oradan ayrılış: hangi yer, varış mı ayrılış mı, saat kaçta. Son 40 kayıt tutulur.</dd>
+    <dt>Kim görür</dt><dd>Ebeveynler. Kaydı gönderen çocuğun telefonu da okuyabilir.</dd>
+    <dt>Ne zaman</dt><dd>Çocuğun telefonu yerin içinde olup olmadığını kendisi hesaplar ve varış ya da ayrılış olunca gönderir. Rota geçmişi kapalıyken de tutulur. Ebeveyn bir yer için ayrıca açarsa sessiz bir bildirim de alır; bu bildirim başlangıçta kapalıdır.</dd>
+    <dt>Silinme</dt><dd>Yeni kayıtlar eskilerin yerine geçer (son 40). Rota geçmişini kapatmak ya da "Geçmişi sil" bu kayıtları silmez. Çocuk ayrılınca, çıkarılınca, 18 yaşına girince, bir aydan uzun süre ebeveyn telefonu görünmeyince ya da aile silinince silinir.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Yardım çağrısı</h3>
+  <dl>
+    <dt>İçerik</dt><dd>Çocuğun "Yardım iste" düğmesine iki saniye basılı tuttuğu anda telefonun bildiği son konum ve zaman. Yeni ölçüm alınmaz; konum hiç bilinmiyorsa çağrı konumsuz gider. Paylaşım ebeveyn koduyla durdurulmuşsa çağrı, durdurmadan önceki son konumu taşır.</dd>
+    <dt>Kim görür</dt><dd>Ebeveynler ve çağrıyı yapan çocuk. Konumlu bir çağrı açık kaldıkça yeri ve saati ebeveynlerin haritasında kırmızı bir halkayla gösterilir; bildirime dokununca harita oraya gider. Ebeveynlerin telefonunda alarm sesiyle çalan, titreşimli ve bakılana dek yinelenen bir bildirim çıkar. Ses, telefonun alarm ses düzeyiyle çalar; telefon sessiz ya da titreşim modundayken de duyulur (sessiz modda titreşmez). Rahatsız Etmeyin açıkken, orada alarmlara izin veriliyorsa (varsayılan budur) çalar. Ebeveyn bu sesi Ayarlar › Yardım çağrısı ses ayarları ile değiştirebilir ya da kapatabilir; önceki bir sürümde yardım çağrısı bildirimlerini sessize aldıysa ya da kapattıysa bu ayar korunur. Anlık bildirim kapalıysa bildirim, uygulama açılınca görünür.</dd>
+    <dt>Silinme</dt><dd>Bir ebeveyn "Gördüm" deyince ya da çocuk çağrıyı iptal edince silinir. Çocuk ayrılınca, çıkarılınca, 18 yaşına girince, bir aydan uzun süre ebeveyn telefonu görünmeyince ya da aile silinince de silinir.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Rota geçmişi (yalnızca bir ebeveyn açarsa)</h3>
+  <dl>
+    <dt>İçerik</dt><dd>Çocuğun gittiği yolun noktaları: zaman ve yaklaşık 1 metre hassasiyetinde konum. Hareket ederken her gönderimde bir nokta, dururken saatte en çok bir nokta kaydedilir. Noktalar saatlik parçalar hâlinde şifrelenip gönderilir.</dd>
+    <dt>Kim görür</dt><dd>Yalnızca ebeveynler. Bugünü ve önceki 29 günü, gün gün haritada görürler.</dd>
+    <dt>Ne zaman</dt><dd>Başlangıçta kapalıdır. Yalnızca bir ebeveyn Ayarlar › Rota geçmişi ile açar; açınca ailedeki bütün çocuklar için geçerli olur. Açıkken çocuğun ekranında ve bildiriminde yazar. Açılmadan önceki zaman için kayıt yoktur. Hindistan'da açılamaz.</dd>
+    <dt>Silinme</dt><dd>30 günden eski parçalar ailenin kendi telefonlarınca (çocuğun telefonu ve günde bir kez her ebeveynin telefonu) kendiliğinden silinir; bu genellikle parça 30 günlük olduktan sonraki 2 gün içinde olur. Bunun için ailede Ritim Aile kurulu ve internete bağlı en az bir telefon gerekir. Bir aydır hiçbir ebeveyn telefonu görünmezse çocuğun telefonu kendi rotasını siler; üç ay olunca aileyi siler. Bütün telefonlar aileyi silmeden uygulamayı bırakırsa şifreli parçalar, aile anahtarı olmadan okunamaz biçimde, bir aile telefonu uygulamayı yeniden kullanana dek sunucuda kalır. Her şeyi silmek için kaldırmadan önce aileyi sil. Rota geçmişini kapatmak bütün çocukların, "Geçmişi sil" bir çocuğun geçmişini sunucudan ve çocuğun telefonundan siler. Çocuk ayrılınca, çıkarılınca, 18 yaşına girince ya da aile silinince de silinir. Çocuk ayrılırken, 18 yaşına girerken ya da aile silinirken telefon internete bağlı değilse sunucudaki silme, uygulama internete bağlıyken yeniden açılınca yapılır. "Geçmişi sil" ve rota geçmişini kapatmak ise internet ister: bağlantı yoksa silme yapılmaz, yeniden denemen gerekir.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Üye kartları</h3>
+  <dl>
+    <dt>İçerik</dt><dd>Ad (en çok 40 karakter; soyad istenmez), isteğe bağlı telefon numarası, renk, rol, aileye katılma zamanı. Çocuğun kartında ayrıca paylaşımın biteceği ay ve çocuğun "Anladım"a dokunduğu zaman.</dd>
+    <dt>Kim görür</dt><dd>Ailenin bütün üyeleri. Çocuğun telefonu, kardeşlerinin kartları dahil bütün kartları indirir; ama ekranında yalnızca ebeveynlerin adını ve (numara yazıldıysa) arama düğmesini gösterir. Ebeveynler çocukların adını görür ve numarası yazıldıysa arayabilir.</dd>
+    <dt>Silinme</dt><dd>Üye ayrılınca, çıkarılınca ya da aile silinince. Çocuk 18 yaşına girince kartı "bitti" olarak işaretlenir ve ayrılana, çıkarılana ya da aile silinene dek kalır. Adı ya da numarayı sonradan değiştirmek için aileden ayrılıp yeniden katılmak gerekir.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Aile ayarları</h3>
+  <dl>
+    <dt>İçerik</dt><dd>Eklenen yerler (ad, konum, yarıçap), ebeveyn kodunun tek yönlü karması (kodun kendisi saklanmaz), rota geçmişinin açık olup olmadığı, geçmişin silindiği zamanlar, aileden çıkarılan üyelerin rastgele kimlikleri.</dd>
+    <dt>Kim görür</dt><dd>Ailenin bütün üyeleri. Çocuğun telefonu yer ve ebeveyn kodu denetimini internetsiz de yapabilmek için bir kopyasını saklar.</dd>
+    <dt>Silinme</dt><dd>Aile silinince. Çıkarılan üyelerin kimlikleri ve geçmiş silme zamanları aile silinene dek kalır.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Ebeveynin "son görülme" zamanı</h3>
+  <dl>
+    <dt>İçerik</dt><dd>Konum içermeyen tek bir zaman. Zamanı telefon değil sunucu yazar. Şifresizdir (bölüm 4).</dd>
+    <dt>Ne zaman</dt><dd>Ebeveyn telefonu bu zamanı aile kurulurken, uygulama sunucuya bağlanınca (saatte en çok bir kez), uygulama açıkken günde bir kez ve uygulama kapalıyken günlük bir alarmla yeniler.</dd>
+    <dt>Neden</dt><dd>Çocuğun telefonu bu zamana bakarak ebeveyn telefonlarının uzun süredir görünmediğini anlar. Bir haftadan sonra çocuğun ekranında "Yardım çağrın onlara ulaşmayabilir" uyarısı görünür. Bir aydan sonra (ya da ailede hiç ebeveyn kalmadıysa) paylaşım durur, "Yardım iste" düğmesi gizlenir (yerine "Acil durumda yerel acil numarayı ara" notu ve numarası yazılmış her ebeveyn için bir arama düğmesi görünür) ve çocuğun konumu, rotası, varış-ayrılış kayıtları ve açık yardım çağrısı sunucudan silinir; bir ebeveyn telefonu yeniden görününce paylaşım kendiliğinden sürer. Üç aydan sonra çocuğun telefonu aileyi sunucudan tamamen siler.</dd>
+    <dt>Kim görür</dt><dd>Ailenin bütün üyeleri.</dd>
+  </dl>
+</div>
+
+<h2 id="tr-sifre">4. Şifreleme ve sunucunun gördükleri</h2>
+<ul>
+  <li><strong>Uçtan uca şifreleme.</strong> Aileyi kuran ebeveynin telefonu rastgele bir aile anahtarı üretir. <a href="#tr-veriler">Bölüm 3</a>'teki kayıtlar bu anahtarla telefonda şifrelenir (AES-256-GCM) ve sunucuya şifreli gider. Anahtar sunucuya, Google'a ya da bize hiç gönderilmez; yalnızca ailenin telefonlarında ve davet kodlarının içinde bulunur. Ailenin sunucudaki adresi (aile kimliği) bu anahtardan tek yönlü türetilir; adresten anahtar bulunamaz.</li>
+  <li><strong>Sunucuda şifresiz duranlar.</strong> Rastgele aile kimliği; her telefonun rastgele adsız kimliği ve rolü (ebeveyn, çocuk ya da çıkarıldı); bekleyen davetlerin rolü ve oluşturulma zamanı; her üyenin aileye katılırken kullandığı davetin numarası; ebeveynin "son görülme" zamanı; rota parçalarının hangi saate ait olduğu; hangi üyenin hangi kaydı olduğu (örneğin bir çocuğun o an açık bir yardım çağrısı olup olmadığı) ve kayıtların büyüklüğü. Bunların hiçbiri ad, telefon numarası ya da konum içermez.</li>
+  <li><strong>Bağlantı bilgisi.</strong> Sunucu her isteğin zamanını, büyüklüğünü ve hangi kayda gittiğini, Google da isteği gönderen telefonun IP adresini görür. Şifreli kayıtların büyüklüğü ve gönderilme sıklığı, içerikten bağımsız bilgi verebilir: örneğin çocuğun telefonu hareket ederken daha sık gönderir, bir rota parçasının büyüklüğü de o saatte kaç nokta olduğunu kabaca gösterir. Uygulamanın kendi isteklerinde cihaz modeli, reklam kimliği ya da cihaz kimliği gönderilmez.</li>
+  <li><strong>Kim neyi okuyabilir.</strong> Sunucu kuralları; çocuğun konumunu ve rotasını yalnızca ebeveynlerin, varış-ayrılış kayıtlarını ve yardım çağrısını yalnızca ebeveynlerin ve o çocuğun okumasına izin verir. Bir çocuk, kardeşlerinin konumunu, rotasını, kayıtlarını ve yardım çağrısını okuyamaz. Aileden çıkarılan bir telefon hemen engellenir: anahtarı bilse de artık okuyamaz, yazamaz ve aynı kimlikle yeniden katılamaz.</li>
+  <li><strong>Davet kodunu koru.</strong> Davet kodu aile anahtarını taşır. Ebeveyn, davet kodunu QR olarak gösterebilir, panoya kopyalayabilir ya da seçtiği bir uygulamayla (mesaj, e-posta) gönderebilir. Davet sunucuda tek kullanımlıktır ve 24 saat geçerlidir; ama kodun içindeki anahtar ailenin ömrü boyunca değişmez. Kod; mesaj uygulamasının geçmişinde, panoda ya da klavyenin pano geçmişinde, QR kodu tarayıcıda açıldıysa tarayıcı geçmişinde kalabilir. Davet kodunu yalnızca ekleyeceğin kişiyle paylaş; işin bitince mesajı sil.</li>
+</ul>
+
+<h2 id="tr-ebeveyn">5. Ebeveynin telefonu</h2>
+<ul>
+  <li><strong>Kendi konumun gönderilmez.</strong> Ebeveyn telefonu konum iznini yalnızca haritanın köşesindeki kendi yerini gösteren düğmeye ya da bir çocuğun "Pusula" düğmesine dokununca ister; yaklaşık konum da yeter. Konum yalnızca uygulama ekrandayken okunur ve yalnızca haritadaki kendi noktan ile çocuğa yön ve uzaklık göstermek için telefonda kullanılır; enlem-boylamı hiçbir yere gönderilmez ve kaydedilmez. Ama harita senin bölgene gidince o bölgenin harita parçaları OpenFreeMap'ten istenir (aşağıda). Pusula, telefonun yön sensörünü yalnızca pusula açıkken kullanır.</li>
+  <li><strong>Çocukların konumu ve kayıtları telefona yazılmaz.</strong> Ebeveyn telefonu çocukların konumunu, rotasını ve kayıtlarını yalnızca bellekte tutar ve gerektikçe sunucudan yeniden okur. Aynı bildirimi iki kez göstermemek için yalnızca her çocuğa ait birkaç bildirim işareti saklar (örneğin bildirilen son varış-ayrılış kaydının saati); çocuk aileden ayrılınca ya da çıkarılınca bunlar da silinir. Harita kitaplığı, görüntülenen harita parçalarını uygulamanın kendi alanında önbellekte tutar; telefon aileden çıkınca bu önbellek silinir (<a href="#tr-cihaz">bölüm 7</a>).</li>
+  <li><strong>Harita.</strong> Harita parçaları OpenFreeMap'ten gelir (<a href="#tr-servis">bölüm 9</a>). Harita çocukların bulunduğu yere, açık bir yardım çağrısının yerine ya da seçilen günün rotasına odaklanır; kendi yerini gösteren düğmeye dokunursan senin bulunduğun yere gider. Bu yüzden harita parçası istekleri OpenFreeMap'e haritada hangi bölgeye bakıldığını kabaca gösterir; buna senin bulunduğun bölge de dahildir. İsteklerde enlem-boylam, ad ya da kimlik yoktur: harita parçası istekleri yalnızca parçanın numarasını (yakınlık düzeyi ve sırası) taşır; harita stili, yazı tipi ve simge istekleri konum taşımaz. IP adresi ve harita kitaplığının uygulama sürümünü ve Android sürümünü içeren istemci bilgisi (User-Agent) gider. Çocuğun telefonunda harita yoktur.</li>
+  <li><strong>Anlık bildirim (bu sürümde başlangıçta açık).</strong> Açıkken ebeveyn telefonu sunucuyla bağlantıyı açık tutar; böylece yardım çağrısı ve varış-ayrılış bildirimleri uygulama kapalıyken de gelir. Bu sırada küçük bir kalıcı bildirim görünür. Telefon ayrıca, "Temas koptu" uyarısını verebilmek için çocukların son konum kaydını 5 dakikada bir indirip bellekte okur. Kapalıyken bu bildirimler uygulama açılınca görünür. Bu özelliğin, uygulama herkese açılmadan önce sunucudan gelen bildirimlerle değiştirilmesi planlanıyor; değişince bu sayfa güncellenir.</li>
+  <li><strong>Yol tarifi ve arama.</strong> "Yol tarifi", çocuğun son konumunu ve adını senin seçtiğin harita uygulamasına verir. Arama düğmesi telefon numarasını arama ekranına yazar; aramayı sen başlatırsın. Bu uygulamaların kendi gizlilik kuralları geçerlidir.</li>
+  <li><strong>Bildirimler.</strong> Yardım çağrısı ("… yardım istiyor"); açtığın yerler için varış ve ayrılış; "Temas koptu" (çocuktan 30 dakikadır haber yoksa ya da konum izni veya konum kapatıldıysa); çocuk 18 yaşına girince bir bilgi; uygulama iki aydır açılmadıysa hatırlatma. Bildirimlerde koordinat yoktur; çocuğun adı, yer adı ve saat bulunabilir.</li>
+</ul>
+
+<h2 id="tr-cocuktel">6. Çocuğun telefonu</h2>
+<ul>
+  <li><strong>Konum izni.</strong> Paylaşım için kesin konum izni gerekir. Telefon ayrıca "Her zaman izin ver" (arka planda konum) ister; bu izin verilmese de aileye katılınır, ama telefon yeniden başlayınca paylaşım uygulama açılana dek durabilir. Ritim Aile; ebeveynlere yerini göstermek, eklenen yerlere varış ve ayrılışı bildirmek, yardım çağrısını göndermek ve bir ebeveyn açarsa son 30 günün rotasını tutmak için bu telefonun konumunu uygulama kapalıyken ve kullanılmıyorken de toplar. Bu sırada "Konumun ebeveynlerinle paylaşılıyor" bildirimi görünür; bildirimde durdurma düğmesi yoktur. Bildirimler kapatılırsa paylaşım sürer ve uygulamanın ekranında uyarı çıkar.</li>
+  <li><strong>Ne sıklıkla.</strong> Hareket ederken konum 30 saniyede bir okunur. Telefon 5 dakika boyunca yaklaşık 60 metre içinde kalırsa (ölçüm belirsizse en çok 150 metre) sık konum dinleme kapanır. Telefonda "belirgin hareket" algılayıcısı varsa dinleme, telefon yeniden hareket edince açılır; bu algılayıcı yoksa konum 2 dakikada bir, daha az pil harcayan ayarla okunmaya devam eder. 10 dakikada bir kısa bir yoklama yapılır. 500 metreden kötü ölçümler atılır. Uygulama Google Play hizmetlerinin konum kitaplığını içermez; konumu Android'in konum yöneticisinden ister. Telefon konumu GPS, Wi-Fi ve mobil ağla bulur; birçok telefonda bu iş Google Play hizmetleri (Google Konum Doğruluğu) üzerinden yapılır ve telefonun kendi ayarlarına bağlıdır (<a href="#tr-servis">bölüm 9</a>).</li>
+  <li><strong>Durdurma.</strong> Paylaşımı uygulamanın içinden durdurmak ya da aileden ayrılmak için ebeveyn kodu gerekir. Uygulama kapatılmayı ya da silinmeyi engellemez. Paylaşım durdurulursa, konum izni geri alınırsa ya da konum kapatılırsa ebeveynler bunu çocuğun satırında görür. Konum izni ya da konum kapatıldıysa ya da çocuktan 30 dakikadır haber yoksa "Temas koptu" bildirimi alırlar; ebeveyn koduyla durdurma için ayrı bir bildirim gitmez.</li>
+  <li><strong>Telefonda saklananlar.</strong> Son gönderilen konum ve durum, son 40 varış-ayrılış kaydı, aile ayarlarının kopyası (yerler dahil), ebeveynlerin kartları (ad ve numara), açık yardım çağrısı ve rota geçmişi açıksa son 30 günün rota noktaları. Bunlar uygulamanın kendi alanında, şifresiz durur (<a href="#tr-cihaz">bölüm 7</a>).</li>
+  <li><strong>Bildirimler.</strong> Kalıcı paylaşım bildirimi ve paylaşım durunca bir uyarı. Çocuğun bildirimlerinde konum ya da ad yoktur. Bildirimler kapalıyken çocuk aileye katılamaz; sonradan kapatılırsa ekranda uyarı çıkar.</li>
+  <li><strong>18 yaşından sonra.</strong> Paylaşım biter. Çocuğun telefonu bunu fark edince konumu, rotayı, varış-ayrılış kayıtlarını ve yardım çağrısını sunucudan siler; telefondan da son gönderilen konum ve durumu, varış-ayrılış kayıtlarını, rotayı, yardım çağrısını, aile ayarlarının kopyasını (yerler dahil) ve ebeveynlerin kartlarını siler. Gencin telefonunda yalnızca durumu ekranda açıklamak, aileden ayrılabilmek ve sunucudaki silmeyi bitirebilmek için gerekenler kalır: aile anahtarı, kendi kartı ve rolü, adsız teknik kimliği ve birkaç zaman ve sayaç (<a href="#tr-cihaz">bölüm 7</a>). Genç uygulamayı açtığında telefon, aileden çıkarılıp çıkarılmadığını ya da ailenin silinip silinmediğini anlamak için aile bilgilerini sunucudan okur ama telefona yazmaz. "Aileden ayrıl"a dokununca kalanlar da silinir.</li>
+</ul>
+
+<h2 id="tr-cihaz">7. Telefonda saklananlar ve yedekleme</h2>
+<ul>
+  <li>Uygulamanın verileri Android'in Ritim Aile'ye ayırdığı özel alanda durur; başka uygulamalar bu alana erişemez. Uygulama bu alandaki veriyi ayrıca şifrelemez; telefonun kendi depolama şifrelemesi ve ekran kilidi korur.</li>
+  <li>Her iki rolde saklananlar: aile anahtarı, kendi kartın ve rolün, adsız teknik kimliğin ve bağlantı belirteçleri, bazı ayarlar ve zamanlar. Çocuğun telefonunda ayrıca <a href="#tr-cocuktel">bölüm 6</a>'dakiler.</li>
+  <li>Yedekleme kapalıdır: hiçbir veri Google yedeğine ya da yeni telefona aktarmaya girmez. Yeni telefon aileye yeni bir davetle, yeni üye olarak katılır (uygulamadaki "Telefon değiştiriyorum" yardımı bunu anlatır).</li>
+  <li>Aileden ayrıldığında, çıkarıldığında ya da aile silindiğinde telefondaki aile verisi hemen silinir; ebeveynin telefonundaki harita önbelleği (görüntülenen harita parçaları) de silinir. Önbelleğin silinmesi yarım kalırsa (örneğin telefon o sırada kapanırsa) uygulama bunu bir sonraki açılışta tamamlar. Sunucudaki silme o an yapılamazsa, işi bitirebilmek için eski ailenin anahtarı silme tamamlanana dek telefonda kalır; adsız kimliğin yenileme belirteci de kimlik Google'dan silinene dek kalır.</li>
+  <li>Kaybolan ya da bir daha internete bağlanmayan bir telefondaki veriler, telefon bağlanana dek silinemez. Böyle bir telefonu aileden çıkarmak, sunucuya erişimini hemen keser.</li>
+  <li>Uygulamayı kaldırmak telefondaki bütün Ritim Aile verisini siler ama sunucudaki kayıtları silmez (<a href="#tr-silme">bölüm 11</a>).</li>
+</ul>
+
+<h2 id="tr-bildirim">8. Bildirimlerin görünürlüğü</h2>
+<p>Ritim Aile, bildirimlerin kilit ekranındaki görünümünü ayrıca kısıtlamaz; ne kadarının görüneceği telefonunun kilit ekranı bildirim ayarına bağlıdır. Eşleştirilmiş bir akıllı saat ya da bildirimlere erişim izni verdiğin başka bir uygulama da bildirimleri görebilir. İstemezsen bunu telefonunun ayarlarından değiştirebilirsin.</p>
+
+<h2 id="tr-servis">9. Kullanılan servisler</h2>
+<p>Ritim Aile'de reklam, analitik ya da hata raporlama kitaplığı yoktur. Firebase'e kitaplık kullanılmadan, doğrudan şifreli bağlantıyla (HTTPS) bağlanılır.</p>
+
+<div class="svc">
+  <h3>Google Firebase Realtime Database</h3>
+  <dl>
+    <dt>Ne için</dt><dd>Ailenin şifreli kayıtlarını tutmak ve telefonlar arasında iletmek.</dd>
+    <dt>Kim</dt><dd>Google LLC (Google Cloud). Veriler Belçika'daki sunucularda (europe-west1) tutulur. Bu Firebase projesi geliştiricinin Ritim uygulamasıyla ortaktır; Ritim Aile kayıtları ayrı bir bölümde durur.</dd>
+    <dt>Ne gider</dt><dd><a href="#tr-veriler">Bölüm 3</a> ve <a href="#tr-sifre">4</a>'teki kayıtlar (içerik şifreli), isteklerin zamanı, IP adresi ve adsız kimliği taşıyan belirteç.</dd>
+    <dt>Kurallar</dt><dd><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Google Firebase Authentication (adsız giriş)</h3>
+  <dl>
+    <dt>Ne için</dt><dd>Her telefona, sunucuya bağlanabilmesi için rastgele bir teknik kimlik vermek.</dd>
+    <dt>Ne gider</dt><dd>Kimlik isteği, uygulama sunucuyu kullandıkça yaklaşık saatte bir yenilenen belirteç, kimlik artık gerekmeyince onu silme isteği ve IP adresi. Ad, e-posta ya da telefon numarası gönderilmez.</dd>
+    <dt>Google'da kalan</dt><dd>Rastgele kimlik ile oluşturulma ve son kullanım zamanları. Google'ın açıklamasına göre IP adresi ve istemci bilgisi de birkaç hafta tutulur. Firebase Authentication yalnızca ABD'deki veri merkezlerinde çalışır. Bu telefon artık bir ailede değilse (aileden ayrıldıysa ya da çıkarıldığını veya ailenin silindiğini öğrendiyse), sunucudaki silme işleri bittikten sonra uygulama bu kimliği Google'dan da siler; internet yoksa bu, uygulama internete bağlıyken yeniden açılınca yapılır. Uygulama bundan önce kaldırılırsa ya da verileri silinirse kimliği silecek bir şey kalmaz; Google da geliştirici silmedikçe sakladığı için kimlik süresiz kalır (<a href="#tr-saklama">bölüm 10</a>).</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>OpenFreeMap (yalnızca ebeveynin haritası)</h3>
+  <dl>
+    <dt>Ne için</dt><dd>Ebeveynin telefonundaki haritayı çizmek.</dd>
+    <dt>Nereye</dt><dd>OpenFreeMap, <code>tiles.openfreemap.org</code> (Hyperknot Software Kft., Macaristan). Sunucular Almanya ve Finlandiya'dadır (Hetzner); istekler Cloudflare üzerinden geçer. OpenFreeMap'in açıklamasına göre erişim kayıtlarında IP adresi ve istenen adres tutulmaz, ama hata kayıtlarında bulunabilir. Erişim ve hata kayıtları 7 gün, güvenlik olayı kayıtları en çok 30 gün sonra silinir.</dd>
+    <dt>Ne gider</dt><dd>Haritada görüntülenen bölgenin harita parçası istekleri, IP adresi ve harita kitaplığının istemci bilgisi. Koordinat, ad ya da kimlik gönderilmez.</dd>
+    <dt>Kurallar</dt><dd><a href="https://openfreemap.org/privacy/">openfreemap.org/privacy</a></dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>GitHub Pages (davet sayfası)</h3>
+  <dl>
+    <dt>Ne için</dt><dd>Davet QR kodu okutulunca açılan sayfa (<code>ritimapp.github.io/ritim/a/</code>).</dd>
+    <dt>Ne gider</dt><dd>Sayfayı tarayıcıda açan telefonun olağan istek bilgisi (IP adresi, tarayıcı bilgisi). Davet kodu adresin "#" işaretinden sonraki kısmındadır; tarayıcı bu kısmı GitHub'a göndermez. Sayfa başka hiçbir yere istek atmaz ve çerez kullanmaz.</dd>
+    <dt>Kim</dt><dd>GitHub, Inc., ABD.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>E-posta ("Sorun bildir")</h3>
+  <dl>
+    <dt>Ne için</dt><dd>Destek taleplerini almak ve yanıtlamak.</dd>
+    <dt>Ne gider</dt><dd>"Sorun bildir", kendi e-posta uygulamanda bize bir taslak açar. Taslakta uygulama sürümü, rol (ebeveyn ya da çocuk), telefonun markası ve modeli, Android sürümü ve dil-bölge ayarı (örneğin tr-TR) bulunur; konum, ad, kimlik ya da aile bilgisi yoktur. Göndermeden önce görür, değiştirebilir ya da silebilirsin. Uygulama kendisi hiçbir şey göndermez. E-postalar Gmail'de (Google) tutulur.</dd>
+  </dl>
+</div>
+
+<p>Bunların dışında, yalnızca senin seçtiğin uygulamalar devreye girer: davet kodunu gönderdiğin mesaj ya da e-posta uygulaması, yol tarifi için seçtiğin harita uygulaması, arama uygulaması ve haritanın köşesindeki kaynak adlarından (OpenFreeMap, OpenMapTiles, OpenStreetMap) birine dokunursan o sitenin sayfasını açan tarayıcın. Konumu telefonun kendi konum servisi hesaplar. Bu servis telefona göre Google Play hizmetleri olabilir ve telefonun konum ayarına göre (örneğin Google Konum Doğruluğu) Wi-Fi ve baz istasyonu bilgisini Google'a gönderebilir. Bu, Ritim Aile'nin değil telefonunun ayarıdır.</p>
+
+<h2 id="tr-saklama">10. Saklama süreleri</h2>
+<table>
+  <thead><tr><th>Veri</th><th>Ne kadar kalır</th></tr></thead>
+  <tbody>
+    <tr><td>Çocuğun son konumu ve durumu</td><td>Yalnızca son kayıt. Çocuk ayrılana, çıkarılana, 18 yaşına girene, bir aydan uzun süre ebeveyn telefonu görünmeyene ya da aile silinene dek.</td></tr>
+    <tr><td>Varış ve ayrılış kayıtları</td><td>Son 40 kayıt; aynı koşullarla silinir.</td></tr>
+    <tr><td>Yardım çağrısı</td><td>Bir ebeveyn "Gördüm" deyene ya da çocuk iptal edene dek.</td></tr>
+    <tr><td>Rota geçmişi</td><td>30 gün; silmeyi ailenin telefonları yapar (<a href="#tr-veriler">bölüm 3</a>).</td></tr>
+    <tr><td>Üye kartı ve aile ayarları</td><td>Üye ayrılana, çıkarılana ya da aile silinene dek.</td></tr>
+    <tr><td>Kullanılmayan davet</td><td>24 saat sonra kullanılamaz. Kaydı, onu oluşturan telefon aynı rolde yeni bir davet oluşturana, bir üye çıkarılana ya da aile silinene dek kalır.</td></tr>
+    <tr><td>Ebeveynin "son görülme" zamanı</td><td>Yalnızca son zaman; aile silinene dek.</td></tr>
+    <tr><td>Çıkarılan üyenin "çıkarıldı" işareti ve katılırken kullandığı davetin numarası</td><td>"Çıkarıldı" işareti aile silinene dek kalır. Davetin numarası, çıkarılan telefon internete bağlanıp çıkarıldığını öğrenince silinir; o telefon bir daha bağlanmazsa aile silinene dek kalır.</td></tr>
+    <tr><td>Adsız teknik kimlik (Google'da)</td><td>Bu telefon artık bir ailede değilse (aileden ayrıldıysa ya da çıkarıldığını veya ailenin silindiğini öğrendiyse), sunucudaki silme işleri bittikten sonra uygulama tarafından Google'dan silinir (internet yoksa uygulama internete bağlıyken yeniden açılınca). Sonraki aile için genellikle yeni bir kimlik alınır. Aynı kimlik yeni ailede iki durumda kullanılabilir: çocuğun telefonu başka bir ailenin davetiyle doğrudan o aileye geçerse ya da önceki ailenin sunucudaki silmesi bitmeden (örneğin bağlantı yokken ayrıldıktan hemen sonra) yeni bir aile kurulursa veya bir aileye (aynı aileye yeniden de) katılınırsa. 18 yaşına giren genç ayrılana, çıkarılana ya da aile silinene dek ailede kaldığı için kimliği de o zamana dek kalır. Bir davet açılıp aileye katılınmazsa kimlik, katılma ekranı kapanınca ya da uygulama aile olmadan yeniden açılınca silinir (internet yoksa uygulama internete bağlıyken açılınca). Uygulama, kimlik silinmeden kaldırılırsa ya da verileri silinirse (örneğin aileden ayrılmadan) kimlik Google'da süresiz kalır.</td></tr>
+    <tr><td>Telefondaki veriler</td><td>Aileden ayrılınca, çıkarılınca, aile silinince ya da uygulama kaldırılınca silinir. Çocuk 18 yaşına girince son gönderilen konum ve durum, varış-ayrılış kayıtları, rota, yardım çağrısı, aile ayarlarının kopyası ve ebeveyn kartları telefondan silinir; aile anahtarı, kendi kartı ve adsız teknik kimliği ise genç "Aileden ayrıl"a dokunana, çıkarılana ya da aile silinene dek kalır. Ebeveynin telefonundaki harita önbelleği de aileden ayrılınca, çıkarılınca, aile silinince ya da uygulama kaldırılınca silinir; telefon ailedeyken önbellek dolunca eski parçalar atılır.</td></tr>
+    <tr><td>Servislerin kendi kayıtları (IP adresi gibi)</td><td>O servislerin kuralları geçerlidir (OpenFreeMap 7 gün, güvenlik olaylarında en çok 30 gün; Google, Firebase Authentication'daki IP adresleri için birkaç hafta olarak açıklıyor).</td></tr>
+    <tr><td>Bize yazdığın e-postalar</td><td>Talebin sonuçlandıktan sonra en geç 1 yıl; istersen hemen silinir.</td></tr>
+  </tbody>
+</table>
+<p class="note">Sunucuda süre dolunca kendiliğinden silen bir iş yoktur; yukarıdaki silmeleri ailenin telefonları yapar. Ailenin bütün telefonları aileyi silmeden uygulamayı bırakırsa ailenin kayıtları, aile anahtarı olmadan okunamaz biçimde sunucuda kalır. Her şeyi silmek için uygulamayı kaldırmadan önce aileyi sil.</p>
+
+<h2 id="tr-silme">11. Verilerini silme ve izinleri geri alma</h2>
+<ul>
+  <li><strong>Çocuğun telefonunda:</strong> Ebeveyn ayarları (ebeveyn kodu gerekir) › Aileden ayrıl. Çocuğun konumu, rotası, varış-ayrılış kayıtları, yardım çağrısı, kartı ve üyeliği sunucudan, aile verisi telefondan silinir. 18 yaşına girdikten sonra genç kod olmadan ayrılabilir.</li>
+  <li><strong>Ebeveynin telefonunda:</strong>
+    <ul>
+      <li>Bir çocuğu çıkar: çocuğun konumu, rotası, varış-ayrılış kayıtları, yardım çağrısı ve kartı sunucudan silinir; çocuğun telefonunda paylaşım durur.</li>
+      <li>"Geçmişi sil": bir çocuğun bütün rota geçmişi sunucudan ve çocuğun telefonundan silinir.</li>
+      <li>Rota geçmişini kapat: bütün çocukların rota geçmişi silinir.</li>
+      <li>Başka bir ebeveyni çıkar (ebeveyn kodu gerekir).</li>
+      <li>Ayarlar › Aileden ayrıl (ailede başka bir ebeveyn varsa).</li>
+      <li>Ayarlar › Aileyi sil: ailenin sunucudaki bütün verisi silinir ve bütün telefonlarda paylaşım durur. Geri alınamaz.</li>
+    </ul>
+  </li>
+  <li>Aileden ayrılırken ya da aileyi silerken internet yoksa telefondaki veriler hemen silinir; sunucudaki silme ve adsız kimliğin Google'dan silinmesi bekler ve uygulama bunu ekranda söyler. O zamana dek ailenin öteki telefonlarında bir şey değişmez: ayrılan telefonun sunucudaki kayıtları görünmeye devam eder; aile silindiyse öteki telefonlarda paylaşım da sürer. Bunlar, internete bağlıyken "Yeniden dene"ye dokunduğunda ya da uygulamayı yeniden açtığında yapılır; çocuk 18 yaşına girdiğinde bağlantı yoksa sunucudaki silme de böyle bekler. Bunu yapmadan uygulamayı kaldırma. Telefonun adsız kimliği bu arada geçersiz olursa (Google artık kabul etmezse) bekleyen sunucu silmesi bir daha yapılamaz ve o kayıtlar sunucuda kalır; bunları ailedeki bir ebeveyn o üyeyi "Çıkar" ile çıkararak ya da aileyi silerek silebilir. Çocuğu çıkarmak, "Geçmişi sil" ve rota geçmişini kapatmak için internet gerekir; bağlantı yoksa hiçbir şey silinmez ve uygulama bunu söyler, bağlanınca yeniden dene.</li>
+  <li><strong>Uygulamayı kaldırmadan önce:</strong> Kaldırmak yalnızca telefondaki veriyi siler. Sunucudaki kayıtların da silinmesi için önce aileden ayrıl ya da ebeveynsen aileyi sil. Ayrılmadan kaldırılan bir çocuk telefonunun kayıtlarını bir ebeveyn "Çıkar" ile silebilir. Bu durumda o telefonun Google'daki adsız kimliği silinemez.</li>
+  <li><strong>Bize yazarak:</strong> Kayıtlar rastgele kimlikler altında ve şifreli durduğu için bir kişinin kaydını adından, telefon numarasından ya da e-posta adresinden bulamayız ve içeriğini göremeyiz. Bu yüzden en hızlı yol uygulamanın kendisidir. Uygulama elinde değilse ya da silmede sorun yaşıyorsan, uygulamayı yeniden kurmadan <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a> adresine "Ritim Aile silme talebi" konulu bir e-posta göndererek silme isteyebilirsin. Ailenin kaydını ancak verdiğin bilgilerle (örneğin aileyi kurduğun ya da katıldığın gün) bulabiliriz; bulursak 30 gün içinde sileriz, bulamazsak bunu sana açıkça yazarız.</li>
+  <li><strong>Silmeden sonra kalanlar:</strong> çıkarılan üyenin rastgele kimliği ve "çıkarıldı" işareti (aile silinene dek); çıkarılan üyenin katılırken kullandığı davetin numarası (o telefon internete bağlanıp çıkarıldığını öğrenene dek, bağlanmazsa aile silinene dek); rota geçmişi silinmiş ya da kapatılmış bir çocuk ayrıldıysa, şifreli aile ayarlarında onun rastgele kimliği ve silme zamanı (aile silinene dek); uygulama, silme bitmeden kaldırıldıysa ya da verileri silindiyse Google'daki adsız teknik kimlik (süresiz); bize yazdığın e-postalar (en geç 1 yıl); servislerin kendi kayıtları (<a href="#tr-saklama">bölüm 10</a>).</li>
+  <li><strong>İzinler:</strong> Konum ve bildirim izinlerini telefonunun ayarlarından istediğin an geri alabilirsin. Çocuğun telefonunda konum izni geri alınırsa paylaşım durur ve ebeveynler bunu görür.</li>
+  <li>Üçüncü taraf servislerin kayıtları (<a href="#tr-servis">bölüm 9</a>) o servislerin kurallarına tabidir; Ritim Aile onları silemez.</li>
+</ul>
+
+<h2 id="tr-guvenlik">12. Güvenlik</h2>
+<ul>
+  <li>Bütün bağlantılar şifrelidir (HTTPS); şifresiz bağlantıya izin verilmez.</li>
+  <li>Ailenin kayıtları uçtan uca şifrelidir (AES-256-GCM). Sunucu kuralları konumu ve rotayı yalnızca ebeveynlerin okumasına izin verir. Her telefon kendi kartını yazar; çocuğun telefonu kendi konumunu, rotasını, varış-ayrılış kayıtlarını ve yardım çağrısını yazar. Ebeveynler ayrıca aile ayarlarını ve "son görülme" zamanını yazabilir, davet oluşturabilir, üye çıkarabilir, çocukların kayıtlarını silebilir ve aileyi silebilir. Ebeveyn telefonları üç aydır görünmeyen bir aileyi çocuğun telefonu da silebilir.</li>
+  <li>Ebeveyn kodu (4 hane), çocuğun telefonunda paylaşımın kazara durdurulmasını önlemek içindir; güçlü bir güvenlik önlemi değildir. 5 yanlış denemeden sonra 1 dakika beklenir.</li>
+  <li>Davet kodunu yalnızca ekleyeceğin kişiyle paylaş (<a href="#tr-sifre">bölüm 4</a>). Telefonuna ekran kilidi koy.</li>
+  <li>Uygulamanın ekranları (harita, davet QR kodu) ekran görüntüsünde ve son uygulamalar listesinde görünebilir.</li>
+</ul>
+
+<h2 id="tr-cocuk">13. Çocuklar ve yaş</h2>
+<p>Ritim Aile, ebeveynlerin ve yasal velilerin 13–17 yaşındaki çocuklarının konumunu görmesi içindir. 13 yaşından küçük çocuklara yönelik değildir ve uygulama 13 yaşından küçük bir çocuğun eklenmesine izin vermez. Çocuğun verisi, ebeveyn ya da yasal veli çocuğun telefonunda onay verdikten sonra paylaşılır; çocuk da neyin paylaşılacağını kendi ekranında okur. Paylaşım, çocuğun 18 yaşına girdiği ayın başında kendiliğinden biter ve ebeveynler artık konumunu görmez. Çocuğun telefonu bunu fark edince çocuğun konumunu, varış-ayrılış kayıtlarını, yardım çağrısını ve rota geçmişini sunucudan siler ve ebeveynlere bir bildirim gider. Telefon kapalıysa ya da internete bağlı değilse silme daha sonra yapılır; bunun için gencin uygulamayı internete bağlıyken açması gerekebilir. Ritim Aile yetişkinleri izlemek için kullanılamaz. 13 yaşından küçük bir çocuğun eklendiğini fark eden ebeveyn, çocuğu "Çıkar" ile hemen silebilir.</p>
+
+<h2 id="tr-kvkk">14. KVKK aydınlatma metni</h2>
+<p>Bu bölüm, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi gereği hazırlanmıştır.</p>
+
+<h3>Veri sorumlusu</h3>
+<p>Adil Baştuğ, bireysel geliştirici, Türkiye.<br>
+E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a><br>
+Veri sorumlusu temsilcisi yoktur.</p>
+<p class="note">Ailenin kayıtları uçtan uca şifreli olduğu için geliştirici bu kayıtların içeriğine erişemez. Bu metin; sunucuda şifresiz duran teknik bilgiler, servislere giden veriler ve bize yazdığın e-postalar dahil Ritim Aile'nin bütün veri işlemelerini anlatmak için hazırlanmıştır.</p>
+
+<h3>İşlenen kişisel veriler</h3>
+<ul>
+  <li><strong>Kimlik ve iletişim verisi:</strong> ad (soyad istenmez), isteğe bağlı telefon numarası.</li>
+  <li><strong>Konum verisi:</strong> çocuğun konumu ve konumun doğruluğu, varış-ayrılış kayıtları, yardım çağrısındaki konum, bir ebeveyn açarsa son 30 günün rotası; ebeveynlerin eklediği yerler. Ebeveynin kendi konumu yalnızca kendi telefonunda kullanılır ve gönderilmez; harita o bölgeye gidince o bölgenin harita parçaları OpenFreeMap'ten istenir (<a href="#tr-servis">bölüm 9</a>).</li>
+  <li><strong>Çocuğun yaşına ilişkin veri:</strong> kurulumda girilen doğum ayı ve yılı (yalnızca telefonda yaş denetimi için kullanılır; saklanmaz ve gönderilmez) ve paylaşımın biteceği ay (doğum ayı ve yılı bundan çıkarılabilir).</li>
+  <li><strong>Ülke verisi:</strong> telefonun SIM kartından, mobil ağından ya da dil ayarından anlaşılan ülke; yalnızca telefonda kullanılır, gönderilmez.</li>
+  <li><strong>Cihaz ve durum verisi:</strong> pil düzeyi, şarj durumu, hareket durumu, paylaşım durumu ve zamanlar; "Sorun bildir" ile bize e-posta gönderirsen taslaktaki uygulama sürümü, rol, telefonun markası ve modeli, Android sürümü ve dil-bölge ayarı.</li>
+  <li><strong>İşlem güvenliği verisi:</strong> rastgele aile ve üye kimlikleri, roller, bağlantı belirteçleri, IP adresi ve istek kayıtları, ebeveyn kodunun karması, çocuğun bilgilendirme ekranında "Anladım"a dokunduğu zaman.</li>
+  <li><strong>İletişim verisi:</strong> bize yazarsan e-posta adresin ve yazışmanın içeriği.</li>
+</ul>
+
+<h3>Toplama yöntemi</h3>
+<p>Uygulamaya girilenler; çocuğun telefonunda, verilen izinle konum servisinden, hareket sensöründen ve pil bilgisinden otomatik olarak alınanlar; ebeveynin telefonunda, verilen izinle konum servisinden ve yön sensöründen alınanlar (yalnızca o telefonda kullanılır); ülke için SIM kartı, mobil ağ ve dil ayarı; bize gönderilen e-postalar. Veriler telefonlarda otomatik yollarla işlenir ve şifrelenerek sunucuya gönderilir.</p>
+
+<h3>İşleme amaçları</h3>
+<ol>
+  <li>Çocuğun konumunu, durumunu ve pil düzeyini ailedeki ebeveynlere göstermek.</li>
+  <li>Ebeveynlerin eklediği yerlere varış ve ayrılışı bildirmek.</li>
+  <li>Çocuğun yardım çağrısını ebeveynlere iletmek.</li>
+  <li>Bir ebeveyn açarsa son 30 günün rotasını ebeveynlere göstermek.</li>
+  <li>Aileyi kurmak, üyeleri eklemek ve çıkarmak, telefonların kimliğini doğrulamak ve kayıtları yetkisiz erişime karşı korumak.</li>
+  <li>Çocuğun yaşına göre paylaşımı başlatmamak ya da 18 yaşında bitirmek; ebeveyn telefonları uzun süre görünmezse çocuğu uyarmak, paylaşımı durdurmak ve verileri silmek.</li>
+  <li>Destek taleplerini yanıtlamak.</li>
+</ol>
+
+<h3>Hukuki sebepler</h3>
+<ul>
+  <li>Çocuğun konum ve durum verileri (amaç 1–4): çocuğun ebeveyninin ya da yasal velisinin, çocuğun telefonunda kurulum sırasında verdiği açık rıza (KVKK md. 5/1). Rıza; çocuğu aileden çıkararak, rota geçmişini kapatarak ya da aileyi silerek istendiği an geri alınabilir.</li>
+  <li>Aileyi kurmak, işletmek ve korumak (amaç 5 ve 6): KVKK md. 5/2-(c), kullanılan hizmetin ifasıyla doğrudan ilgili ve gerekli olması; güvenlik ve istek kayıtları için ayrıca md. 5/2-(f), temel hak ve özgürlüklere zarar vermemek kaydıyla meşru menfaat.</li>
+  <li>Destek e-postalarını yanıtlamak (amaç 7): KVKK md. 5/2-(f), talebine yanıt verebilmemiz için meşru menfaat.</li>
+</ul>
+
+<h3>Kişisel verilerin aktarılması</h3>
+<ul>
+  <li><strong>Yurt içi:</strong> Çocuğun konumu ve durumu, varış-ayrılış kayıtları, yardım çağrısı ve rotası, uygulamanın amacı gereği ailedeki ebeveynlere; üye kartları (ad ve isteğe bağlı telefon numarası) ailenin bütün üyelerine iletilir. Ebeveyn "Yol tarifi"ne dokunursa çocuğun son konumu ve adı, ebeveynin seçtiği harita uygulamasına geçer. Bunların dışında kişisel verilerin yurt içinde kimseye aktarılmaz.</li>
+  <li><strong>Yurt dışı:</strong> Ailenin şifreli kayıtları ve bağlantı bilgisi Google'ın Belçika'daki sunucularına (Firebase), adsız kimlik işlemleri Google'ın ABD'deki veri merkezlerine gider; Google bu verileri ABD'de ve başka ülkelerde de işleyebilir. Ebeveynin haritası için harita parçası istekleri OpenFreeMap'e (Macaristan; sunucular Almanya ve Finlandiya'da, istekler ABD şirketi Cloudflare üzerinden geçer), davet sayfasını tarayıcıda açan telefonun isteği GitHub'a (ABD) gider. Bize yazdığın e-postalar Gmail'de (Google) tutulur.</li>
+  <li>Bu aktarımlar, uygulamanın kullanıcının istediği işlevi yerine getirebilmesi için gereklidir ve düzenli olarak yapılır. Ailenin kayıtlarının içeriği şifreli gider; Google içeriği okuyamaz.</li>
+  <li><strong>Olası riskler:</strong> Bu ülkelerde Türkiye'dekiyle aynı koruma düzeyi bulunmayabilir. Servisler IP adresini ve isteği kendi kurallarına göre kaydedebilir. O ülkelerde hak aramak zor olabilir.</li>
+</ul>
+
+<h3>KVKK md. 11 kapsamındaki hakların</h3>
+<p>Veri sorumlusuna başvurarak şu haklarını kullanabilirsin:</p>
+<ol type="a">
+  <li>Kişisel verilerinin işlenip işlenmediğini öğrenme,</li>
+  <li>İşlenmişse buna ilişkin bilgi isteme,</li>
+  <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+  <li>Yurt içinde ya da yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
+  <li>Eksik ya da yanlış işlenmişse düzeltilmesini isteme,</li>
+  <li>KVKK md. 7'deki şartlar çerçevesinde silinmesini ya da yok edilmesini isteme,</li>
+  <li>Düzeltme, silme ya da yok etme işlemlerinin, verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
+  <li>Yalnızca otomatik sistemlerle analiz edilmesi sonucunda aleyhine bir sonuç çıkmasına itiraz etme,</li>
+  <li>Kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini isteme.</li>
+</ol>
+
+<h3>Başvuru yolu</h3>
+<ul>
+  <li>Talebini <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a> adresine e-postayla iletebilirsin. Yazılı başvuru ya da KEP gibi KVKK'nın tanıdığı öteki yollarla başvurmak istersen bu adrese yaz; başvurun için posta adresini bildiririz. Başvuruda adını soyadını, iletişim bilgini ve talebini açıkça yaz. Kimliğini doğrulamak için ek bilgi isteyebiliriz.</li>
+  <li>Talebini en kısa sürede ve en geç 30 gün içinde ücretsiz sonuçlandırırız. İşlem ayrıca bir maliyet gerektirirse Kurul'un belirlediği tarifedeki ücret alınabilir (KVKK md. 13).</li>
+  <li>Ailenin kayıtlarının içeriğini göremediğimiz ve bir kişinin kaydını adından bulamadığımız için, verileri görmek, düzeltmek ya da silmek için en hızlı yol uygulamanın kendisidir (<a href="#tr-silme">bölüm 11</a>).</li>
+  <li>Başvurun reddedilirse, yanıtı yetersiz bulursan ya da süresinde yanıt alamazsan, yanıtı öğrendiğin tarihten itibaren 30 gün ve her hâlde başvuru tarihinden itibaren 60 gün içinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsin (KVKK md. 14, <a href="https://www.kvkk.gov.tr">kvkk.gov.tr</a>).</li>
+</ul>
+
+<h2 id="tr-ab">15. AB, Birleşik Krallık ve Brezilya'daki kullanıcılar</h2>
+<p>Bu bölüm, Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR), Birleşik Krallık GDPR'ı ve Brezilya Kişisel Verileri Koruma Kanunu (LGPD) kapsamındaki kullanıcılar içindir; öteki bölümler de geçerlidir.</p>
+<ul>
+  <li><strong>Veri sorumlusu:</strong> <a href="#tr-gelistirici">bölüm 1</a>. Uygulama şimdilik bu ülkelerde sunulmuyor. AB ve Birleşik Krallık temsilcisinin (GDPR md. 27) ve Brezilya veri koruma sorumlusunun (encarregado, LGPD md. 41) bilgileri, uygulama orada sunulmadan önce buraya eklenecektir.</li>
+  <li><strong>Hukuki dayanaklar:</strong> Çocuğun konum ve durum verileri için ebeveyn sorumluluğu taşıyan kişinin onayı (GDPR md. 6(1)(a); LGPD md. 7/I); çocuğun verisi, çocuğun üstün yararı gözetilerek işlenir (LGPD md. 14). Aileyi kurmak ve işletmek için kullanıcının istediği hizmetin sunulması (GDPR md. 6(1)(b)). Güvenlik kayıtları için hizmeti kötüye kullanıma karşı korumak, destek yazışmaları için talebine yanıt verebilmek meşru menfaatimizdir (GDPR md. 6(1)(f)).</li>
+  <li><strong>Verilerin gerekliliği:</strong> Uygulamayı kullanmak için ad, çocukta ayrıca doğum ayı ve yılı girmek; aileyi kurarken 4 haneli bir ebeveyn kodu belirlemek; çocuğun telefonunda kesin konum ve bildirim izni vermek gerekir. Bunlar olmadan aileye katılınamaz ya da paylaşım başlamaz. Telefon numarası isteğe bağlıdır; yazılmazsa yalnızca arama düğmesi görünmez. Bu verileri vermek yasal bir zorunluluk değildir.</li>
+  <li><strong>Hakların:</strong> erişim, düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği, itiraz ve onayı geri alma. Onayı geri almak için çocuğu çıkar, rota geçmişini kapat ya da aileyi sil; geri alma, önceki işlemlerin hukuka uygunluğunu etkilemez. Adı ya da numarayı düzeltmek için aileden ayrılıp yeniden katılmak gerekir.</li>
+  <li><strong>Uygulamada:</strong> Kayıtları bir kişiyle eşleştiremediğimiz ve içeriklerini göremediğimiz için (<a href="#tr-silme">bölüm 11</a>), erişim, düzeltme, silme ve taşınabilirlik taleplerini ancak kaydı bulmamızı sağlayan bilgi verirsen yerine getirebiliriz (GDPR md. 11(2)). Veriler uygulamada ailenin ebeveynlerine görünür, silme de uygulamanın içinden yapılır. Çocuğun konumu ve rotası yalnızca ebeveynlerin uygulamasında görünür; çocuk kendi verisini görmek ya da sildirmek için ebeveyninden isteyebilir ya da bize yazabilir.</li>
+  <li><strong>Şikâyet:</strong> Yaşadığın ülkenin veri koruma otoritesine şikâyette bulunabilirsin (Birleşik Krallık'ta ICO, Brezilya'da ANPD).</li>
+  <li><strong>Aktarım:</strong> Ailenin kayıtları AB'de (Belçika), adsız kimlik kayıtları ABD'de tutulur. Google, GitHub ve OpenFreeMap'in kullandığı Cloudflare verileri ABD'de de işleyebilir. AB'den yapılan aktarımlar için Google ve GitHub, AB–ABD Veri Gizliliği Çerçevesi'ne ve standart sözleşme maddelerine; Birleşik Krallık'tan yapılanlar için Çerçeve'nin Birleşik Krallık ekine dayanır.</li>
+  <li><strong>Otomatik işler:</strong> Telefonda şunlar otomatik yapılır: yaş ve ülke denetimi; çocuk 18 yaşına girince paylaşımın bitmesi; eklenen yerlere varış ve ayrılışın belirlenmesi; ebeveyn telefonları bir ay görünmeyince ya da ailede ebeveyn kalmayınca paylaşımın durması, "Yardım iste" düğmesinin gizlenmesi ve çocuğun verilerinin sunucudan silinmesi; üç ay görünmeyince ailenin silinmesi (<a href="#tr-veriler">bölüm 3</a>). Bunların dışında otomatik karar ya da profil çıkarma yoktur.</li>
+</ul>
+
+<h2 id="tr-degisiklik">16. Değişiklikler</h2>
+<p>Bu politika değişirse güncel hâli bu sayfada yayımlanır ve yukarıdaki tarih yenilenir. Bir güncelleme yeni bir veri işleyecekse bu sayfa o güncelleme çıkmadan yenilenir. Önemli değişiklikleri uygulamanın güncelleme notlarında da duyururuz. Bu sayfa uygulamanın kapalı test sürümünü de anlatır; "Anlık bildirim" sunucudan gelen bildirimlerle değiştirildiğinde bölüm 5 ve 9 güncellenecektir.</p>
+
+<h2 id="tr-iletisim">17. İletişim</h2>
+<p>Adil Baştuğ · <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
+
+<p class="top"><a href="#tr">↑ Başa dön</a> · <a href="#en" hreflang="en" lang="en">English version</a></p>
+</section>
+
+<!-- ============================ ENGLISH ============================ -->
+<section class="lang" id="en" lang="en">
+
+<h1>Ritim Family Privacy Policy</h1>
+<p class="meta">Effective date: 26 December 2026 · Last updated: 26 December 2026</p>
+
+<p>This policy explains what data the Ritim Family app (Turkish name "Ritim Aile", package name <code>com.ritim.family</code>) processes and how. Ritim Family is a family app that lets parents see where their 13–17-year-old children are, and lets a child ask for help with one press. It is a separate app from Ritim; Ritim's privacy policy is <a href="gizlilik.html#en">on a separate page</a>. Ritim Family is developed by Adil Baştuğ (individual developer, Türkiye). In this policy, "we" means the developer and "you" means the parent or child using the app.</p>
+
+<div class="summary">
+  <strong>In short</strong>
+  <ul>
+    <li>Sharing is not hidden from the child: while it is on, a permanent notification is shown on the child's phone. If notifications are later turned off in the phone's settings, sharing continues but the notification is not shown; when the app is opened, its screen shows a warning about this. A parent or legal guardian does the setup and gives approval on the child's phone, and the child reads on their own screen what will be shared.</li>
+    <li>There is no e-mail, password or user account. There are no ads. No usage statistics (analytics) or crash reports are collected.</li>
+    <li>The child's location, battery level, arrivals at and departures from places that were added, help calls and, if a parent turns it on, the route of the last 30 days are shown to the parents in the family. This data is encrypted on the phone and stored encrypted on a Google Firebase server (Belgium, EU). The key exists only on the family's phones and inside invite codes; neither we nor Google can read the content.</li>
+    <li>Parents' locations (latitude and longitude) are never sent.</li>
+    <li>The server sees some technical data in plain form: random family and member IDs, roles, some timestamps and the IP address requests come from (see <a href="#en-encryption">section 4</a>).</li>
+    <li>Sharing ends by itself at the start of the month in which the child turns 18. Leaving the family, removing a child, deleting route history and deleting the family are done inside the app (see <a href="#en-delete">section 11</a>).</li>
+    <li>We only receive your e-mail if you write to us.</li>
+  </ul>
+</div>
+
+<nav aria-label="Contents">
+  <ol class="toc">
+    <li><a href="#en-developer">Developer and contact</a></li>
+    <li><a href="#en-how">How the app works</a></li>
+    <li><a href="#en-data">Data shared in the family</a></li>
+    <li><a href="#en-encryption">Encryption and what the server sees</a></li>
+    <li><a href="#en-parent">The parent's phone</a></li>
+    <li><a href="#en-childphone">The child's phone</a></li>
+    <li><a href="#en-device">Stored on the phone, and backup</a></li>
+    <li><a href="#en-notifications">Visibility of notifications</a></li>
+    <li><a href="#en-services">Services used</a></li>
+    <li><a href="#en-retention">Retention</a></li>
+    <li><a href="#en-delete">Deletion and revoking permissions</a></li>
+    <li><a href="#en-security">Security</a></li>
+    <li><a href="#en-children">Children and age</a></li>
+    <li><a href="#en-kvkk">Information notice under Turkish law (KVKK)</a></li>
+    <li><a href="#en-gdpr">EU, United Kingdom and Brazil</a></li>
+    <li><a href="#en-changes">Changes</a></li>
+    <li><a href="#en-contact">Contact</a></li>
+  </ol>
+</nav>
+
+<h2 id="en-developer">1. Developer and contact</h2>
+<p>Developer and data controller: Adil Baştuğ, individual developer, Türkiye.<br>
+E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
+<p>You can write to this address with any privacy question or request. Ritim Family is not offered for now in the European Economic Area (the EU countries, Iceland, Liechtenstein and Norway), the United Kingdom or Brazil. Before it is offered there, the name and contact details of the representative for the European Union and the United Kingdom (GDPR Art. 27) and of the data protection officer for Brazil (encarregado, LGPD Art. 41) will be added to this page.</p>
+
+<h2 id="en-how">2. How the app works</h2>
+<ul>
+  <li><strong>Roles.</strong> A family has parents and children. A parent sets up the family on their own phone and adds a second parent and the children with an invite code. The child role is only for ages 13–17. Parents do not see each other's location, and a child does not see the parents' location.</li>
+  <li><strong>Setting up a child.</strong> The parent does the setup on the child's phone. They read the screen that explains what will be shared; enter the child's name, optionally this phone's number, and the child's birth month and year; and tick "I am this child's parent or legal guardian and I approve sharing this phone's location." Then they hand the phone to the child, who reads their own information screen and taps "I understand". The time of that tap is written into the child's encrypted card as a record that the child was informed. The parent's tick is not recorded separately.</li>
+  <li><strong>Age.</strong> The birth month and year are used only on the phone, for the age check, and are not stored. The only thing stored is the month in which sharing ends, that is, the month the child turns 18; the child's birth month and year can be worked out from it. A child under 13 cannot be added, and child setup on that phone is then locked for 24 hours. Someone who turns 18 this month or earlier cannot be added as a child.</li>
+  <li><strong>Country.</strong> The phone works out its country from the SIM card, the mobile network or the language setting; the country is not sent to the server. Child setup is closed for now in South Korea, Russia, Indonesia, Saudi Arabia and Egypt. Route history cannot be turned on in India.</li>
+  <li><strong>Account.</strong> There is no user account. To connect to the server, each phone gets a random, anonymous technical ID from Google Firebase Authentication. No name, e-mail, phone number or device identifier is sent for this. The ID is obtained when a family is created, when an invite is opened or when joining a family. When setup is stopped because of age or country, the invite has already been opened, so the anonymous ID has been obtained and the invite has been read from the server; the name, the phone number and the birth month and year are not sent.</li>
+  <li><strong>Internet.</strong> The app does not connect to the internet until a family is created or an invite is opened.</li>
+</ul>
+
+<h2 id="en-data">3. Data shared in the family</h2>
+<p>Except for the parent's "last seen" time at the end, the records below are encrypted on the phone and written, encrypted, to the family's area on the server. Technical data kept in plain form on the server is described in <a href="#en-encryption">section 4</a>.</p>
+
+<div class="svc">
+  <h3>The child's latest location and status</h3>
+  <dl>
+    <dt>Content</dt><dd>Location (latitude and longitude), its accuracy in metres, the time it was measured, the time last heard from, the sharing status (sharing, stopped with the parent code, no location permission, or location off), battery percentage, whether it is charging, and whether the phone is moving.</dd>
+    <dt>Who sees it</dt><dd>Only the parents in the family.</dd>
+    <dt>When</dt><dd>Every 30–60 seconds while moving; every 10 minutes while still; immediately on arriving at or leaving a place, and when sharing is stopped or resumed with the parent code. If the location permission or location is turned off, this is sent at the next 10-minute check or when the app is opened. If sharing is stopped with the parent code, or the location permission or location is turned off, no new location is taken; but every 10 minutes the last known location, the new status and the battery level are still sent.</dd>
+    <dt>Deletion</dt><dd>Only the latest record is kept on the server; each update replaces the previous one. It is deleted when the child leaves the family, is removed, turns 18, when no parent phone has been seen for more than a month, or when the family is deleted.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Arrival and departure records</h3>
+  <dl>
+    <dt>Content</dt><dd>Arrivals at and departures from places the parents added on the map (up to 5 places, such as home or school): which place, arrival or departure, and the time. The last 40 records are kept.</dd>
+    <dt>Who sees it</dt><dd>The parents. The child's phone that sent the records can read them too.</dd>
+    <dt>When</dt><dd>The child's phone itself works out whether it is inside a place and sends a record on arrival or departure. Records are kept even when route history is off. If a parent turns it on for a place, they also get a silent notification; this is off by default.</dd>
+    <dt>Deletion</dt><dd>New records replace old ones (last 40). Turning route history off or "Delete history" does not delete these records. They are deleted when the child leaves, is removed, turns 18, when no parent phone has been seen for more than a month, or when the family is deleted.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Help call</h3>
+  <dl>
+    <dt>Content</dt><dd>The last location the phone knows at the moment the child presses and holds "Ask for help" for two seconds, and the time. No new reading is taken; if no location is known, the call is sent without one. If sharing was stopped with the parent code, the call carries the last location from before the stop.</dd>
+    <dt>Who sees it</dt><dd>The parents and the child who made the call. While a call with a location is open, its location and time are shown on the parents' map with a red circle; tapping the notification moves the map there. The parents' phones show a notification that rings with an alarm sound, vibrates and repeats until someone looks at it. It plays at the phone's alarm volume, so it is heard even when the phone is on silent or vibrate (in silent mode it does not vibrate). During Do Not Disturb it rings if alarms are allowed there (the default). A parent can change or turn off this sound in Settings › Help call sound settings; if they silenced or turned off help call notifications in an earlier version, that setting is kept. If Instant notifications is off, the notification appears when the app is opened.</dd>
+    <dt>Deletion</dt><dd>When a parent taps "I have seen it" or the child cancels the call. Also when the child leaves, is removed, turns 18, when no parent phone has been seen for more than a month, or when the family is deleted.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Route history (only if a parent turns it on)</h3>
+  <dl>
+    <dt>Content</dt><dd>Points of the path the child travelled: time and location to about 1 metre. One point is saved with each update while moving, and at most one point per hour while still. The points are encrypted and sent in one-hour pieces.</dd>
+    <dt>Who sees it</dt><dd>Only the parents. They see today and the 29 days before it, one day at a time, on the map.</dd>
+    <dt>When</dt><dd>Off by default. Only a parent can turn it on (Settings › Route history), and it then applies to all children in the family. While it is on, the child's screen and notification say so. Nothing is recorded for the time before it was turned on. It cannot be turned on in India.</dd>
+    <dt>Deletion</dt><dd>Pieces older than 30 days are deleted automatically by the family's own phones (the child's phone and, once a day, each parent's phone), normally within 2 days after they turn 30 days old. This needs at least one family phone with Ritim Family installed and online. If no parent phone is seen for a month, the child's phone deletes its route; after three months it deletes the family. If every phone stops using Ritim Family without deleting the family, the encrypted pieces stay on the server, unreadable without the family key, until a family phone uses the app again. Delete the family before uninstalling to remove everything. Turning route history off deletes every child's history, and "Delete history" deletes one child's history, from the server and from the child's phone. It is also deleted when the child leaves, is removed, turns 18 or the family is deleted. If the phone is offline when a child leaves, turns 18 or the family is deleted, the server deletion happens when the app is next opened while online. "Delete history" and turning route history off need an internet connection: without one, nothing is deleted and you need to try again.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Member cards</h3>
+  <dl>
+    <dt>Content</dt><dd>Name (up to 40 characters; no surname is asked for), an optional phone number, a colour, the role and the time of joining the family. A child's card also holds the month in which sharing ends and the time the child tapped "I understand".</dd>
+    <dt>Who sees it</dt><dd>All members of the family. The child's phone downloads all cards, including its siblings', but shows only the parents' names and (if a number was entered) a call button. Parents see the children's names and can call them if a number was entered.</dd>
+    <dt>Deletion</dt><dd>When the member leaves, is removed or the family is deleted. When a child turns 18, their card is marked "ended" and stays until they leave, are removed or the family is deleted. To change the name or number later, the member has to leave and join again.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Family settings</h3>
+  <dl>
+    <dt>Content</dt><dd>The added places (name, location, radius), a one-way hash of the parent code (the code itself is not stored), whether route history is on, the times history was deleted, and the random IDs of members who were removed from the family.</dd>
+    <dt>Who sees it</dt><dd>All members of the family. The child's phone keeps a copy so it can check places and the parent code without internet.</dd>
+    <dt>Deletion</dt><dd>When the family is deleted. The IDs of removed members and the history deletion times stay until the family is deleted.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>The parent's "last seen" time</h3>
+  <dl>
+    <dt>Content</dt><dd>A single time with no location. The server, not the phone, writes the time. It is not encrypted (section 4).</dd>
+    <dt>When</dt><dd>A parent's phone renews it when the family is created, when the app connects to the server (at most once an hour), once a day while the app is open, and with a daily alarm while the app is closed.</dd>
+    <dt>Why</dt><dd>The child's phone uses it to tell that no parent phone has been seen for a long time. After a week, the child's screen shows the warning "Your help call may not reach them." After a month (or if no parent is left in the family), sharing stops, the "Ask for help" button is hidden (instead, the screen tells the child to call the local emergency number and shows a call button for each parent whose number was entered), and the child's location, route, arrival and departure records and any open help call are deleted from the server; sharing resumes by itself when a parent phone is seen again. After three months, the child's phone deletes the whole family from the server.</dd>
+    <dt>Who sees it</dt><dd>All members of the family.</dd>
+  </dl>
+</div>
+
+<h2 id="en-encryption">4. Encryption and what the server sees</h2>
+<ul>
+  <li><strong>End-to-end encryption.</strong> The phone of the parent who creates the family generates a random family key. The records in <a href="#en-data">section 3</a> are encrypted with this key on the phone (AES-256-GCM) and travel to the server encrypted. The key is never sent to the server, to Google or to us; it exists only on the family's phones and inside invite codes. The family's address on the server (the family ID) is derived from the key one way; the key cannot be worked out from the address.</li>
+  <li><strong>Kept in plain form on the server.</strong> The random family ID; each phone's random anonymous ID and its role (parent, child or removed); the role and creation time of pending invites; the number of the invite each member used to join; the parent's "last seen" time; which hour each route piece belongs to; and which member has which record (for example, whether a child has an open help call at that moment) and how large the records are. None of these contain a name, phone number or location.</li>
+  <li><strong>Connection data.</strong> The server sees the time, size and target record of each request, and Google sees the IP address of the phone sending it. The size of encrypted records and how often they are sent can reveal something regardless of their content: for example, the child's phone sends more often while moving, and the size of a route piece roughly shows how many points that hour holds. The app's own requests do not send the device model, advertising ID or any device identifier.</li>
+  <li><strong>Who can read what.</strong> The server rules let only parents read the child's location and route, and only the parents and that child read the child's arrival and departure records and help call. A child cannot read their siblings' location, route, records or help calls. A phone removed from the family is blocked at once: even though it knows the key, it can no longer read, write or rejoin with the same ID.</li>
+  <li><strong>Protect the invite code.</strong> The invite code carries the family key. A parent can show the invite code as a QR code, copy it to the clipboard or send it with an app of their choice (messaging, e-mail). On the server an invite works once and for 24 hours, but the key inside the code does not change for the life of the family. The code may stay in the messaging app's history, in the clipboard or the keyboard's clipboard history, and, if the QR code was opened in a browser, in the browser history. Share an invite code only with the person you are adding, and delete the message when you are done.</li>
+</ul>
+
+<h2 id="en-parent">5. The parent's phone</h2>
+<ul>
+  <li><strong>Your own location is not sent.</strong> A parent's phone asks for location permission only when you tap the map-corner button that shows your own position, or a child's "Compass" button; approximate location is enough. Location is read only while the app is on screen, and is used only on the phone, for your own dot on the map and for showing the direction and distance to the child. Its latitude and longitude are never sent anywhere or saved; but when the map moves to your area, the map tiles for that area are requested from OpenFreeMap (below). The compass uses the phone's orientation sensor only while the compass is open.</li>
+  <li><strong>Children's locations and records are not written to the phone.</strong> A parent's phone keeps the children's locations, routes and records only in memory and reads them again from the server when needed. So that the same notification is not shown twice, it saves only a few notification markers for each child (for example, the time of the last arrival or departure it notified about); these are deleted too when the child leaves or is removed. The map library caches the map tiles you viewed in the app's own storage; this cache is deleted when the phone is no longer in the family (<a href="#en-device">section 7</a>).</li>
+  <li><strong>Map.</strong> Map tiles come from OpenFreeMap (<a href="#en-services">section 9</a>). The map centres on where the children are, on the location of an open help call, or on the selected day's route; if you tap the button that shows your own position, it moves to you. So the map tile requests roughly show OpenFreeMap which area is being viewed, including your own area. The requests contain no latitude/longitude, names or IDs: a tile request carries only the tile's number (zoom level and position), and requests for the map style, fonts and icons carry no location. The IP address and the map library's client information (User-Agent, which includes the app version and Android version) are sent. The child's phone has no map.</li>
+  <li><strong>Instant notifications (on by default in this version).</strong> When on, the parent's phone keeps its connection to the server open, so help calls and arrival and departure notifications arrive even while the app is closed. A small permanent notification is shown while this is on. To be able to warn "Contact lost", the phone also downloads the children's latest location records every 5 minutes and reads them in memory. When it is off, you see these notifications when you open the app. We plan to replace this feature with notifications sent from the server before the app is made available to everyone; this page will be updated when that happens.</li>
+  <li><strong>Directions and calls.</strong> "Directions" passes the child's last location and name to the map app you choose. The call button puts the phone number into the dialer; you place the call. Those apps' own privacy rules apply.</li>
+  <li><strong>Notifications.</strong> Help calls ("… is asking for help"); arrivals and departures for places you turned on; "Contact lost" (when nothing has been heard from a child for 30 minutes, or the location permission or location was turned off); a notice when a child turns 18; and a reminder if the app has not been opened for two months. Notifications contain no coordinates; they may contain the child's name, a place name and the time.</li>
+</ul>
+
+<h2 id="en-childphone">6. The child's phone</h2>
+<ul>
+  <li><strong>Location permission.</strong> Sharing needs precise location permission. The phone also asks for "Allow all the time" (background location); joining still works without it, but after a restart sharing may stop until the app is opened. Ritim Family collects this phone's location even when the app is closed or not in use, to show the child's location to their parents, to tell them about arrivals at and departures from places they added, to send the child's help call and, if a parent turns it on, to keep the route of the last 30 days. While it does this, the "Your location is shared with your parents" notification is shown; it has no stop button. If notifications are turned off, sharing continues and the app's screen shows a warning.</li>
+  <li><strong>How often.</strong> While moving, location is read every 30 seconds. If the phone stays within about 60 metres for 5 minutes (up to 150 metres when readings are imprecise), frequent location listening turns off. If the phone has a significant-motion sensor, listening turns back on when it detects new movement; if it has none, location keeps being read every 2 minutes with a battery-saving setting. A short check runs every 10 minutes. Readings worse than 500 metres are discarded. The app does not include the Google Play services location library; it asks Android's location manager for the location. The phone works out the location with GPS, Wi-Fi and the mobile network; on many phones this is done through Google Play services (Google Location Accuracy) and depends on the phone's own settings (<a href="#en-services">section 9</a>).</li>
+  <li><strong>Stopping.</strong> Stopping sharing in the app or leaving the family needs the parent code. The app does not prevent being closed or uninstalled. If sharing is stopped, the location permission is revoked or location is turned off, the parents see this in the child's row. If the location permission or location was turned off, or nothing has been heard from the child for 30 minutes, they get a "Contact lost" notification; stopping with the parent code does not send a separate notification.</li>
+  <li><strong>Stored on the phone.</strong> The last location and status sent, the last 40 arrival and departure records, a copy of the family settings (including places), the parents' cards (name and number), any open help call and, if route history is on, the route points of the last 30 days. These are kept in the app's own storage, unencrypted (<a href="#en-device">section 7</a>).</li>
+  <li><strong>Notifications.</strong> The permanent sharing notification, and a warning if sharing stops. The child's notifications contain no location or names. A child cannot join while notifications are off; if they are turned off later, the screen shows a warning.</li>
+  <li><strong>After 18.</strong> Sharing ends. When the child's phone notices this, it deletes the location, route, arrival and departure records and help call from the server, and from the phone it deletes the last location and status sent, the arrival and departure records, the route, any help call, the copy of the family settings (including places) and the parents' cards. Only what is needed to explain this on screen, to leave the family and to finish the deletion on the server stays on the young person's phone: the family key, their own card and role, their anonymous technical ID, and a few timestamps and counters (<a href="#en-device">section 7</a>). When they open the app, the phone reads the family information from the server to find out whether they were removed or the family was deleted, but does not write it to the phone. Tapping "Leave the family" deletes the rest.</li>
+</ul>
+
+<h2 id="en-device">7. Stored on the phone, and backup</h2>
+<ul>
+  <li>The app's data is kept in the private storage Android gives Ritim Family; other apps cannot access it. The app does not add its own encryption to this storage; it is protected by the phone's storage encryption and screen lock.</li>
+  <li>Stored for both roles: the family key, your own card and role, your anonymous technical ID and connection tokens, and some settings and timestamps. A child's phone also stores what is listed in <a href="#en-childphone">section 6</a>.</li>
+  <li>Backup is off: no data goes into Google backup or into a transfer to a new phone. A new phone joins the family as a new member with a new invite (the "Changing phones" help in the app explains this).</li>
+  <li>When you leave the family, are removed, or the family is deleted, the family data on the phone is deleted at once, and so is the map cache on a parent's phone (the map tiles that were viewed). If deleting the map cache is interrupted (for example, the phone switches off at that moment), the app finishes it the next time it is opened. If the server deletion cannot be done right away, the old family's key stays on the phone until it is finished; the anonymous ID's refresh token also stays until the ID has been deleted from Google.</li>
+  <li>Data on a phone that is lost or never goes online again cannot be deleted until it connects. Removing such a phone from the family cuts off its access to the server at once.</li>
+  <li>Uninstalling the app deletes all Ritim Family data on the phone, but does not delete the records on the server (<a href="#en-delete">section 11</a>).</li>
+</ul>
+
+<h2 id="en-notifications">8. Visibility of notifications</h2>
+<p>Ritim Family does not further limit how its notifications appear on the lock screen; how much is shown depends on your phone's lock screen notification setting. A paired smartwatch, or another app you have given notification access, can also see the notifications. You can change this in your phone's settings.</p>
+
+<h2 id="en-services">9. Services used</h2>
+<p>Ritim Family contains no advertising, analytics or crash-reporting library. It connects to Firebase directly over an encrypted connection (HTTPS), without a Firebase library.</p>
+
+<div class="svc">
+  <h3>Google Firebase Realtime Database</h3>
+  <dl>
+    <dt>Purpose</dt><dd>Storing the family's encrypted records and passing them between phones.</dd>
+    <dt>Who</dt><dd>Google LLC (Google Cloud). Data is stored on servers in Belgium (europe-west1). This Firebase project is shared with the developer's Ritim app; Ritim Family records are kept in a separate part of it.</dd>
+    <dt>What is sent</dt><dd>The records in <a href="#en-data">sections 3</a> and <a href="#en-encryption">4</a> (content encrypted), the time of requests, the IP address and a token that carries the anonymous ID.</dd>
+    <dt>Terms</dt><dd><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Google Firebase Authentication (anonymous sign-in)</h3>
+  <dl>
+    <dt>Purpose</dt><dd>Giving each phone a random technical ID so it can connect to the server.</dd>
+    <dt>What is sent</dt><dd>The sign-up request, a token renewed about every hour while the app uses the server, the request to delete the ID once it is no longer needed, and the IP address. No name, e-mail or phone number is sent.</dd>
+    <dt>Kept by Google</dt><dd>The random ID and the times it was created and last used. According to Google, the IP address and client information are also kept for a few weeks. Firebase Authentication runs only in US data centres. When this phone is no longer in a family (it left, or learned that it was removed or that the family was deleted), the app also deletes this ID from Google once the server deletion is finished; if there is no internet connection, this happens the next time the app is opened while online. If the app is uninstalled or its data is cleared before that, nothing is left that could delete the ID, and because Google keeps it until the developer deletes it, it is kept indefinitely (<a href="#en-retention">section 10</a>).</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>OpenFreeMap (parent's map only)</h3>
+  <dl>
+    <dt>Purpose</dt><dd>Drawing the map on the parent's phone.</dd>
+    <dt>To whom</dt><dd>OpenFreeMap, <code>tiles.openfreemap.org</code> (Hyperknot Software Kft., Hungary). The servers are in Germany and Finland (Hetzner), and requests pass through Cloudflare. According to OpenFreeMap, access logs do not contain IP addresses or requested URLs, but error logs may. Access and error logs are deleted after 7 days, and security incident logs after at most 30 days.</dd>
+    <dt>What is sent</dt><dd>Map tile requests for the area being viewed, the IP address and the map library's client information. No coordinates, names or IDs.</dd>
+    <dt>Terms</dt><dd><a href="https://openfreemap.org/privacy/">openfreemap.org/privacy</a></dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>GitHub Pages (invite page)</h3>
+  <dl>
+    <dt>Purpose</dt><dd>The page that opens when an invite QR code is scanned (<code>ritimapp.github.io/ritim/a/</code>).</dd>
+    <dt>What is sent</dt><dd>The usual request data of the phone that opens the page in a browser (IP address, browser information). The invite code is in the part of the address after the "#" sign, which browsers do not send to GitHub. The page makes no other requests and uses no cookies.</dd>
+    <dt>Who</dt><dd>GitHub, Inc., USA.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>E-mail ("Report a problem")</h3>
+  <dl>
+    <dt>Purpose</dt><dd>Receiving and answering support requests.</dd>
+    <dt>What is sent</dt><dd>"Report a problem" opens a draft to us in your own e-mail app. The draft contains the app version, the role (parent or child), the phone's make and model, the Android version and the language-region setting (for example en-US); it contains no location, names, IDs or family data. You see it before sending and can change or delete it. The app itself sends nothing. E-mails are kept in Gmail (Google).</dd>
+  </dl>
+</div>
+
+<p>Apart from these, only apps you choose are involved: the messaging or e-mail app you send an invite code with, the map app you choose for directions, the dialer, and your browser, which opens the site of OpenFreeMap, OpenMapTiles or OpenStreetMap if you tap that name in the corner of the map. Location is worked out by the phone's own location service. Depending on the phone, this service may be provided by Google Play services, and depending on the phone's location setting (for example Google Location Accuracy) it may send Wi-Fi and cell tower information to Google. This is a setting of your phone, not of Ritim Family.</p>
+
+<h2 id="en-retention">10. Retention</h2>
+<table>
+  <thead><tr><th>Data</th><th>How long it is kept</th></tr></thead>
+  <tbody>
+    <tr><td>The child's latest location and status</td><td>Only the latest record. Until the child leaves, is removed, turns 18, no parent phone has been seen for more than a month, or the family is deleted.</td></tr>
+    <tr><td>Arrival and departure records</td><td>The last 40 records; deleted under the same conditions.</td></tr>
+    <tr><td>Help call</td><td>Until a parent taps "I have seen it" or the child cancels it.</td></tr>
+    <tr><td>Route history</td><td>30 days; the deletion is done by the family's phones (<a href="#en-data">section 3</a>).</td></tr>
+    <tr><td>Member card and family settings</td><td>Until the member leaves, is removed, or the family is deleted.</td></tr>
+    <tr><td>Unused invite</td><td>Cannot be used after 24 hours. Its record stays until the phone that created it creates a new invite of the same role, a member is removed, or the family is deleted.</td></tr>
+    <tr><td>The parent's "last seen" time</td><td>Only the latest time; until the family is deleted.</td></tr>
+    <tr><td>A removed member's "removed" mark and the number of the invite they used to join</td><td>The "removed" mark stays until the family is deleted. The invite number is deleted when the removed phone goes online and learns that it was removed; if that phone never connects again, it stays until the family is deleted.</td></tr>
+    <tr><td>Anonymous technical ID (at Google)</td><td>When this phone is no longer in a family (it left, or learned that it was removed or that the family was deleted), the app deletes this ID from Google once the server deletion is finished (if offline, the next time the app is opened while online). A new ID is usually obtained for the next family. The same ID may be used in the new family in two cases: when a child's phone moves straight to another family with that family's invite, or when a new family is created or joined before the previous family's server deletion is finished (for example, right after leaving while offline). A young person who has turned 18 stays in the family until they leave, are removed or the family is deleted, so their ID is kept until then. If an invite is opened but the phone does not join, the ID is deleted when the join screen is closed or the next time the app is opened without a family (if offline, when the app is opened while online). If the app is uninstalled or its data is cleared before the ID is deleted (for example, without leaving the family first), the ID is kept at Google indefinitely.</td></tr>
+    <tr><td>Data on the phone</td><td>Deleted when you leave the family, are removed, the family is deleted, or the app is uninstalled. When a child turns 18, the last location and status sent, the arrival and departure records, the route, any help call, the copy of the family settings and the parents' cards are deleted from the phone; the family key, the young person's own card and anonymous technical ID stay until they tap "Leave the family", are removed or the family is deleted. The map cache on a parent's phone is also deleted when you leave the family, are removed, the family is deleted, or the app is uninstalled; while the phone is in the family, old tiles are dropped as the cache fills.</td></tr>
+    <tr><td>The services' own logs (such as IP addresses)</td><td>Their own rules apply (OpenFreeMap states 7 days, at most 30 days for security incidents; Google states a few weeks for IP addresses in Firebase Authentication).</td></tr>
+    <tr><td>E-mails you send us</td><td>At most 1 year after your request is resolved; deleted at once if you ask.</td></tr>
+  </tbody>
+</table>
+<p class="note">There is no job on the server that deletes data when a period ends; the deletions above are done by the family's phones. If every phone in a family stops using the app without deleting the family, the family's records stay on the server, unreadable without the family key. Delete the family before uninstalling the app to remove everything.</p>
+
+<h2 id="en-delete">11. Deleting your data and revoking permissions</h2>
+<ul>
+  <li><strong>On the child's phone:</strong> Parent settings (needs the parent code) › Leave the family. The child's location, route, arrival and departure records, help call, card and membership are deleted from the server, and the family data from the phone. After turning 18, the young person can leave without the code.</li>
+  <li><strong>On a parent's phone:</strong>
+    <ul>
+      <li>Remove a child: the child's location, route, arrival and departure records, help call and card are deleted from the server, and sharing stops on the child's phone.</li>
+      <li>"Delete history": all of one child's route history is deleted from the server and from the child's phone.</li>
+      <li>Turn route history off: every child's route history is deleted.</li>
+      <li>Remove another parent (needs the parent code).</li>
+      <li>Settings › Leave the family (if there is another parent in the family).</li>
+      <li>Settings › Delete the family: all of the family's data on the server is deleted and sharing stops on every phone. This cannot be undone.</li>
+    </ul>
+  </li>
+  <li>If you leave the family or delete the family while offline, the data on the phone is deleted at once; the server deletion and the deletion of the anonymous ID from Google wait, and the app says so on screen. Until then nothing changes on the family's other phones: the server records of the phone that left stay visible, and if the family was deleted, sharing also continues on the other phones. They happen when, while online, you tap "Try again" or open the app again; if a child turns 18 while offline, the server deletion waits in the same way. Do not uninstall the app before that. If the phone's anonymous ID becomes invalid in the meantime (Google no longer accepts it), the pending server deletion can never be done and those records stay on the server; a parent in the family can delete them by removing that member with "Remove" or by deleting the family. Removing a child, "Delete history" and turning route history off need an internet connection; if there is none, nothing is deleted and the app tells you, so try again when you are online.</li>
+  <li><strong>Before uninstalling:</strong> Uninstalling deletes only the data on the phone. To delete the records on the server too, first leave the family or, if you are a parent, delete the family. A parent can delete the records of a child's phone that was uninstalled without leaving by tapping "Remove". In that case the anonymous ID of that phone at Google cannot be deleted.</li>
+  <li><strong>By writing to us:</strong> Because records are kept under random IDs and encrypted, we cannot find a person's records from their name, phone number or e-mail address, and we cannot see their content. That is why the fastest way is the app itself. If you no longer have the app or have a problem deleting, you can ask for deletion without reinstalling the app by e-mailing <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a> with the subject "Ritim Family deletion request". We can only find the family's records from the details you give us (for example the day you created or joined the family); if we find them we delete them within 30 days, and if we cannot, we tell you so clearly.</li>
+  <li><strong>What remains after deletion:</strong> a removed member's random ID and "removed" mark (until the family is deleted); the number of the invite a removed member used to join (until that phone goes online and learns that it was removed, or until the family is deleted if it never does); if a child whose route history was deleted or turned off has left, their random ID and the deletion time in the encrypted family settings (until the family is deleted); the anonymous technical ID at Google, if the app was uninstalled or its data was cleared before the deletion finished (indefinitely); e-mails you sent us (at most 1 year); and the services' own logs (<a href="#en-retention">section 10</a>).</li>
+  <li><strong>Permissions:</strong> You can revoke the location and notification permissions in your phone's settings at any time. If location permission is revoked on the child's phone, sharing stops and the parents see this.</li>
+  <li>The logs of third-party services (<a href="#en-services">section 9</a>) are subject to those services' rules; Ritim Family cannot delete them.</li>
+</ul>
+
+<h2 id="en-security">12. Security</h2>
+<ul>
+  <li>All connections are encrypted (HTTPS); unencrypted connections are not allowed.</li>
+  <li>The family's records are end-to-end encrypted (AES-256-GCM). The server rules let only parents read the location and route. Each phone writes its own card; a child's phone writes its own location, route, arrival and departure records and help call. Parents can also write the family settings and the "last seen" time, create invites, remove members, delete children's records and delete the family. A child's phone can also delete a family in which no parent phone has been seen for three months.</li>
+  <li>The 4-digit parent code is there to prevent sharing from being stopped by accident on the child's phone; it is not a strong security measure. After 5 wrong attempts there is a 1-minute wait.</li>
+  <li>Share an invite code only with the person you are adding (<a href="#en-encryption">section 4</a>). Use a screen lock on your phone.</li>
+  <li>The app's screens (the map, the invite QR code) can appear in screenshots and in the recent apps list.</li>
+</ul>
+
+<h2 id="en-children">13. Children and age</h2>
+<p>Ritim Family is for parents and legal guardians to see the location of their 13–17-year-old children. It is not directed at children under 13, and the app does not allow a child under 13 to be added. A child's data is shared after a parent or legal guardian has given approval on the child's phone, and the child reads on their own screen what will be shared. Sharing ends by itself at the start of the month in which the child turns 18, and the parents no longer see the child's location. When the child's phone notices this, it deletes the child's location, arrival and departure records, help call and route history from the server, and the parents get a notification. If the phone is off or offline, the deletion happens later; the young person may need to open the app while online. Ritim Family cannot be used to monitor adults. A parent who finds that a child under 13 was added can delete the child at once with "Remove".</p>
+
+<h2 id="en-kvkk">14. Information notice under Turkish law (KVKK)</h2>
+<p>This section is provided under Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK).</p>
+
+<h3>Data controller</h3>
+<p>Adil Baştuğ, individual developer, Türkiye.<br>
+E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a><br>
+There is no data controller representative.</p>
+<p class="note">Because the family's records are end-to-end encrypted, the developer cannot access their content. This notice describes all of Ritim Family's data processing, including technical data kept in plain form on the server, data sent to services and the e-mails you send us.</p>
+
+<h3>Personal data processed</h3>
+<ul>
+  <li><strong>Identity and contact data:</strong> name (no surname is asked for), an optional phone number.</li>
+  <li><strong>Location data:</strong> the child's location and its accuracy, arrival and departure records, the location in a help call, the route of the last 30 days if a parent turns it on; the places parents added. A parent's own location is used only on their own phone and is not sent; when the map moves to that area, the map tiles for it are requested from OpenFreeMap (<a href="#en-services">section 9</a>).</li>
+  <li><strong>Data about the child's age:</strong> the birth month and year entered during setup (used only on the phone for the age check; not stored or sent) and the month in which sharing ends (the birth month and year can be worked out from it).</li>
+  <li><strong>Country data:</strong> the country worked out from the phone's SIM card, mobile network or language setting; used only on the phone and not sent.</li>
+  <li><strong>Device and status data:</strong> battery level, charging status, movement status, sharing status and timestamps; if you e-mail us with "Report a problem", the app version, role, the phone's make and model, Android version and language-region setting in the draft.</li>
+  <li><strong>Transaction security data:</strong> random family and member IDs, roles, connection tokens, IP addresses and request logs, the hash of the parent code, the time the child tapped "I understand" on their information screen.</li>
+  <li><strong>Communication data:</strong> if you write to us, your e-mail address and the content of the correspondence.</li>
+</ul>
+
+<h3>How data is collected</h3>
+<p>What is entered in the app; what is collected automatically on the child's phone, with permission, from the location service, the motion sensor and battery information; what is collected on the parent's phone, with permission, from the location service and the orientation sensor (used only on that phone); the SIM card, mobile network and language setting, for the country; and the e-mails sent to us. Data is processed on the phones by automated means and sent to the server encrypted.</p>
+
+<h3>Purposes</h3>
+<ol>
+  <li>Showing the child's location, status and battery level to the parents in the family.</li>
+  <li>Telling parents about arrivals at and departures from the places they added.</li>
+  <li>Passing the child's help call to the parents.</li>
+  <li>If a parent turns it on, showing the route of the last 30 days to the parents.</li>
+  <li>Setting up the family, adding and removing members, authenticating phones and protecting the records against unauthorised access.</li>
+  <li>Not starting sharing, or ending it at 18, based on the child's age; and, if parent phones are not seen for a long time, warning the child, stopping sharing and deleting the data.</li>
+  <li>Answering support requests.</li>
+</ol>
+
+<h3>Legal grounds</h3>
+<ul>
+  <li>The child's location and status data (purposes 1–4): the explicit consent given by the child's parent or legal guardian on the child's phone during setup (KVKK Art. 5(1)). Consent can be withdrawn at any time by removing the child from the family, turning route history off or deleting the family.</li>
+  <li>Setting up, running and protecting the family (purposes 5 and 6): KVKK Art. 5(2)(c), processing is directly related to and necessary for performing the service used; for security and request logs also Art. 5(2)(f), legitimate interest, provided it does not harm fundamental rights and freedoms.</li>
+  <li>Answering support e-mails (purpose 7): KVKK Art. 5(2)(f), our legitimate interest in being able to answer your request.</li>
+</ul>
+
+<h3>Transfers of personal data</h3>
+<ul>
+  <li><strong>Within Türkiye:</strong> As the purpose of the app, the child's location and status, arrival and departure records, help calls and route are passed to the parents in the family, and member cards (name and optional phone number) to all members of the family. If a parent taps "Directions", the child's last location and name are passed to the map app the parent chooses. Apart from this, your personal data is not transferred to anyone in Türkiye.</li>
+  <li><strong>Abroad:</strong> The family's encrypted records and connection data go to Google's servers in Belgium (Firebase), and anonymous ID operations go to Google's data centres in the USA; Google may also process this data in the USA and other countries. For the parent's map, map tile requests go to OpenFreeMap (Hungary; servers in Germany and Finland, requests pass through the US company Cloudflare), and the request of a phone that opens the invite page in a browser goes to GitHub (USA). E-mails you send us are kept in Gmail (Google).</li>
+  <li>These transfers are necessary for the app to perform the function the user asked for, and they take place regularly. The content of the family's records is sent encrypted; Google cannot read it.</li>
+  <li><strong>Possible risks:</strong> These countries may not offer the same level of protection as Türkiye. The services may log the IP address and request under their own rules. Enforcing your rights in those countries may be difficult.</li>
+</ul>
+
+<h3>Your rights under KVKK Article 11</h3>
+<p>By applying to the data controller, you have the right to:</p>
+<ol type="a">
+  <li>learn whether your personal data is processed,</li>
+  <li>request information about it if it is,</li>
+  <li>learn the purpose of processing and whether it is used for that purpose,</li>
+  <li>know the third parties in Türkiye or abroad to whom it is transferred,</li>
+  <li>request correction if it is incomplete or incorrect,</li>
+  <li>request deletion or destruction under the conditions of KVKK Article 7,</li>
+  <li>request that third parties who received the data be notified of correction, deletion or destruction,</li>
+  <li>object to a result against you that arises only from analysis by automated systems,</li>
+  <li>claim compensation if you suffer damage due to unlawful processing.</li>
+</ol>
+
+<h3>How to apply</h3>
+<ul>
+  <li>Send your request by e-mail to <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a>. If you want to apply in another way recognised under KVKK, such as a written application or registered e-mail (KEP), write to this address and we will give you a postal address for your application. Clearly write your full name, contact details and request. We may ask for more information to verify your identity.</li>
+  <li>We will resolve your request as soon as possible and within 30 days at the latest, free of charge. If the action involves an additional cost, the fee in the Board's tariff may be charged (KVKK Art. 13).</li>
+  <li>Because we cannot see the content of the family's records or find a person's records from their name, the fastest way to view, correct or delete the data is the app itself (<a href="#en-delete">section 11</a>).</li>
+  <li>If your request is rejected, you find the answer insufficient, or you get no answer in time, you can complain to the Turkish Personal Data Protection Board within 30 days of learning the answer and in any case within 60 days of your application (KVKK Art. 14, <a href="https://www.kvkk.gov.tr">kvkk.gov.tr</a>).</li>
+</ul>
+
+<h2 id="en-gdpr">15. Users in the EU, the United Kingdom and Brazil</h2>
+<p>This section is for users covered by the EU General Data Protection Regulation (GDPR), the UK GDPR and the Brazilian General Personal Data Protection Law (LGPD); the other sections apply as well.</p>
+<ul>
+  <li><strong>Controller:</strong> see <a href="#en-developer">section 1</a>. The app is not offered in these countries for now. The details of the EU and UK representative (GDPR Art. 27) and of the data protection officer for Brazil (encarregado, LGPD Art. 41) will be added here before the app is offered there.</li>
+  <li><strong>Legal bases:</strong> For the child's location and status data, the consent of the holder of parental responsibility (GDPR Art. 6(1)(a); LGPD Art. 7(I)); the child's data is processed in the child's best interest (LGPD Art. 14). For setting up and running the family, providing the service the user asked for (GDPR Art. 6(1)(b)). For security logs, our legitimate interest in protecting the service against misuse; for support correspondence, our legitimate interest in answering your request (GDPR Art. 6(1)(f)).</li>
+  <li><strong>Whether data is required:</strong> To use the app you must enter a name and, for a child, the birth month and year; set a 4-digit parent code when creating the family; and allow precise location and notifications on the child's phone. Without them you cannot join, or sharing does not start. The phone number is optional; without it, only the call button is missing. Providing this data is not a legal obligation.</li>
+  <li><strong>Your rights:</strong> access, rectification, erasure, restriction of processing, data portability, objection and withdrawal of consent. To withdraw consent, remove the child, turn route history off or delete the family; withdrawal does not affect the lawfulness of earlier processing. To correct the name or number, the member has to leave the family and join again.</li>
+  <li><strong>In practice:</strong> Because we cannot link records to a person or see their content (<a href="#en-delete">section 11</a>), we can act on access, rectification, erasure and portability requests only if you give us information that lets us find the records (GDPR Art. 11(2)). The data is visible to the family's parents in the app, and deletion is done in the app. The child's location and route are visible only in the parents' app; the child can ask a parent, or write to us, to see or delete their own data.</li>
+  <li><strong>Complaints:</strong> You can complain to the data protection authority of the country where you live (in the United Kingdom the ICO, in Brazil the ANPD).</li>
+  <li><strong>Transfers:</strong> The family's records are stored in the EU (Belgium), and anonymous ID records in the USA. Google, GitHub and Cloudflare, which OpenFreeMap uses, may also process data in the USA. For transfers from the EU, Google and GitHub rely on the EU–US Data Privacy Framework and standard contractual clauses, and for transfers from the United Kingdom on the UK Extension to the Framework.</li>
+  <li><strong>Automated processing:</strong> The phone does these things automatically: the age and country checks; ending sharing when the child turns 18; detecting arrivals at and departures from added places; when no parent phone has been seen for a month or no parent is left, stopping sharing, hiding the "Ask for help" button and deleting the child's data from the server; and deleting the family after three months (<a href="#en-data">section 3</a>). There is no other automated decision-making or profiling.</li>
+</ul>
+
+<h2 id="en-changes">16. Changes</h2>
+<p>If this policy changes, the current version is published on this page and the date above is updated. If an update will process new data, this page is updated before that update is released. We also announce important changes in the app's release notes. This page also describes the closed test version of the app; when "Instant notifications" is replaced by notifications sent from the server, sections 5 and 9 will be updated.</p>
+
+<h2 id="en-contact">17. Contact</h2>
+<p>Adil Baştuğ · <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
+
+<p class="top"><a href="#en">↑ Back to top</a> · <a href="#tr" hreflang="tr" lang="tr">Türkçe sürüm</a></p>
+</section>
+
+</main>
+
+<footer>
+  Ritim Aile · Ritim Family · <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a> · 26.12.2026
+</footer>
+
+</body>
+</html>
