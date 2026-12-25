@@ -54,6 +54,7 @@
   }
   .note { background: var(--warn-soft); border: 1px solid var(--warn-line); border-radius: 12px; padding: 10px 12px; font-size: 15px; }
   .small { font-size: 14px; margin: 14px 0 0; }
+  .small a { color: var(--accent); }
   .langs { display: flex; justify-content: flex-end; margin: 0 0 8px; }
   .langs select {
     font: inherit; font-size: 14px; font-weight: 600; padding: 3px 10px; border-radius: 999px; cursor: pointer;
@@ -173,6 +174,7 @@
      data-pt="Esta página não envia o código de convite para lugar nenhum; o código fica só no seu celular."
      data-ru="Эта страница никуда не отправляет код приглашения; код остаётся только на вашем телефоне."
      data-zh="此页面不会将邀请码发送到任何地方；邀请码只会留在你的手机上。">Bu sayfa davet kodunu hiçbir yere göndermez; kod yalnızca senin telefonunda kalır.</p>
+  <p class="small"><a id="privacy" href="../family-privacy.html#tr" data-tr="Gizlilik politikası" data-en="Privacy policy" data-ar="سياسة الخصوصية" data-de="Datenschutzerklärung" data-es="Política de privacidad" data-fr="Politique de confidentialité" data-hi="निजता नीति" data-id="Kebijakan privasi" data-it="Informativa sulla privacy" data-ja="プライバシーポリシー" data-ko="개인정보 처리방침" data-pt="Política de privacidade" data-ru="Политика конфиденциальности" data-zh="隐私政策">Gizlilik politikası</a></p>
 </main>
 <script>
 (function () {
@@ -194,6 +196,8 @@
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     var nodes = document.querySelectorAll('[data-tr]');
     for (var i = 0; i < nodes.length; i++) nodes[i].textContent = nodes[i].getAttribute('data-' + lang);
+    // Gizlilik sayfası yalnız Türkçe ve İngilizce: Türkçe dışındaki dillerde İngilizce bölüm açılır.
+    document.getElementById('privacy').href = '../family-privacy.html#' + (lang === 'tr' ? 'tr' : 'en');
     var picker = document.getElementById('lang');
     picker.value = lang;
     picker.setAttribute('aria-label', LABEL[lang]);
