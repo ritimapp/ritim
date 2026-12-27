@@ -138,7 +138,7 @@
 <section class="lang" id="tr" lang="tr">
 
 <h1>Ritim Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 25 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 27 Aralık 2026</p>
 
 <p>Bu politika, Ritim uygulamasının hangi verileri nasıl işlediğini anlatır. Kapsam: Ritim Android telefon uygulaması, Ritim Wear OS saat uygulaması ve Ritim saat kadranı (paket adı <code>com.ritim.kadran</code>). Ritim'in geliştiricisi Adil Baştuğ'dur (bireysel geliştirici, Türkiye). Bu metinde "biz" geliştiriciyi, "sen" uygulamayı kullanan kişiyi anlatır.</p>
 
@@ -491,6 +491,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
   <li><strong>Nasıl korunur:</strong> Veriler telefonunda şifrelenir (AES-256-GCM). Şifre anahtarı yalnızca davet bağlantısının içindedir ve sunucuya gönderilmez; sunucu konumunu, adını ve telefon numaranı okuyamaz. Biz de okuyamayız.</li>
   <li><strong>Nerede durur:</strong> Şifreli kayıtlar Google Firebase Realtime Database üzerinde (Belçika, AB), geliştiricinin Firebase projesinde tutulur. Her üye için yalnızca en son konum, kişi kartı ve varsa yardım çağrısı bulunur; konum geçmişi tutulmaz.</li>
   <li><strong>Ne zaman silinir:</strong> Sen ayrılınca kendi kayıtların silinir. Rehber geziyi bitirince ya da süre dolunca gezinin kayıtlarını rehberin telefonu, her üyenin kendi kayıtlarını o üyenin telefonu siler. Telefon o an internete bağlı değilse silme, yeniden bağlandığında yapılır.</li>
+  <li><strong>Adsız kimlik:</strong> Sunucu kimliksiz istekleri kabul etmez; bu yüzden Ritim, gezi kurarken, geziye katılırken ya da bir davete bakarken Google Firebase Authentication'dan adsız bir kimlik alır. Firebase buna "anonim hesap" der; giriş yapılmaz, parola yoktur. Ad, e-posta ya da telefon numarası istenmez ve gönderilmez; kimlik rastgele bir numaradan ibarettir ve gezideki üyelere gösterilmez. Google bu kimliğin oluşturulma ve son kullanılma zamanını tutar. Geziden ayrıldığında ya da gezi bittiğinde, sunucudaki kayıtların silindikten sonra Ritim bu kimliği Google'dan siler; davete bakıp katılmazsan da siler. Sonraki gezide yenisi alınır. Ritim'i gezi sürerken kaldırırsan kimlik silinemez ve Google'da kalır.</li>
   <li><strong>Bağlantı bilgisi:</strong> Her internet bağlantısında olduğu gibi Google, sunucuya bağlanan telefonun IP adresini ve istemci bilgisini güvenlik ve hizmetin işletilmesi amacıyla kısa süreli olarak işleyebilir. Davet sayfası GitHub Pages üzerindedir; sayfayı açan telefonun IP adresini GitHub görür, davet kodunu görmez.</li>
 </ul>
 
@@ -501,7 +502,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
 <section class="lang" id="en" lang="en">
 
 <h1>Ritim Privacy Policy</h1>
-<p class="meta">Effective date: 28 November 2026 · Last updated: 25 December 2026</p>
+<p class="meta">Effective date: 28 November 2026 · Last updated: 27 December 2026</p>
 
 <p>This policy explains what data the Ritim app processes and how. It covers the Ritim Android phone app, the Ritim Wear OS watch app and the Ritim watch face (package name <code>com.ritim.kadran</code>). Ritim is developed by Adil Baştuğ, an individual developer in Türkiye. In this text, "we" means the developer and "you" means the person using the app. If the Turkish and English texts differ, the Turkish text prevails.</p>
 
@@ -855,6 +856,7 @@ There is no data controller representative.</p>
   <li><strong>How it is protected:</strong> Data is encrypted on your phone (AES-256-GCM). The key exists only inside the invite link and is never sent to the server; the server cannot read your location, name or phone number. Neither can we.</li>
   <li><strong>Where it is kept:</strong> Encrypted records are stored in Google Firebase Realtime Database (Belgium, EU), in the developer's Firebase project. For each member only the latest location, the profile card and, if any, the help call are kept; no location history is kept.</li>
   <li><strong>When it is deleted:</strong> Your own records are deleted when you leave. When the guide ends the trip or its time is up, the guide's phone deletes the records of the trip and each member's phone deletes that member's own records. If a phone is offline at that moment, the deletion happens when it is next online.</li>
+  <li><strong>Anonymous identity:</strong> The server does not accept requests without an identity; so when you set up a trip, join one or look at an invite, Ritim obtains an anonymous identity from Google Firebase Authentication. Firebase calls this an "anonymous account"; there is no sign-in and no password. No name, e-mail address or phone number is asked for or sent; the identity is just a random number and is not shown to the members of the trip. Google keeps the time the identity was created and last used. After you leave the trip or the trip ends, once your records on the server have been deleted, Ritim deletes this identity from Google; it also does so if you look at an invite and do not join. The next trip gets a new one. If you uninstall Ritim during a trip, the identity cannot be deleted and stays with Google.</li>
   <li><strong>Connection data:</strong> As with any internet connection, Google may process the IP address and client information of the connecting phone for a short time for security and to operate the service. The invite page is hosted on GitHub Pages; GitHub sees the IP address of the phone that opens the page, not the invite code.</li>
 </ul>
 
