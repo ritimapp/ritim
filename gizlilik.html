@@ -138,7 +138,7 @@
 <section class="lang" id="tr" lang="tr">
 
 <h1>Ritim Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 27 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 28 Aralık 2026</p>
 
 <p>Bu politika, Ritim uygulamasının hangi verileri nasıl işlediğini anlatır. Kapsam: Ritim Android telefon uygulaması, Ritim Wear OS saat uygulaması ve Ritim saat kadranı (paket adı <code>com.ritim.kadran</code>). Ritim'in geliştiricisi Adil Baştuğ'dur (bireysel geliştirici, Türkiye). Bu metinde "biz" geliştiriciyi, "sen" uygulamayı kullanan kişiyi anlatır.</p>
 
@@ -186,14 +186,16 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h3>Programlar, planlar ve ayarlar</h3>
 <p>Girdiğin programlar (ad, tür, saat), hafta içi, hafta sonu ve özel gün planların, tasarım ve uyarı ayarların.</p>
+<p>Bir programın haftalık ders tablosunu dosyadan (Excel .xlsx, Word .docx, CSV ya da web sayfası .html) içe aktarabilirsin. Dosyayı sen seçersin. Ritim dosyayı yalnızca telefonda okur; saklamaz ve hiçbir yere göndermez. Tablodaki dersler ve ders saatleri, ancak "Uygula"ya ve ardından programda "Kaydet"e dokunduğunda programına yazılır.</p>
 
 <h3>Takvim (yalnızca okuma, isteğe bağlı)</h3>
 <ul>
   <li>İzin verirsen telefonundaki takvimlerden etkinliğin adı (ilk 40 karakter), başlangıç ve bitiş saati, tüm gün olup olmadığı ve hangi takvime ait olduğu okunur.</li>
   <li>Ayarlarda takvim listesi gösterilirken takvimin adı ve bağlı olduğu hesabın adı görünür.</li>
   <li>Ritim yaklaşık yarım saatte bir yaklaşan etkinliklere bakar. "Önce sor" seçeneği açıksa "plana ekleyeyim mi?" diye bildirim gösterir. Verdiğin yanıtlar (ekle, geç) 3 gün saklanır.</li>
+  <li>Takvim sekmesindeki "Taraftar" alanına takımının adını yazarsan, başlığında bu ad geçen etkinlikler maç sayılır. Saatli maçlar "Önce sor" açıkken de sorulmadan halkaya girer. Takımının adı ve seçtiğin iki renk ayar dosyasında saklanır. Ritim maç verisi indirmez; maçları yalnızca takviminden okur.</li>
   <li>"Tatilleri ve tüm gün etkinliklerini haber ver" açıksa yarınki tüm gün etkinliklerini (örneğin bir tatili) bir kez bildirir. Aynı bildirimi yinelememek için bildirilen tüm gün etkinliklerinin adları birkaç gün ayar dosyasında tutulur.</li>
-  <li>Takvime hiçbir şey yazılmaz. Ritim takvim verisini hiçbir internet servisine göndermez. Bu veri telefondan yalnızca uçtan uca şifreli iki yolla çıkabilir: bugünün etkinlikleri eşleşmiş saatine gider (bkz. <a href="#tr-saat">Akıllı saat</a>); Android yedeği açıksa bildirilen tüm gün etkinliklerinin adları ayar dosyasıyla birlikte şifreli Google yedeğine girer (bkz. <a href="#tr-yedek">Yedekleme</a>).</li>
+  <li>Takvime hiçbir şey yazılmaz. Ritim takvim verisini hiçbir internet servisine göndermez. Bu veri telefondan yalnızca uçtan uca şifreli iki yolla çıkabilir: bugünün etkinlikleri eşleşmiş saatine gider (bkz. <a href="#tr-saat">Akıllı saat</a>); Android yedeği açıksa bildirilen tüm gün etkinliklerinin adları ayar dosyasıyla birlikte şifreli Google yedeğine girer (bkz. <a href="#tr-yedek">Yedekleme</a>). Bunun tek istisnası kendin paylaştığın "Günü paylaş" kartıdır: halkaya eklenen etkinliklerin saatleri, adları olmadan, kartın halkasında görünür (bkz. <a href="#tr-kart">Günü paylaş</a>).</li>
 </ul>
 
 <h3>Konum ve kayıtlı yerler (isteğe bağlı)</h3>
@@ -201,6 +203,7 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>"Konumdan öğren"i ya da "Kendiliğinden öğrenen" modu açarsan Ritim konumuna bakar. Ev, iş ve adlandırdığın yerleri tanır. Günün gerçek akışını (işe varış ve çıkış, yolda geçen süre) çıkarır ve iş saatlerini öğrenir.</li>
   <li>Konum yalnızca Ritim açıkken okunur: uygulamayı açtığında ve açık kaldığı sürece aralıklarla. Ritim arka planda konum iznini ("Her zaman izin ver") istemez; uygulama kapalıyken konumuna bakılmaz.</li>
   <li>Kayıtlı yerlerin adı ve konumu saklanır. Bir yeri kaydederken o an bir Wi‑Fi ağına bağlıysan ağın adı da varsayılan olarak o yerle birlikte saklanır; bunu kayıt penceresindeki "… ağına bağlıyken de tanı" anahtarıyla kapatabilirsin. Android bağlı Wi‑Fi ağının adını yalnızca kesin konum izni olan uygulamalara verir. Ritim bu adı yalnızca kayıtlı bir yeri tanımak için kullanır.</li>
+  <li>Ev ve iş dışındaki bir mekânı kaydederken ya da düzenlerken istersen oraya neden geldiğini seçebilir ve kendi cümlenle kısa bir not (en çok 40 karakter) yazabilirsin. İkisi de isteğe bağlıdır ve o yerle birlikte ayar dosyasında saklanır. Nedenini seçtiğin mekânda geçen süre, mekânın adıyla o nedenin dilimi olarak halkaya girer. Notun yalnızca uygulamanın ekranlarında (örneğin günün kaydında) görünür; saate ve geçmiş günler arşivine gitmez.</li>
   <li>Son kontrolün durumu, yedeğe girmeyen ayrı bir dosyada tutulur: hangi kayıtlı yerde olduğun, en son durduğun noktanın konumu ve oraya varış saatin, yanıt bekleyen bir "Hangisindesin?" sorusu varsa onun konumu. Bu durum her kontrolde yenilenir; konumdan öğrenmeyi kapatınca silinir.</li>
   <li>Her kontrolün kaydı (an, konum ve hangi kayıtlı yerde olduğun) ve sürüşlerinin başlangıç ve bitiş saatleri konum günlüğüne yazılır. Bu günlük <strong>35 gün</strong> sonra kendiliğinden silinir; konumdan öğrenmeyi kapatsan da bu süre işler. Konumdan bilinen yerlerin adları ve oradaki saatlerin ise günün halkasının parçası olarak geçmiş günler arşivinde yaklaşık 14 ay kalır (bkz. <a href="#tr-gecmis">Geçmiş günler</a>).</li>
   <li>Günlükten çıkan günlük özet saatler (işe varış ve çıkış, evden çıkış ve eve varış) 60 gün tutulur. Son 30 ziyaretin listesi (yer adı ve saatler) de aynı ayrı dosyada saklanır; 35 günden eski ziyaretler silinir.</li>
@@ -230,6 +233,16 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h3 id="tr-gecmis">Geçmiş günler</h3>
 <p>Takvim sekmesinin aylık görünümü için her günün halkası, gün içinde birkaç dakikada bir telefondaki geçmiş günler arşivine yazılır. Her dilimin türü, adı, başlangıç ve bitiş saati saklanır. Bu dilimler programlarını, halkaya eklenen takvim etkinliklerinin adlarını, konumdan bilinen yerlerin adlarını ve oradaki saatlerini (ev, iş, yol ve adlandırdığın mekânlar) ve sağlık kayıtlarından öğrenilen uyku dilimini içerebilir. Arşiv yalnızca telefonda durur: Android yedeğine, yedek dosyasına ve telefondan telefona aktarmaya girmez, saate gönderilmez. Yaklaşık 14 aydan eski aylar kendiliğinden silinir.</p>
+
+<h3 id="tr-kart">Günü paylaş</h3>
+<ul>
+  <li>Kadran sekmesindeki paylaş simgesine ya da Takvim sekmesinde bir günün "Günü paylaş" düğmesine dokunursan Ritim o günün kartını gösterir. Kartı görsel ya da video olarak paylaşabilirsin.</li>
+  <li>Kartta şunlar bulunur: günün halkası, halkadaki türlerin adları, haftanın günü ve tarih, havanın adı ya da mevsim, bugünün kartında (son üç saat içinde alındıysa) sıcaklık, iş süresi ve o gün uğradığın kayıtlı yer sayısı. İş süresini ve yer sayısını karttan kaldırabilirsin.</li>
+  <li>Halkada her dilimin yalnızca türü (rengiyle) ve saati görünür. Bu dilimler programlarından, takvim etkinliklerinden ve konumdan bilinen saatlerden gelebilir. Karta yer adı, adres, konum, harita, program ya da etkinlik adı ve uyku girmez.</li>
+  <li>Geçmiş bir günün kartında o günün havası görünebilsin diye Ritim, hava durumunu aldığı her günün hava kodunu (konum olmadan) telefonda yaklaşık 14 ay saklar. Bu kayıt yedeğe ve yedek dosyasına girmez.</li>
+  <li>"Paylaş"a dokunduğunda kart dosyaya yazılır ve Android'in paylaş menüsü açılır; kartı kime göndereceğini sen seçersin. Ritim kartı kendisi hiçbir yere göndermez. Dosya uygulamanın önbelleğinde durur ve bir sonraki kart yazılırken silinir.</li>
+  <li>Bugünün kartını açtığında hava durumu istenebilir (bkz. <a href="#tr-internet">bölüm 3</a>).</li>
+</ul>
 
 <h3>Bildirimler, bileşenler ve ekranlar</h3>
 <ul>
@@ -320,7 +333,7 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>gün planların ve programların, özel gün tarihi,</li>
   <li>bugünün takvim etkinlikleri (ad ve saat),</li>
   <li>kadran tasarım ayarların,</li>
-  <li>bugünün hesaplanmış halkası (konumdan bilinen ev, iş ve yol dilimleri ve Health Connect'ten öğrenilen uyku dilimi dahil),</li>
+  <li>bugünün hesaplanmış halkası (konumdan bilinen ev, iş ve yol dilimleri; nedenini seçtiğin mekânlarda geçen süreler ve bu mekânların adları; Health Connect'ten öğrenilen uyku dilimi dahil),</li>
   <li>Hava ve Mevsim tasarımı için hava durumu kodu, yaklaşık enlem (0,1°) ve güneşin tepeye çıktığı saat.</li>
 </ul>
 <ul>
@@ -333,8 +346,8 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h2 id="tr-yedek">5. Yedekleme ve dışa aktarma</h2>
 <ul>
-  <li><strong>Android (Google) yedeği.</strong> Telefonunda Google yedeklemesi açıksa Android, Ritim'in ayar dosyasını Google hesabındaki yedeğine koyar; telefon değiştirirken doğrudan aktarmada da yalnızca bu dosya yeni telefona geçer. Bu dosyada şunlar bulunur: programların, planların (uyguladığın uyku önerileri dahil), kayıtlı yerlerin (ad, konum, varsa Wi‑Fi adı), aracının Bluetooth adı ve adresi, takvim ayarların ve yanıtların, bildirilen tüm gün takvim etkinliklerinin adları (birkaç günlük) ve öteki ayarların.</li>
-  <li>Yedeğe girmeyenler: öğrenilen uyku saatleri, reddettiğin uyku önerileri, konum günlüğü, günlük özet saatler, geçmiş günler arşivi, yol önbelleği ve hava durumu bilgisi.</li>
+  <li><strong>Android (Google) yedeği.</strong> Telefonunda Google yedeklemesi açıksa Android, Ritim'in ayar dosyasını Google hesabındaki yedeğine koyar; telefon değiştirirken doğrudan aktarmada da yalnızca bu dosya yeni telefona geçer. Bu dosyada şunlar bulunur: programların, planların (uyguladığın uyku önerileri dahil), kayıtlı yerlerin (ad, konum, varsa Wi‑Fi adı, eklediysen neden ve not), Taraftar için yazdığın takım adı ve renkler, aracının Bluetooth adı ve adresi, takvim ayarların ve yanıtların, bildirilen tüm gün takvim etkinliklerinin adları (birkaç günlük) ve öteki ayarların.</li>
+  <li>Yedeğe girmeyenler: öğrenilen uyku saatleri, reddettiğin uyku önerileri, konum günlüğü, günlük özet saatler, geçmiş günler arşivi, yol önbelleği, hava durumu bilgisi (günlerin hava kaydı dahil) ve paylaşım kartı dosyası.</li>
   <li><strong>Yalnızca şifreli yedek.</strong> Ritim, Google yedeğine yalnızca telefon yedeği uçtan uca şifreleyebiliyorsa girer. Google'a göre bu, Android 9 ve sonrasında ekran kilidin varsa mümkündür; yedek, Google Drive'ında görünmeyen özel bir alanda tutulur. Telefon yedeği şifreleyemiyorsa (örneğin ekran kilidi yoksa) Ritim'in verisi Google yedeğine gönderilmez. Yedeklemeyi telefonunun yedekleme ayarlarından kapatabilirsin.</li>
   <li><strong>Elle yedek dosyası.</strong> Menü › Yedekleme'de "Yedek dosyası oluştur"a dokunursan aynı ayar dosyası seçtiğin yere düz metin dosyası olarak yazılır. O ana ait geçici durum (o anki konum durumu, süren sürüş, bildirilen takvim etkinlikleri gibi) bu dosyaya girmez. Öğrenilen uyku saatleri, reddettiğin uyku önerileri ve geçmiş günler arşivi de girmez. Dosya şifrelenmez; nerede saklayacağına sen karar verirsin.</li>
   <li><strong>GPX dosyası.</strong> Konum kayıtlarını dışa aktarırsan dosya seçtiğin yere şifresiz yazılır.</li>
@@ -343,7 +356,7 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 <h2 id="tr-bize">6. Bize ulaşan veriler</h2>
 <ul>
   <li>Ritim'in kendisi bize hiçbir veri göndermez.</li>
-  <li><strong>E-posta.</strong> Bize e-posta yazarsan e-posta adresin, yazdıkların ve eklediğin dosyalar bize ulaşır. Uygulamadaki "Bize ulaşın" düğmeleri e-posta uygulamanı açar ve konuya uygulamanın sürüm numarasını yazar. "Sorun bildir" düğmesi ayrıca taslağın sonuna Ritim sürümünü, telefon modelini, Android sürümünü ve dili ekler; bunları göndermeden önce görür ve silebilirsin. Ritim e-postayı kendisi göndermez; göndermek senin elindedir. Bunları yalnızca sana yanıt vermek ve sorunu çözmek için kullanırız. E-postalar Gmail'de (Google) tutulur. Talebin sonuçlandıktan sonra en geç 1 yıl içinde sileriz; daha önce silinmesini istersen hemen sileriz.</li>
+  <li><strong>E-posta.</strong> Bize e-posta yazarsan e-posta adresin, yazdıkların ve eklediğin dosyalar bize ulaşır. Uygulamadaki "Bize ulaşın" düğmeleri e-posta uygulamanı açar ve konuya uygulamanın sürüm numarasını yazar. "Sorun bildir" düğmesi de e-posta uygulamanı açar ve taslağın sonuna şunları ekler: Ritim sürümü ve sürüm kodu, uygulama Google Play'den kurulduysa "Google Play" yazısı (Android 10 ve öncesinde bu bilinemediği için her zaman), telefonun üreticisi ve modeli, Android sürümü ve API düzeyi, dil. Bunları göndermeden önce görür ve silebilirsin. Ritim e-postayı kendisi göndermez; göndermek senin elindedir. Bunları yalnızca sana yanıt vermek ve sorunu çözmek için kullanırız. E-postalar Gmail'de (Google) tutulur. Talebin sonuçlandıktan sonra en geç 1 yıl içinde sileriz; daha önce silinmesini istersen hemen sileriz.</li>
   <li><strong>Google Play.</strong> Uygulamayı Google Play'den indirdiğinde Google kendi gizlilik politikasına göre veri işler. Google bize Play Console'da seni tanımlamayan toplu istatistikler sunar (örneğin kurulum sayısı, ülke, cihaz modeli, Android sürümü). Telefonunda kullanım ve teşhis verisi paylaşımı açıksa çökme raporlarını da sunar. Mağazaya yazdığın yorumlar ve oradaki adın herkese açıktır; yorumlarını görebilir ve yanıtlayabiliriz.</li>
 </ul>
 
@@ -372,6 +385,8 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
     <tr><td>Öğrenilen uyku saatleri özeti</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı bir dosyada; her okumada yenilenir. Bunun dışında yalnızca günün halkasındaki uyku dilimi olarak: saatte bir sonraki gönderime kadar, geçmiş günler arşivinde yaklaşık 14 ay</td></tr>
     <tr><td>Reddettiğin uyku önerileri</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı bir dosyada; uygulama verisini temizleyene ya da uygulamayı kaldırana kadar</td></tr>
     <tr><td>Son hava durumu, yaklaşık konum ve seçtiğin şehir</td><td>Telefonda, sonraki güncellemeye ya da sen değiştirene kadar</td></tr>
+    <tr><td>Günlerin hava kaydı (paylaşım kartı için; her gün için yalnızca hava kodu, konum yok)</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı dosyada; yaklaşık 14 ay (430 gün)</td></tr>
+    <tr><td>Paylaşım kartı dosyası (görsel ya da video)</td><td>Telefonda, uygulamanın önbelleğinde; bir sonraki kart yazılırken silinir</td></tr>
     <tr><td>Saate giden paket</td><td>Saatte, bir sonraki gönderime kadar; saat uygulaması kaldırılınca silinir</td></tr>
     <tr><td>Bize yazdığın e-postalar</td><td>Geliştiricinin e-posta kutusunda, talep sonuçlandıktan sonra en geç 1 yıl</td></tr>
     <tr><td>Üçüncü taraf servislerin kayıtları</td><td>O servislerin kuralları geçerlidir (Open-Meteo 90 gün, OpenFreeMap 7 gün olarak açıklıyor)</td></tr>
@@ -418,7 +433,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
   <li><strong>Sağlık verisi (özel nitelikli kişisel veri):</strong> Health Connect'teki uyku oturumlarının başlangıç ve bitiş saatleri, bunlardan çıkan uyku saatleri özeti, halkadaki ve geçmiş günler arşivindeki uyku dilimi, uyguladığın önerilerle planına yazılan uyku saatleri.</li>
   <li><strong>Takvim verisi:</strong> etkinlik adları ve saatleri.</li>
   <li><strong>Cihaz ve bağlantı verisi:</strong> Wi‑Fi ağ adı, araç Bluetooth cihazının adı ve adresi, Health Connect'in ve Uyku takibi sayfasındaki sağlık uygulamalarının kurulu olup olmadığı (yalnızca ekranda gösterilir); internet isteklerinde servislerin gördüğü IP adresi.</li>
-  <li><strong>Senin girdiğin içerik:</strong> program, plan ve yer adları, arama metinleri.</li>
+  <li><strong>Senin girdiğin içerik:</strong> program, plan ve yer adları, yerlere eklediğin neden ve notlar, Taraftar takım adı, arama metinleri.</li>
   <li><strong>İletişim verisi:</strong> bize yazarsan e-posta adresin ve yazışmanın içeriği.</li>
 </ul>
 
@@ -502,7 +517,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
 <section class="lang" id="en" lang="en">
 
 <h1>Ritim Privacy Policy</h1>
-<p class="meta">Effective date: 28 November 2026 · Last updated: 27 December 2026</p>
+<p class="meta">Effective date: 28 November 2026 · Last updated: 28 December 2026</p>
 
 <p>This policy explains what data the Ritim app processes and how. It covers the Ritim Android phone app, the Ritim Wear OS watch app and the Ritim watch face (package name <code>com.ritim.kadran</code>). Ritim is developed by Adil Baştuğ, an individual developer in Türkiye. In this text, "we" means the developer and "you" means the person using the app. If the Turkish and English texts differ, the Turkish text prevails.</p>
 
@@ -550,14 +565,16 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h3>Programs, plans and settings</h3>
 <p>The programs you enter (name, type, time), your weekday, weekend and special-day plans, and your design and alert settings.</p>
+<p>You can import a program's weekly timetable from a file (Excel .xlsx, Word .docx, CSV or a web page .html). You choose the file. Ritim reads the file only on your phone; it does not store it or send it anywhere. The lessons and lesson times in the table are written to your program only when you tap "Apply" and then "Save" on the program.</p>
 
 <h3>Calendar (read only, optional)</h3>
 <ul>
   <li>If you allow it, Ritim reads events from the calendars on your phone: the event title (first 40 characters), start and end time, whether it is all-day, and which calendar it belongs to.</li>
   <li>When the calendar list is shown in settings, each calendar's name and the name of its account are displayed.</li>
   <li>About every half hour Ritim checks upcoming events. If the "ask first" option is on, it shows an "add to plan?" notification. Your answers (add, skip) are kept for 3 days.</li>
+  <li>If you enter your team's name in the "Supporter" field on the Calendar tab, events with that name in their title count as matches. Timed matches go onto the ring without asking, even when "ask first" is on. Your team's name and the two colours you chose are kept in the settings file. Ritim does not download match data; it only reads matches from your calendar.</li>
   <li>If "Tell me about holidays and all-day events" is on, Ritim notifies you once about tomorrow's all-day events (for example a holiday). So that the same notification is not repeated, the titles of the all-day events it notified you about are kept in the settings file for a few days.</li>
-  <li>Nothing is written to your calendar. Ritim does not send calendar data to any internet service. This data can leave your phone only in two ways, both end-to-end encrypted: today's events go to your paired watch (see <a href="#en-watch">Smartwatch</a>), and if Android backup is on, the titles of the notified all-day events go into the encrypted Google backup with the settings file (see <a href="#en-backup">Backup</a>).</li>
+  <li>Nothing is written to your calendar. Ritim does not send calendar data to any internet service. This data can leave your phone only in two ways, both end-to-end encrypted: today's events go to your paired watch (see <a href="#en-watch">Smartwatch</a>), and if Android backup is on, the titles of the notified all-day events go into the encrypted Google backup with the settings file (see <a href="#en-backup">Backup</a>). The only exception is a "Share the day" card you share yourself: the times of events added to the ring appear on the card's ring, without their titles (see <a href="#en-card">Share the day</a>).</li>
 </ul>
 
 <h3>Location and saved places (optional)</h3>
@@ -565,6 +582,7 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>If you turn on "Learn from location" or the "Self-learning" mode, Ritim checks your location. It recognises home, work and the places you name. It works out how your day actually went (arriving at and leaving work, time on the road) and learns your working hours.</li>
   <li>Location is read only while Ritim is open: when you open the app and at intervals while it stays open. Ritim does not ask for background location ("Allow all the time"); your location is not checked while the app is closed.</li>
   <li>The name and location of your saved places are stored. If you are connected to a Wi‑Fi network when you save a place, the network name is stored with that place by default; you can turn this off with the "Also recognise it when connected to …" switch in the save window. Android only gives the name of the connected Wi‑Fi network to apps with precise location permission. Ritim uses it only to recognise a saved place.</li>
+  <li>When you save or edit a place other than home or work, you can choose why you came there and write a short note in your own words (up to 40 characters). Both are optional and are stored with that place in the settings file. Time spent at a place for which you chose a reason goes onto the ring as a slice of that reason, with the place's name. Your note is shown only on the app's screens (for example in the day's record); it is not sent to the watch or written to the archive of past days.</li>
   <li>The state of the last check is kept in a separate file that is not backed up: which saved place you are at, the location of the last spot where you stopped and when you arrived there, and, if a "Which one are you at?" question is waiting for your answer, its location. This state is renewed at each check and deleted when you turn off learning from location.</li>
   <li>Each check (time, location and which saved place you were at) and the start and end times of your drives are written to a location log. This log is deleted automatically after <strong>35 days</strong>, even if you turn off learning from location. The names of places known from your location and your times there, however, stay in the archive of past days as part of the day's ring for about 14 months (see <a href="#en-past">Past days</a>).</li>
   <li>Daily summary times derived from the log (arriving at and leaving work, leaving and returning home) are kept for 60 days. A list of your last 30 visits (place name and times) is also kept in that same separate file; visits older than 35 days are deleted.</li>
@@ -594,6 +612,16 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h3 id="en-past">Past days</h3>
 <p>For the monthly view of the Calendar tab, each day's ring is written every few minutes to an archive of past days on your phone. For each slice its type, name, start and end time are stored. These slices can include your programs, the titles of calendar events added to the ring, the names of places known from your location and your times there (home, work, travel and places you named), and the sleep slice learned from your health records. The archive stays only on your phone: it is not included in the Android backup, in the backup file or in a phone-to-phone transfer, and it is not sent to the watch. Months older than about 14 months are deleted automatically.</p>
+
+<h3 id="en-card">Share the day</h3>
+<ul>
+  <li>If you tap the share icon on the Dial tab, or the "Share the day" button for a day on the Calendar tab, Ritim shows that day's card. You can share the card as an image or a video.</li>
+  <li>The card contains: the day's ring, the names of the types on the ring, the day of the week and the date, the name of the weather or the season, on today's card the temperature (if it was fetched in the last three hours), the time spent at work and the number of saved places you visited that day. You can remove the work time and the number of places from the card.</li>
+  <li>The ring shows only the type (by its colour) and the time of each slice. These slices can come from your programs, your calendar events and the times known from your location. No place names, addresses, locations, maps, program or event titles and no sleep go onto the card.</li>
+  <li>So that the card of a past day can show that day's weather, Ritim keeps the weather code of each day on which it fetched the weather (without a location) on your phone for about 14 months. This record is not included in the backup or in the backup file.</li>
+  <li>When you tap "Share", the card is written to a file and Android's share menu opens; you choose who to send it to. Ritim never sends the card anywhere itself. The file stays in the app's cache and is deleted when the next card is written.</li>
+  <li>When you open today's card, the weather may be requested (see <a href="#en-internet">section 3</a>).</li>
+</ul>
 
 <h3>Notifications, widgets and screens</h3>
 <ul>
@@ -684,7 +712,7 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>your day plans and programs, and your special-day date,</li>
   <li>today's calendar events (title and time),</li>
   <li>your watch face design settings,</li>
-  <li>today's computed ring (including home, work and travel slices known from location and the sleep slice learned from Health Connect),</li>
+  <li>today's computed ring (including home, work and travel slices known from location; the time spent at places for which you chose a reason, and the names of those places; and the sleep slice learned from Health Connect),</li>
   <li>for the Weather &amp; Season design: the weather code, an approximate latitude (0.1°) and the time of solar noon.</li>
 </ul>
 <ul>
@@ -697,8 +725,8 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h2 id="en-backup">5. Backup and export</h2>
 <ul>
-  <li><strong>Android (Google) backup.</strong> If Google backup is on, Android puts Ritim's settings file into the backup in your Google account; when you switch phones with a direct transfer, only this file moves to the new phone. This file contains your programs, plans (including sleep suggestions you applied), saved places (name, location, Wi‑Fi name if any), your car's Bluetooth name and address, your calendar settings and answers, the titles of notified all-day calendar events (for a few days) and your other settings.</li>
-  <li>Not backed up: the learned sleep times, sleep suggestions you rejected, the location log, the daily summary times, the archive of past days, the road cache and weather data.</li>
+  <li><strong>Android (Google) backup.</strong> If Google backup is on, Android puts Ritim's settings file into the backup in your Google account; when you switch phones with a direct transfer, only this file moves to the new phone. This file contains your programs, plans (including sleep suggestions you applied), saved places (name, location, Wi‑Fi name if any, and the reason and note if you added them), the team name and colours you entered for Supporter, your car's Bluetooth name and address, your calendar settings and answers, the titles of notified all-day calendar events (for a few days) and your other settings.</li>
+  <li>Not backed up: the learned sleep times, sleep suggestions you rejected, the location log, the daily summary times, the archive of past days, the road cache, weather data (including the daily weather record) and the share card file.</li>
   <li><strong>Encrypted backup only.</strong> Ritim is included in the Google backup only if your phone can encrypt the backup end-to-end. According to Google, this is possible on Android 9 and later with a screen lock; the backup is kept in a hidden private area of your Google Drive. If your phone cannot encrypt the backup (for example, without a screen lock), Ritim's data is not sent to the Google backup. You can turn backup off in your phone's backup settings.</li>
   <li><strong>Backup file.</strong> If you tap "Create backup file" in Menu › Backup, the same settings file is written as a plain text file to the place you choose. Temporary state of that moment (such as your current location state, a drive in progress and notified calendar events) is not included in this file. Neither are the learned sleep times, the sleep suggestions you rejected or the archive of past days. The file is not encrypted; you decide where to keep it.</li>
   <li><strong>GPX file.</strong> If you export your location records, the file is written unencrypted to the place you choose.</li>
@@ -707,7 +735,7 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 <h2 id="en-us">6. Data that reaches us</h2>
 <ul>
   <li>Ritim itself never sends any data to us.</li>
-  <li><strong>E-mail.</strong> If you e-mail us, we receive your e-mail address, your message and any attachments. The "Contact us" buttons in the app open your e-mail app and put the app's version number in the subject. The "Report a problem" button also adds the Ritim version, your phone model, the Android version and the language at the end of the draft; you see these before sending and can delete them. Ritim does not send the e-mail itself; sending is up to you. We use these only to answer you and solve the problem. E-mails are kept in Gmail (Google). We delete them no later than 1 year after your request is resolved, or right away if you ask.</li>
+  <li><strong>E-mail.</strong> If you e-mail us, we receive your e-mail address, your message and any attachments. The "Contact us" buttons in the app open your e-mail app and put the app's version number in the subject. The "Report a problem" button also opens your e-mail app and adds the following at the end of the draft: the Ritim version and version code, the words "Google Play" if the app was installed from Google Play (always on Android 10 and earlier, where this cannot be known), your phone's maker and model, the Android version and API level, and the language. You see these before sending and can delete them. Ritim does not send the e-mail itself; sending is up to you. We use these only to answer you and solve the problem. E-mails are kept in Gmail (Google). We delete them no later than 1 year after your request is resolved, or right away if you ask.</li>
   <li><strong>Google Play.</strong> When you download the app from Google Play, Google processes data under its own privacy policy. In Play Console, Google shows us aggregated statistics that do not identify you (for example number of installs, country, device model, Android version). If usage and diagnostics sharing is on in your phone, Google also shows us crash reports. Reviews you post in the store and your name there are public; we can read and reply to them.</li>
 </ul>
 
@@ -736,6 +764,8 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
     <tr><td>Learned sleep-time summary</td><td>Only on the phone, in a separate file that is not backed up; refreshed at each read. Apart from that, only as the sleep slice of the day's ring: on the watch until the next transfer, in the archive of past days for about 14 months</td></tr>
     <tr><td>Sleep suggestions you rejected</td><td>Only on the phone, in a separate file that is not backed up; until you clear the app's data or uninstall the app</td></tr>
     <tr><td>Latest weather, approximate location and chosen city</td><td>On the phone, until the next update or until you change it</td></tr>
+    <tr><td>Daily weather record (for the share card; only a weather code for each day, no location)</td><td>Only on the phone, in a separate file that is not backed up; about 14 months (430 days)</td></tr>
+    <tr><td>Share card file (image or video)</td><td>On the phone, in the app's cache; deleted when the next card is written</td></tr>
     <tr><td>Package sent to the watch</td><td>On the watch, until the next transfer; deleted when the watch app is removed</td></tr>
     <tr><td>E-mails you send us</td><td>In the developer's mailbox, no later than 1 year after the request is resolved</td></tr>
     <tr><td>Logs of third-party services</td><td>Their own rules apply (Open-Meteo states 90 days, OpenFreeMap states 7 days)</td></tr>
@@ -782,7 +812,7 @@ There is no data controller representative.</p>
   <li><strong>Health data (special category):</strong> the start and end times of sleep sessions from Health Connect, the sleep-time summary derived from them, the sleep slice on the ring and in the archive of past days, and sleep times written to your plan through suggestions you applied.</li>
   <li><strong>Calendar data:</strong> event titles and times.</li>
   <li><strong>Device and connection data:</strong> Wi‑Fi network name, your car's Bluetooth device name and address, whether Health Connect and the health apps named on the Sleep tracking page are installed (only shown on screen); the IP address seen by services in internet requests.</li>
-  <li><strong>Content you enter:</strong> program, plan and place names, search text.</li>
+  <li><strong>Content you enter:</strong> program, plan and place names, reasons and notes you add to places, your Supporter team name, search text.</li>
   <li><strong>Contact data:</strong> if you write to us, your e-mail address and the content of the correspondence.</li>
 </ul>
 
