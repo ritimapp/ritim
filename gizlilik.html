@@ -138,18 +138,21 @@
 <section class="lang" id="tr" lang="tr">
 
 <h1>Ritim Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 28 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 28 Kasım 2026 · Son güncelleme: 1 Ocak 2027</p>
 
 <p>Bu politika, Ritim uygulamasının hangi verileri nasıl işlediğini anlatır. Kapsam: Ritim Android telefon uygulaması, Ritim Wear OS saat uygulaması ve Ritim saat kadranı (paket adı <code>com.ritim.kadran</code>). Ritim'in geliştiricisi Adil Baştuğ'dur (bireysel geliştirici, Türkiye). Bu metinde "biz" geliştiriciyi, "sen" uygulamayı kullanan kişiyi anlatır.</p>
+
+<p class="note">Bu sayfa Ritim 0.16 ve sonrasını anlatır. Finans modu, ilaç hatırlatıcı, antrenman önerileri, sürüş mesafesi ve yakıt gideri, arka planda süren navigasyon, saatte harita ve Türkiye için mekân dosyası 0.16 ile gelir; daha eski sürümlerde bu özellikler ve onlara ait veri işlemleri yoktur.</p>
 
 <div class="summary">
   <strong>Kısaca</strong>
   <ul>
     <li>Hesap yok, reklam yok. Ritim kullanım istatistiği (analitik) ya da hata raporu toplamaz.</li>
     <li>Ritim'in kendi sunucusu yok. Programların, yerlerin, konum kayıtların ve öteki bilgilerin telefonunda (eşleştirdiysen saatinde de) durur. Bunlar bize gelmez.</li>
-    <li>Konumun yalnızca Ritim açıkken okunur. Ritim arka planda konum izni istemez; uygulama kapalıyken konumuna bakmaz.</li>
-    <li>Bazı özellikleri kullandığında, o işin gerektirdiği en az bilgi (çoğunlukla konum ya da yazdığın arama metni) aşağıda adı geçen açık internet servislerine gider. Bu özellikleri kullanmazsan gitmez.</li>
-    <li>Takvim ve Health Connect (yalnızca uyku) yalnızca okunur. Ritim bunlara yazmaz, onları değiştirmez ya da silmez.</li>
+    <li>Ritim konumuna uygulama açıkken bakar. Uygulama kapalıyken konum kendiliğinden yalnızca sürüş mesafesi için okunur: "Sürüş mesafesi için konum" penceresinde "Devam"a dokunup konum izninde kesin konumu ve (Android 10 ve üstünde) "Her zaman izin ver"i seçersen Ritim, telefon aracının Bluetooth'una ya da Android Auto'ya bağlanınca sürüş mesafesini ölçmek için uygulama kapalıyken veya kullanılmıyorken de konum verisi toplar. Bu konum telefonundan çıkmaz. İzin vermezsen uygulama kapalıyken konumuna kendiliğinden bakılmaz. Ayrıca kendi başlattığın navigasyon ve "Sürüşü dene" ile başlattığın deneme sürüşü, bitene dek bildirimle arka planda sürer.</li>
+    <li>Bazı özellikleri kullandığında, o işin gerektirdiği en az bilgi (çoğunlukla konum, yazdığın arama metni ya da finans modunda seçtiğin varlığın kısaltması) aşağıda adı geçen açık internet servislerine gider. Bu özellikleri kullanmazsan gitmez.</li>
+    <li>Takvim ve Health Connect (uyku ve antrenman) yalnızca okunur. Ritim bunlara yazmaz, onları değiştirmez ya da silmez.</li>
+    <li>İlaç hatırlatıcıya yazdığın ilaçlar yalnızca telefonunda durur: internete gitmez, hiçbir yedeğe girmez. Eşleşmiş saatin varsa ilaç saatlerin, ilacın adı ve dozuyla, günün halkasının parçası olarak saatine gider.</li>
     <li>Verilerini silmek için uygulamayı kaldırman ya da uygulama verilerini temizlemen yeter.</li>
     <li>Bize yalnızca sen e-posta yazarsan e-postan ulaşır.</li>
     <li>Deneme sürümündeki grup gezisi ayrıdır: orada konumun, onayınla ve şifreli olarak gezi üyeleriyle paylaşılır (bkz. <a href="#tr-grup">bölüm 15</a>). Google Play sürümünde bu özellik yoktur.</li>
@@ -201,44 +204,70 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 <h3>Konum ve kayıtlı yerler (isteğe bağlı)</h3>
 <ul>
   <li>"Konumdan öğren"i ya da "Kendiliğinden öğrenen" modu açarsan Ritim konumuna bakar. Ev, iş ve adlandırdığın yerleri tanır. Günün gerçek akışını (işe varış ve çıkış, yolda geçen süre) çıkarır ve iş saatlerini öğrenir.</li>
-  <li>Konum yalnızca Ritim açıkken okunur: uygulamayı açtığında ve açık kaldığı sürece aralıklarla. Ritim arka planda konum iznini ("Her zaman izin ver") istemez; uygulama kapalıyken konumuna bakılmaz.</li>
+  <li>Yer tanıma için konum yalnızca Ritim açıkken okunur: uygulamayı açtığında ve açık kaldığı sürece aralıklarla. Uygulama kapalıyken yer tanıma, varış saati ya da hava için konumuna bakılmaz. Arka planda konum izni ("Her zaman izin ver") yalnızca sürüş mesafesi için istenir (bkz. <a href="#tr-surus">Sürüş, araç ve yakıt</a>).</li>
   <li>Kayıtlı yerlerin adı ve konumu saklanır. Bir yeri kaydederken o an bir Wi‑Fi ağına bağlıysan ağın adı da varsayılan olarak o yerle birlikte saklanır; bunu kayıt penceresindeki "… ağına bağlıyken de tanı" anahtarıyla kapatabilirsin. Android bağlı Wi‑Fi ağının adını yalnızca kesin konum izni olan uygulamalara verir. Ritim bu adı yalnızca kayıtlı bir yeri tanımak için kullanır.</li>
   <li>Ev ve iş dışındaki bir mekânı kaydederken ya da düzenlerken istersen oraya neden geldiğini seçebilir ve kendi cümlenle kısa bir not (en çok 40 karakter) yazabilirsin. İkisi de isteğe bağlıdır ve o yerle birlikte ayar dosyasında saklanır. Nedenini seçtiğin mekânda geçen süre, mekânın adıyla o nedenin dilimi olarak halkaya girer. Notun yalnızca uygulamanın ekranlarında (örneğin günün kaydında) görünür; saate ve geçmiş günler arşivine gitmez.</li>
+  <li>Google Play hesabının ülkesi Türkiye ise Play, Ritim'le birlikte bir mekân dosyası (Overture Maps) kurar. Yeni bir mekânı kaydederken ya da "Hangisindesin?" sorusunda yakındaki mekânlar telefonda bu dosyadan okunur; bunun için konumun hiçbir yere gönderilmez. Dosyayı hesabının ülkesine göre Google Play kurar; Ritim ülkeni öğrenmez.</li>
   <li>Son kontrolün durumu, yedeğe girmeyen ayrı bir dosyada tutulur: hangi kayıtlı yerde olduğun, en son durduğun noktanın konumu ve oraya varış saatin, yanıt bekleyen bir "Hangisindesin?" sorusu varsa onun konumu. Bu durum her kontrolde yenilenir; konumdan öğrenmeyi kapatınca silinir.</li>
   <li>Her kontrolün kaydı (an, konum ve hangi kayıtlı yerde olduğun) ve sürüşlerinin başlangıç ve bitiş saatleri konum günlüğüne yazılır. Bu günlük <strong>35 gün</strong> sonra kendiliğinden silinir; konumdan öğrenmeyi kapatsan da bu süre işler. Konumdan bilinen yerlerin adları ve oradaki saatlerin ise günün halkasının parçası olarak geçmiş günler arşivinde yaklaşık 14 ay kalır (bkz. <a href="#tr-gecmis">Geçmiş günler</a>).</li>
   <li>Günlükten çıkan günlük özet saatler (işe varış ve çıkış, evden çıkış ve eve varış) 60 gün tutulur. Son 30 ziyaretin listesi (yer adı ve saatler) de aynı ayrı dosyada saklanır; 35 günden eski ziyaretler silinir.</li>
   <li>Harita sekmesinde konum kayıtlarını görebilirsin. İstersen GPX dosyası olarak dışa aktarabilirsin; dosyanın nereye kaydedileceğini sen seçersin.</li>
-  <li>Navigasyon sırasında konumun yalnızca uygulama ekrandayken izlenir. Navigasyonun konum dinlemesi arka planda başlamaz; uygulama arkaya geçince durur. Rota ve navigasyon geçmişi saklanmaz.</li>
+  <li>Navigasyon yalnızca uygulamanın ekranından, senin dokunuşunla başlar ve sen bitirene ya da hedefe varana dek konumunu izler. Başka bir uygulamaya geçersen ya da ekranı kapatırsan navigasyon, sıradaki dönüşü gösteren sürekli bir bildirimle sürer; bildirimdeki "Navigasyonu bitir" ile durdurursun. Rota ve navigasyon geçmişi saklanmaz.</li>
 </ul>
 
-<h3>Sürüş ve araç (isteğe bağlı)</h3>
+<h3 id="tr-surus">Sürüş, araç ve yakıt (isteğe bağlı)</h3>
 <ul>
-  <li>Aracının Bluetooth'unu seçersen eşleşmiş Bluetooth cihazlarının adları listede gösterilir. Seçtiğin cihazın adı ve adresi saklanır; cihazın bağlanıp ayrıldığı izlenir. Böylece sürüş kendiliğinden başlar ve biter.</li>
+  <li><strong>Araçlarım.</strong> Seyahat modunda araçlarını tanımlayabilirsin: aracın adı, tüketimi, yakıt fiyatı ve para birimi. Bir araca Bluetooth seçersen eşleşmiş Bluetooth cihazlarının adları listede gösterilir; seçtiğin cihazın adı ve adresi saklanır. Aracının Wi‑Fi ağını da seçebilirsin; ağın adı saklanır. Cihazın bağlanıp ayrıldığı izlenir; böylece sürüş kendiliğinden başlar ve biter. Elektrikli araca başlangıç fiyatı önerilirken ülke, uygulamanın dil ayarından, orada yoksa SIM kartının ya da bağlı olduğun şebekenin ülke kodundan okunur; bu yalnızca telefonda, uygulamayla gelen fiyat listesinden seçim yapmak için kullanılır, saklanmaz ve gönderilmez.</li>
+  <li><strong>Sürüş mesafesi: arka planda konum.</strong> Ritim, telefon aracının Bluetooth'una ya da Android Auto'ya bağlanınca sürüş mesafesini ölçmek ve yakıt giderini hesaplamak için konum verisi toplar; bunu uygulama kapalıyken veya kullanılmıyorken de yapar. Bunun için iznin gerekir: Ritim, izin ekranından önce bunu "Sürüş mesafesi için konum" adlı ayrı bir pencerede anlatır (bir araca Bluetooth seçtiğinde ya da Seyahat modu sayfasındaki "Her zaman izin ver" düğmesine dokunduğunda). "Devam" demezsen izin istenmez ve araç bağlanınca kendiliğinden ölçüm yapılmaz. Ölçüm için konum izninde kesin konumun açık olması ve (Android 10 ve üstünde) "Her zaman izin ver"in seçilmesi gerekir; biri eksikse sürüşler yine başlar ve biter, yalnız yolu ölçülmez. Ölçüm boyunca "Sürüş kaydediliyor" bildirimi görünür. Konum yalnızca araç bağlıyken okunur, telefonunda kalır ve hiçbir yere gönderilmez. Bunun dışında yalnızca sen "Sürüşü dene"ye dokunursan okunur: deneme sürüşü, "Sürüşü bitir"e dokunana dek aynı bildirimle sürer ve sürüş defterine yazılmaz.</li>
+  <li>Sürüşün rotası saklanmaz: geçtiğin noktalar yazılmaz, yalnızca toplam yol tutulur. Süren sürüşün sayacı (o ana kadarki yol ve son ölçülen konum) yedeğe girmeyen ayrı bir dosyada durur ve en geç bir sonraki sürüş başlarken silinir.</li>
+  <li><strong>Sürüş defteri.</strong> Biten her sürüş deftere bir satır olarak yazılır: başlangıç ve bitiş saati, yol (km), hangi araç ve aracın o günkü ortalama tüketimi (araç bilgilerindeki değer; sürüşte ölçülmez). Defterde konum yoktur. Yakıt gideri bu defterden, telefonunda hesaplanır. Arka planda konum izni vermediysen ya da kesin konum kapalıysa sürüşler yine kaydedilir, ama yolu ölçülmez. Defteri "Dökümü indir (CSV)" ile seçtiğin yere dosya olarak yazabilir ya da paylaşabilirsin.</li>
+  <li>Yakıt giderini aracın para biriminden başka bir para biriminde görmek istersen günlük döviz kurları internetten alınır (bkz. <a href="#tr-internet">bölüm 3</a>).</li>
   <li>Ritim, Android Auto bağlantı durumunu da okuyabilir.</li>
   <li>İzin verirsen sürüş sırasında telefonun "Rahatsız Etmeyin" modunu açar.</li>
-  <li>Bu bilgiler telefonda kalır.</li>
+  <li>Bu bilgiler telefonunda kalır. Araç bilgilerin ve sürüş defterin yalnızca şifreli Android yedeğine girer (bkz. <a href="#tr-yedek">Yedekleme</a>); saatte haritayı açarsan gidilen yol saatine de gider (bkz. <a href="#tr-saat">Akıllı saat</a>).</li>
 </ul>
 
-<h3>Health Connect: uyku (yalnızca okuma, isteğe bağlı)</h3>
+<h3>Health Connect: uyku ve antrenman (yalnızca okuma, isteğe bağlı)</h3>
 <ul>
-  <li>Uyku takibi sayfasında "Sağlık kayıtlarına izin ver"e dokunup izin verirsen Ritim, Health Connect'ten son 28 günün uyku oturumlarını okur: yalnızca başlangıç ve bitiş saati ve kaydın hangi uygulamadan geldiği kullanılır. Kayıtta uyku evreleri bulunsa da kullanılmaz ve saklanmaz. Ritim Health Connect'ten uyku dışında hiçbir kayıt okumaz.</li>
+  <li>Uyku takibi sayfasında "Sağlık kayıtlarına izin ver"e dokunup izin verirsen Ritim, Health Connect'ten son 28 günün uyku oturumlarını okur: yalnızca başlangıç ve bitiş saati ve kaydın hangi uygulamadan geldiği kullanılır. Kayıtta uyku evreleri bulunsa da kullanılmaz ve saklanmaz. Ritim Health Connect'ten uyku ve (ayrıca izin verirsen) antrenman oturumları dışında hiçbir kayıt okumaz.</li>
+  <li>Sağlık &amp; fitness sayfasındaki FİTNESS kartından antrenman iznini de verirsen Ritim son 28 günün antrenman oturumlarını okur: yalnızca başlangıç ve bitiş saati, antrenmanın türü ve başlığı. Rota, nabız, kalori ve mesafe okunmaz. Ritim aynı günlerde aynı saate oturan antrenmanları bulur ve bunları planına eklemeyi önerir; öneriyi sen kabul eder ya da reddedersin. Kabul ettiğin öneri planına bir antrenman dilimi olarak yazılır (antrenmanın başlığı dilimin adı olabilir) ve planınla birlikte yedeğe ve saatine gider. Reddettiğin öneriler yeniden sorulmasın diye yedeğe girmeyen ayrı bir dosyada tutulur. Ham antrenman kayıtları saklanmaz.</li>
   <li>Bunu yalnızca uygulama açıkken yapar. Amaç, uyku dilimini halkaya yerleştirmek, dün geceki uykunu ve alışılmış yatma ve kalkma saatini göstermektir. "Uyku saatlerini kayıtlardan kendiliğinden al" seçeneği açıksa öğrenilen saatler halkaya doğrudan işlenir; bu seçeneği istediğin an kapatabilirsin. Seçenek kapalıysa planındaki uyku saatini gerçek saatlerine kaydırmak öneri olarak gelir; öneriyi sen uygular ya da reddedersin. Bir öneriyi uygularsan o saatler planına yazılır ve planınla birlikte yedeğe ve saatine gider. Reddettiğin öneriler yeniden sorulmasın diye yedeğe girmeyen ayrı bir dosyada tutulur.</li>
   <li>Ham kayıtlar saklanmaz. Bunlardan çıkan kısa özet (alışılmış yatma ve kalkma saati, kaç geceye dayandığı ve son gecenin saatleri) yalnızca telefonunda, Android yedeğine ve yedek dosyasına girmeyen ayrı bir dosyada durur. Halkaya işlenen uyku dilimi (başlangıç ve bitiş saati) günün halkasıyla birlikte geçmiş günler arşivine de yazılır; bu arşiv de yalnızca telefonda durur, yedeğe girmez ve yaklaşık 14 ay sonra silinir (bkz. <a href="#tr-gecmis">Geçmiş günler</a>). Eşleşmiş bir saatin varsa uyku dilimi günün halkasıyla birlikte saatine de gider (bkz. <a href="#tr-saat">Akıllı saat</a>).</li>
   <li>Ritim Health Connect'e veri yazmaz, oradaki kayıtları değiştirmez ya da silmez.</li>
   <li>Ritim, Health Connect'in telefonunda kurulu ve kullanılabilir olup olmadığına bakar. Uyku takibi sayfası ayrıca uyku kaydı yazabilen dokuz yaygın sağlık uygulamasının (Samsung Health, Huawei Health, Google Fit, Fitbit, Mi Fitness, Zepp, Garmin Connect, Sleep as Android, Health Sync) telefonunda kurulu olup olmadığına bakar; kurulu olanları "Telefondaki sağlık uygulamaları" bölümünde, Health Connect'e uyku kaydı yazıp yazmadıklarıyla birlikte gösterir. Ritim bunun için yalnızca bu uygulamalara adlarıyla tek tek bakar; telefonundaki bütün uygulamaların listesini almaz. Sonuç yalnızca ekranda gösterilir: saklanmaz, bize ya da başka bir yere gönderilmez.</li>
-  <li>Health Connect'ten okunan kayıtlar ve onlardan öğrenilen uyku saatleri hiçbir internet servisine gönderilmez ve kimseyle paylaşılmaz. Telefondan yalnızca uçtan uca şifreli olarak çıkabilirler: uyku dilimi kendi saatine gider; uyguladığın bir öneri planının parçası olur ve Android yedeği açıksa planınla birlikte şifreli Google yedeğine girer. Bunun tek istisnası kendin oluşturduğun yedek dosyasıdır: uyguladığın öneriler planınla birlikte bu şifresiz dosyaya da yazılır (bkz. <a href="#tr-yedek">Yedekleme</a>). Reklam, profil çıkarma, kredi, sigorta ya da işe alım değerlendirmesi için kullanılmaz. Yalnızca sana gösterilen bu özellikler için kullanılır.</li>
-  <li>Ritim tıbbi bir cihaz değildir. Uyku kayıtlarını teşhis ya da tedavi için kullanmaz.</li>
-  <li>İzni istediğin an Health Connect ayarlarından geri alabilirsin.</li>
+  <li>Health Connect'ten okunan kayıtlar, onlardan öğrenilen uyku saatleri ve antrenman önerileri hiçbir internet servisine gönderilmez ve kimseyle paylaşılmaz. Telefondan yalnızca uçtan uca şifreli olarak çıkabilirler: uyku dilimi kendi saatine gider; uyguladığın bir öneri planının parçası olur ve Android yedeği açıksa planınla birlikte şifreli Google yedeğine girer. Bunun tek istisnası kendin oluşturduğun yedek dosyasıdır: uyguladığın öneriler planınla birlikte bu şifresiz dosyaya da yazılır (bkz. <a href="#tr-yedek">Yedekleme</a>). Reklam, profil çıkarma, kredi, sigorta ya da işe alım değerlendirmesi için kullanılmaz. Yalnızca sana gösterilen bu özellikler için kullanılır.</li>
+  <li>Ritim tıbbi bir cihaz değildir. Uyku ve antrenman kayıtlarını teşhis ya da tedavi için kullanmaz.</li>
+  <li>İzinleri istediğin an Health Connect ayarlarından geri alabilirsin; uyku ve antrenman izni birbirinden ayrıdır.</li>
+</ul>
+
+<h3 id="tr-ilac">İlaç hatırlatıcı (isteğe bağlı)</h3>
+<ul>
+  <li>Sağlık &amp; fitness sayfasında "Düzenli kullandığım ilaç var" anahtarını açarsan ilaçlarını yazabilirsin: ilacın adı, gücü, bir seferde aldığın doz, saatleri ve istersen kısa bir not. Bunları sen girersin; Ritim başka hiçbir yerden okumaz.</li>
+  <li>İlaç listen telefonunda, ayrı bir dosyada durur. Android yedeğine, yedek dosyasına ve telefondan telefona aktarmaya girmez; yeni telefonda yeniden girmen gerekir. Hiçbir internet servisine ve bize gönderilmez.</li>
+  <li>Her ilaç saati günün halkasında kısa bir sağlık dilimi olur. Bu yüzden ilacın adı ve dozu şuralarda da görünür: ilaç saati gelince çıkan bildirimde (telefonun bildirimlerini akıllı saatine de gönderiyorsa oradaki bildirimde de); ana ekran bileşeninde ve canlı duvar kâğıdında; geçmiş günler arşivinde (yaklaşık 14 ay, yalnızca telefonda); eşleşmiş saatin varsa günün halkasıyla birlikte saatinde (bkz. <a href="#tr-saat">Akıllı saat</a>). Günü paylaş kartına ilaç girmez.</li>
+  <li>Kilit ekranı: ilacın adı kilit ekranında görünebilir. Telefonunun kilit ekranı bildirim ayarı hassas içeriği gizliyorsa, telefon kilitliyken ilaç bildiriminde yalnızca "İlaç zamanı" yazar; ad ve doz kilit açılınca görünür. Ayar bildirim içeriğini gösteriyorsa ilacın adı kilit ekranında da görünür. Canlı duvar kâğıdını kilit ekranında da kullanıyorsan sıradaki ilacın adı orada da görünebilir.</li>
+  <li>İlacın adını yazarken çıkan öneriler, uygulamanın içinde gelen bir listeden okunur (Türkiye İlaç ve Tıbbi Cihaz Kurumu'nun ruhsatlı beşeri tıbbi ürünler listesi). Arama telefonunda yapılır; yazdığın ad internete sorulmaz.</li>
+  <li>Ritim yalnızca hatırlatır. İlaç ya da doz önermez, ilaç etkileşimlerini denetlemez, tıbbi tavsiye vermez. Dozu ve saatleri doktorunun ya da eczacının söylediği gibi gir.</li>
+  <li>İlaçlarını tek tek silebilirsin. Anahtarı kapatırsan ilaç saatlerin halkada, bildirimlerde ve saatinde görünmez. Geçmiş günler arşivine daha önce yazılmış ilaç dilimleri, arşivin süresi dolana ya da uygulama verisini temizleyene dek kalır.</li>
+</ul>
+
+<h3 id="tr-finans">Finans modu (isteğe bağlı)</h3>
+<ul>
+  <li>Finans modunu açıp bir varlık seçersen (bir döviz kuru, altın ya da bir kripto para) Ritim onun fiyatını ve grafiğini kadranda, ana ekran bileşeninde ve eşleşmiş saatinde gösterir.</li>
+  <li>Telefonunda saklananlar: seçtiğin varlık ve görünüm, yazdığın fiyat alarmı seviyeleri, son alınan fiyat, altın için son 4 günün fiyat örnekleri, kripto para listesi (en çok 12 saat) ve döviz kurları. Bunların hiçbiri Android yedeğine ya da yedek dosyasına girmez.</li>
+  <li>Fiyat alarmı: yazdığın seviyeye gelindiğinde telefonun bir kez bildirim verir. Bildirim telefonunda üretilir.</li>
+  <li>Fiyatı alabilmek için seçtiğin varlığın kısaltması fiyat servislerine gider (bkz. <a href="#tr-internet">bölüm 3</a>). Başka hiçbir bilgin gitmez.</li>
+  <li>Ritim'de hesap, cüzdan ya da alım satım yoktur. Fiyatlar yalnızca bilgi içindir; gecikebilir ya da yanlış olabilir ve yatırım tavsiyesi değildir.</li>
 </ul>
 
 <h3 id="tr-gecmis">Geçmiş günler</h3>
-<p>Takvim sekmesinin aylık görünümü için her günün halkası, gün içinde birkaç dakikada bir telefondaki geçmiş günler arşivine yazılır. Her dilimin türü, adı, başlangıç ve bitiş saati saklanır. Bu dilimler programlarını, halkaya eklenen takvim etkinliklerinin adlarını, konumdan bilinen yerlerin adlarını ve oradaki saatlerini (ev, iş, yol ve adlandırdığın mekânlar) ve sağlık kayıtlarından öğrenilen uyku dilimini içerebilir. Arşiv yalnızca telefonda durur: Android yedeğine, yedek dosyasına ve telefondan telefona aktarmaya girmez, saate gönderilmez. Yaklaşık 14 aydan eski aylar kendiliğinden silinir.</p>
+<p>Takvim sekmesinin aylık görünümü için her günün halkası, gün içinde birkaç dakikada bir telefondaki geçmiş günler arşivine yazılır. Her dilimin türü, adı, başlangıç ve bitiş saati saklanır. Bu dilimler programlarını, halkaya eklenen takvim etkinliklerinin adlarını, konumdan bilinen yerlerin adlarını ve oradaki saatlerini (ev, iş, yol ve adlandırdığın mekânlar), sağlık kayıtlarından öğrenilen uyku dilimini ve ilaç hatırlatıcı açıksa ilaç dilimlerini (ilacın adı ve dozu) içerebilir. Arşiv yalnızca telefonda durur: Android yedeğine, yedek dosyasına ve telefondan telefona aktarmaya girmez, saate gönderilmez. Yaklaşık 14 aydan eski aylar kendiliğinden silinir.</p>
 
 <h3 id="tr-kart">Günü paylaş</h3>
 <ul>
   <li>Kadran sekmesindeki paylaş simgesine ya da Takvim sekmesinde bir günün "Günü paylaş" düğmesine dokunursan Ritim o günün kartını gösterir. Kartı görsel ya da video olarak paylaşabilirsin.</li>
-  <li>Kartta şunlar bulunur: günün halkası, halkadaki türlerin adları, haftanın günü ve tarih, havanın adı ya da mevsim, bugünün kartında (son üç saat içinde alındıysa) sıcaklık, iş süresi ve o gün uğradığın kayıtlı yer sayısı. İş süresini ve yer sayısını karttan kaldırabilirsin.</li>
-  <li>Halkada her dilimin yalnızca türü (rengiyle) ve saati görünür. Bu dilimler programlarından, takvim etkinliklerinden ve konumdan bilinen saatlerden gelebilir. Karta yer adı, adres, konum, harita, program ya da etkinlik adı ve uyku girmez.</li>
+  <li>Kartta şunlar bulunur: günün halkası, halkadaki türlerin adları, haftanın günü ve tarih, havanın adı ya da mevsim, bugünün kartında (son üç saat içinde alındıysa) sıcaklık, iş süresi, o gün uğradığın kayıtlı yer sayısı ve sürüş defterinde o güne ait kayıt varsa gidilen yol (km) ile direksiyon süresi. Bu dört sayıyı karttan kaldırabilirsin.</li>
+  <li>Halkada her dilimin yalnızca türü (rengiyle) ve saati görünür. Bu dilimler programlarından, takvim etkinliklerinden ve konumdan bilinen saatlerden gelebilir. Karta yer adı, adres, konum, harita, program ya da etkinlik adı, uyku ve ilaç girmez.</li>
   <li>Geçmiş bir günün kartında o günün havası görünebilsin diye Ritim, hava durumunu aldığı her günün hava kodunu (konum olmadan) telefonda yaklaşık 14 ay saklar. Bu kayıt yedeğe ve yedek dosyasına girmez.</li>
   <li>"Paylaş"a dokunduğunda kart dosyaya yazılır ve Android'in paylaş menüsü açılır; kartı kime göndereceğini sen seçersin. Ritim kartı kendisi hiçbir yere göndermez. Dosya uygulamanın önbelleğinde durur ve bir sonraki kart yazılırken silinir.</li>
   <li>Bugünün kartını açtığında hava durumu istenebilir (bkz. <a href="#tr-internet">bölüm 3</a>).</li>
@@ -246,8 +275,8 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h3>Bildirimler, bileşenler ve ekranlar</h3>
 <ul>
-  <li>Program, mola ve takvim bildirimleri telefonunda üretilir. Wear OS ayarlarına göre saatinde de görünebilir.</li>
-  <li>Ana ekran bileşeni, canlı duvar kâğıdı, gece saati ve ekran koruyucu programlarını ekranda gösterir. Canlı duvar kâğıdını kilit ekranına koyarsan programların telefonun kilidi açılmadan görünebilir.</li>
+  <li>Program, ilaç, mola, takvim ve fiyat alarmı bildirimleri telefonunda üretilir. Wear OS ayarlarına göre saatinde de görünebilir. Sürüş ölçülürken ve navigasyon sürerken sürekli bir bildirim görünür.</li>
+  <li>Ana ekran bileşeni, canlı duvar kâğıdı, gece saati ve ekran koruyucu programlarını (ilaç hatırlatıcı açıksa ilaç dilimlerini de) ekranda gösterir. Canlı duvar kâğıdını kilit ekranına koyarsan programların telefonun kilidi açılmadan görünebilir.</li>
 </ul>
 
 <h2 id="tr-internet">3. İnternete giden veriler</h2>
@@ -267,16 +296,16 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <dl>
     <dt>Ne gider</dt><dd>Ekranda baktığın bölgenin harita parçaları istenir. Bu, baktığın bölgeyi servise gösterir.</dd>
     <dt>Nereye</dt><dd>OpenFreeMap, <code>tiles.openfreemap.org</code> (Hyperknot Software Kft., Macaristan). OpenFreeMap içerik dağıtımı için Cloudflare kullanabilir. OpenFreeMap'in açıklamasına göre olağan kayıtlarında IP adresi tutulmaz ve kayıtlar 7 gün sonra silinir.</dd>
-    <dt>Ne zaman</dt><dd>Harita sekmesi (konum kayıtlarının haritası dahil), haritadan hedef seçme ekranı ve navigasyon ekranı açıkken.</dd>
+    <dt>Ne zaman</dt><dd>Harita sekmesi (konum kayıtlarının haritası dahil), haritadan hedef seçme ekranı ve navigasyon ekranı açıkken. Saatte harita açıksa saatteki Seyahat ekranı açıkken saat de baktığı bölgenin parçalarını ister (bkz. <a href="#tr-saat">Akıllı saat</a>).</dd>
   </dl>
 </div>
 
 <div class="svc">
-  <h3>Navigasyon (yürüyüş rotası)</h3>
+  <h3>Navigasyon (yürüyüş ve araç rotası)</h3>
   <dl>
     <dt>Ne gider</dt><dd>Bulunduğun yerin ve hedefin tam konumu. Yoldan çıkarsan yeni konumunla yeniden sorulur.</dd>
     <dt>Nereye</dt><dd>FOSSGIS e.V. (Almanya) yol tarifi servisleri: <code>valhalla1.openstreetmap.de</code>; yanıt vermezse <code>routing.openstreetmap.de</code>.</dd>
-    <dt>Ne zaman</dt><dd>Yalnızca bir hedef seçip navigasyonu başlattığında.</dd>
+    <dt>Ne zaman</dt><dd>Yalnızca bir hedef seçip navigasyonu başlattığında ve navigasyon sürerken (uygulama arka plandayken de) yoldan çıktığında.</dd>
   </dl>
 </div>
 
@@ -303,7 +332,7 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <dl>
     <dt>Ne gider</dt><dd>Kaydetmek üzere olduğun yerin konumu.</dd>
     <dt>Nereye</dt><dd>Önce Photon, <code>photon.komoot.io</code> (komoot, Almanya). Yanıt vermezse OpenStreetMap Overpass servisleri: <code>overpass-api.de</code> (FOSSGIS, Almanya), o da yanıt vermezse <code>overpass.kumi.systems</code> (Private.coffee, Avusturya).</dd>
-    <dt>Ne zaman</dt><dd>"Mekân adlarını OpenStreetMap'ten getir" ayarını açtıysan, ev ve iş dışında yeni bir mekân kaydederken ya da "Hangisindesin?" sorusunda. Ayar kapalıyken gönderilmez.</dd>
+    <dt>Ne zaman</dt><dd>"Mekân adlarını OpenStreetMap'ten getir" ayarını açtıysan, ev ve iş dışında yeni bir mekân kaydederken ya da "Hangisindesin?" sorusunda. Ayar kapalıyken gönderilmez. Telefonunda Türkiye mekân dosyası varsa (bkz. <a href="#tr-cihaz">bölüm 2</a>) yakındaki mekânlar ayar kapalıyken de o dosyadan listelenir; bunun için hiçbir şey gönderilmez.</dd>
   </dl>
 </div>
 
@@ -325,6 +354,24 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   </dl>
 </div>
 
+<div class="svc">
+  <h3>Finans modu: fiyatlar</h3>
+  <dl>
+    <dt>Ne gider</dt><dd>Seçtiğin varlığın kısaltması (örneğin bir döviz çiftinin ya da bir kripto paranın simgesi). Altın için her zaman aynı istek yapılır (ons altının ABD doları fiyatı); başka bir para birimi seçtiysen o para biriminin kuru ayrıca istenir. Kripto para listesi istenirken kısaltma gitmez. Konum, ad ya da hesap bilgisi gitmez.</dd>
+    <dt>Nereye</dt><dd>Döviz kurları: Frankfurter, <code>api.frankfurter.dev</code> (Avrupa Merkez Bankası'nın referans kurları; Cloudflare üzerinden sunulur). Altın: gold-api.com, <code>api.gold-api.com</code>. Kripto para: Binance'in herkese açık piyasa verisi, <code>data-api.binance.vision</code>.</dd>
+    <dt>Ne zaman</dt><dd>Yalnızca finans modu açık ve bir varlık seçiliyken. Fiyat ekrandayken dakikada bir. Uygulama kapalıyken, yalnızca bir fiyat alarmı kurduysan, saatin bağlıysa, ana ekran bileşeni kullanıyorsan ya da altın seçiliyse, 15 dakikada bir. Kripto para listesi en sık 12 saatte bir.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Yakıt gideri: döviz kuru</h3>
+  <dl>
+    <dt>Ne gider</dt><dd>Yalnızca "ABD dolarına göre günlük kurlar" isteği. Seçtiğin para birimi, aracın ya da konumun gitmez.</dd>
+    <dt>Nereye</dt><dd>ExchangeRate-API'nin açık servisi, <code>open.er-api.com</code>.</dd>
+    <dt>Ne zaman</dt><dd>Yalnızca yakıt giderini aracının para biriminden başka bir para biriminde gösterdiğinde, en sık 20 saatte bir.</dd>
+  </dl>
+</div>
+
 <p class="note">Konumunu Android'in kendi konum hizmetleri belirler. Telefonunda Google'ın konum doğruluğu gibi ayarlar açıksa Google kendi politikasına göre veri işleyebilir. Bu Ritim'in kontrolünde değildir.</p>
 
 <h2 id="tr-saat">4. Akıllı saat (Wear OS)</h2>
@@ -333,24 +380,28 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>gün planların ve programların, özel gün tarihi,</li>
   <li>bugünün takvim etkinlikleri (ad ve saat),</li>
   <li>kadran tasarım ayarların,</li>
-  <li>bugünün hesaplanmış halkası (konumdan bilinen ev, iş ve yol dilimleri; nedenini seçtiğin mekânlarda geçen süreler ve bu mekânların adları; Health Connect'ten öğrenilen uyku dilimi dahil),</li>
-  <li>Hava ve Mevsim tasarımı için hava durumu kodu, yaklaşık enlem (0,1°) ve güneşin tepeye çıktığı saat.</li>
+  <li>bugünün hesaplanmış halkası (konumdan bilinen ev, iş ve yol dilimleri; nedenini seçtiğin mekânlarda geçen süreler ve bu mekânların adları; Health Connect'ten öğrenilen uyku dilimi; ilaç hatırlatıcı açıksa ilaç dilimleri, yani ilacın adı, dozu ve saati dahil),</li>
+  <li>Hava ve Mevsim tasarımı için hava durumu kodu, yaklaşık enlem (0,1°) ve güneşin tepeye çıktığı saat,</li>
+  <li>finans modu açıksa seçtiğin varlığın fiyat görünümü (hazır görüntü ve hareket için birkaç sayı),</li>
+  <li>Saatte harita açıksa sürüş ya da navigasyon sırasında: navigasyon rotası, hedefin adı ve gidilen yol.</li>
 </ul>
 <ul>
   <li>Gönderimi Google Play hizmetlerinin telefon–saat veri katmanı yapar. Bluetooth bağlıysa veri doğrudan ve şifreli gider. Bluetooth yoksa Google'ın sunucuları üzerinden uçtan uca şifreli iletilir. Bu veriye yalnızca telefondaki ve saatteki Ritim uygulaması erişebilir (ikisi aynı imzayla imzalıdır).</li>
   <li>Ritim saat kadranı (<code>com.ritim.kadran.watchfacepush.ritim</code>) saat uygulamasıyla gelir ve ayrı bir imza anahtarıyla imzalanır. Kadranın kendi kodu ve izni yoktur; internete bağlanmaz. Saat ve tarih dışındaki bilgiyi saatteki Ritim uygulamasından alır.</li>
-  <li>Saat bu paketi yalnızca kendi içinde saklar. Saatteki Ritim uygulaması internete bağlanmaz ve yedeklenmez.</li>
-  <li>Saate göndermeyi Menü › Akıllı saat › Senkronizasyon ile kapatabilirsin.</li>
+  <li>Saat bu paketi yalnızca kendi içinde saklar; saatteki Ritim uygulaması yedeklenmez.</li>
+  <li><strong>Saatte harita.</strong> Telefonda Seyahat modunda "Sürüşte saatte harita ekranını aç" ayarını açtığında, sürüşte ya da navigasyonda saatte haritalı bir Seyahat ekranı açılır. Saatteki Ritim uygulaması yalnızca bu ekran açıkken internete bağlanır: harita parçalarını OpenFreeMap'ten indirir (bu, baktığın bölgeyi servise gösterir; bkz. <a href="#tr-internet">bölüm 3</a>) ve haritada yerini, navigasyonda da sıradaki dönüşü göstermek için saatin kendi konumunu okur. Saat konumunu saklamaz ve hiçbir yere göndermez; ekran kapanınca konumu okumayı bırakır. Rota ve yol bilgisi yalnızca saatin belleğinde durur ve sürüş bitince silinir. Saat, konum ve bildirim iznini sen bu ayarı açtığında saatte ayrıca sorar; sürüş sırasında izin sorulmaz. Bu ekranın dışında saatteki Ritim uygulaması internete bağlanmaz ve konum okumaz.</li>
+  <li>Saate göndermeyi Menü › Akıllı saat › Senkronizasyon ile, saatteki haritayı Seyahat modundaki "Sürüşte saatte harita ekranını aç" ayarıyla kapatabilirsin.</li>
   <li>Saat uygulaması telefon olmadan da kurulur ve örnek bir günle çalışır.</li>
 </ul>
 
 <h2 id="tr-yedek">5. Yedekleme ve dışa aktarma</h2>
 <ul>
-  <li><strong>Android (Google) yedeği.</strong> Telefonunda Google yedeklemesi açıksa Android, Ritim'in ayar dosyasını Google hesabındaki yedeğine koyar; telefon değiştirirken doğrudan aktarmada da yalnızca bu dosya yeni telefona geçer. Bu dosyada şunlar bulunur: programların, planların (uyguladığın uyku önerileri dahil), kayıtlı yerlerin (ad, konum, varsa Wi‑Fi adı, eklediysen neden ve not), Taraftar için yazdığın takım adı ve renkler, aracının Bluetooth adı ve adresi, takvim ayarların ve yanıtların, bildirilen tüm gün takvim etkinliklerinin adları (birkaç günlük) ve öteki ayarların.</li>
-  <li>Yedeğe girmeyenler: öğrenilen uyku saatleri, reddettiğin uyku önerileri, konum günlüğü, günlük özet saatler, geçmiş günler arşivi, yol önbelleği, hava durumu bilgisi (günlerin hava kaydı dahil) ve paylaşım kartı dosyası.</li>
+  <li><strong>Android (Google) yedeği.</strong> Telefonunda Google yedeklemesi açıksa Android, Ritim'in ayar dosyasını ve sürüş defterini Google hesabındaki yedeğine koyar; telefon değiştirirken doğrudan aktarmada da yalnızca bu dosya ve sürüş defteri yeni telefona geçer. Ayar dosyasında şunlar bulunur: programların, planların (uyguladığın uyku ve antrenman önerileri dahil), kayıtlı yerlerin (ad, konum, varsa Wi‑Fi adı, eklediysen neden ve not), Taraftar için yazdığın takım adı ve renkler, araçların (ad, tüketim, yakıt fiyatı, para birimi, Bluetooth adı ve adresi, varsa araç Wi‑Fi adı), takvim ayarların ve yanıtların, bildirilen tüm gün takvim etkinliklerinin adları (birkaç günlük) ve öteki ayarların. Sürüş defterinde her sürüşün saatleri, yolu, aracı ve tüketimi bulunur; konum bulunmaz.</li>
+  <li>Yedeğe girmeyenler: ilaçların, öğrenilen uyku saatleri, reddettiğin uyku ve antrenman önerileri, finans modundaki seçimin, fiyat alarmı seviyelerin ve fiyat kayıtları, konum günlüğü, günlük özet saatler, geçmiş günler arşivi, süren sürüşün sayacı, sürüş mesafesi için verdiğin onay, yol önbelleği, döviz kurları, hava durumu bilgisi (günlerin hava kaydı dahil) ve paylaşım kartı dosyası.</li>
   <li><strong>Yalnızca şifreli yedek.</strong> Ritim, Google yedeğine yalnızca telefon yedeği uçtan uca şifreleyebiliyorsa girer. Google'a göre bu, Android 9 ve sonrasında ekran kilidin varsa mümkündür; yedek, Google Drive'ında görünmeyen özel bir alanda tutulur. Telefon yedeği şifreleyemiyorsa (örneğin ekran kilidi yoksa) Ritim'in verisi Google yedeğine gönderilmez. Yedeklemeyi telefonunun yedekleme ayarlarından kapatabilirsin.</li>
-  <li><strong>Elle yedek dosyası.</strong> Menü › Yedekleme'de "Yedek dosyası oluştur"a dokunursan aynı ayar dosyası seçtiğin yere düz metin dosyası olarak yazılır. O ana ait geçici durum (o anki konum durumu, süren sürüş, bildirilen takvim etkinlikleri gibi) bu dosyaya girmez. Öğrenilen uyku saatleri, reddettiğin uyku önerileri ve geçmiş günler arşivi de girmez. Dosya şifrelenmez; nerede saklayacağına sen karar verirsin.</li>
+  <li><strong>Elle yedek dosyası.</strong> Menü › Yedekleme'de "Yedek dosyası oluştur"a dokunursan aynı ayar dosyası seçtiğin yere düz metin dosyası olarak yazılır. O ana ait geçici durum (o anki konum durumu, süren sürüş, bildirilen takvim etkinlikleri gibi) bu dosyaya girmez. İlaçların, öğrenilen uyku saatleri, reddettiğin uyku ve antrenman önerileri, finans modundaki seçimin, sürüş defteri ve geçmiş günler arşivi de girmez. Dosya şifrelenmez; nerede saklayacağına sen karar verirsin.</li>
   <li><strong>GPX dosyası.</strong> Konum kayıtlarını dışa aktarırsan dosya seçtiğin yere şifresiz yazılır.</li>
+  <li><strong>Sürüş dökümü (CSV).</strong> Seyahat modunda "Dökümü indir (CSV)"ye dokunursan sürüş defterin seçtiğin yere şifresiz bir dosya olarak yazılır; "Paylaş" dersen Android'in paylaş menüsü açılır ve kime göndereceğini sen seçersin.</li>
 </ul>
 
 <h2 id="tr-bize">6. Bize ulaşan veriler</h2>
@@ -365,7 +416,9 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>Hesap açtırmayız, reklam göstermeyiz.</li>
   <li>Analiz, izleme, reklam ya da hata raporu kitaplığı kullanmayız.</li>
   <li>Verini satmayız, kiralamayız, kimseyle paylaşmayız.</li>
-  <li>Konumundan, sağlık kayıtlarından ya da takviminden profil çıkarmayız; bunları reklam için kullanmayız.</li>
+  <li>Konumundan, sağlık kayıtlarından, ilaçlarından ya da takviminden profil çıkarmayız; bunları reklam için kullanmayız.</li>
+  <li>İlaç ya da doz önermeyiz; tıbbi tavsiye, teşhis ya da tedavi sunmayız.</li>
+  <li>Alım satım yaptırmayız, hesap ya da cüzdan tutmayız, yatırım tavsiyesi vermeyiz. Finans modu yalnızca fiyat gösterir.</li>
   <li>Ritim'de şu an ücretli özellik ya da uygulama içi satın alma yoktur.</li>
 </ul>
 
@@ -377,17 +430,22 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
     <tr><td>Konum günlüğü (konum kontrolleri, sürüşler)</td><td>Telefonda, 35 gün; yedeğe girmez. Konumdan bilinen yer adları ve saatler ayrıca geçmiş günler arşivinde kalır (aşağıda)</td></tr>
     <tr><td>Günlük özet saatler (işe varış ve çıkış, evden çıkış ve eve varış)</td><td>Telefonda, 60 gün</td></tr>
     <tr><td>Son ziyaretler</td><td>Telefonda, yedeğe girmeyen ayrı dosyada; son 30 ziyaret, 35 günden eskisi silinir</td></tr>
-    <tr><td>Geçmiş günler arşivi (Takvim sekmesi; her günün halkası: programlar, takvim etkinlikleri, konumdan bilinen yer adları ve saatleri, uyku dilimi)</td><td>Yalnızca telefonda, yaklaşık 14 ay; yedeğe girmez</td></tr>
+    <tr><td>Geçmiş günler arşivi (Takvim sekmesi; her günün halkası: programlar, takvim etkinlikleri, konumdan bilinen yer adları ve saatleri, uyku dilimi, ilaç dilimleri)</td><td>Yalnızca telefonda, yaklaşık 14 ay; yedeğe girmez</td></tr>
+    <tr><td>Araçların (ad, tüketim, yakıt fiyatı, Bluetooth ve Wi‑Fi adı)</td><td>Telefonda ayar dosyasında, sen değiştirene, uygulama verisini temizleyene ya da uygulamayı kaldırana kadar; yalnızca şifreli yedeğe girer</td></tr>
+    <tr><td>Sürüş defteri (her sürüşün saatleri, yolu, aracı, tüketimi; konum yok)</td><td>Telefonda, uygulama verisini temizleyene ya da uygulamayı kaldırana kadar (dönem toplamları için yıllarca tutulur); yalnızca şifreli yedeğe girer</td></tr>
+    <tr><td>Süren sürüşün sayacı (o ana kadarki yol ve son ölçülen konum)</td><td>Telefonda, yedeğe girmeyen ayrı dosyada; en geç bir sonraki sürüş başlarken silinir. Sürüşün rotası hiç saklanmaz</td></tr>
+    <tr><td>İlaçların (ad, güç, doz, saatler, not)</td><td>Yalnızca telefonda, hiçbir yedeğe girmeyen ayrı dosyada; sen silene ya da uygulamayı kaldırana kadar. İlaç dilimleri ayrıca geçmiş günler arşivinde (yukarıda) ve saatte bir sonraki gönderime kadar</td></tr>
+    <tr><td>Finans modu: seçtiğin varlık, alarm seviyeleri, son fiyat</td><td>Yalnızca telefonda, yedeğe girmez; sen değiştirene kadar. Altın fiyat örnekleri 4 gün, kripto para listesi en çok 12 saat, döviz kurları bir sonraki güncellemeye kadar</td></tr>
     <tr><td>O anki konum durumu (bulunduğun kayıtlı yer, son durak, yanıt bekleyen "Hangisindesin?" sorusu)</td><td>Telefonda, yedeğe girmeyen ayrı dosyada; her kontrolde yenilenir, konumdan öğrenmeyi kapatınca silinir</td></tr>
     <tr><td>Yol önbelleği (yolları izleyen çizgi)</td><td>Telefonda; her yol parçası onu kullanan son günden 35 gün sonra silinir (konum kayıtları gibi), en fazla 700 parça</td></tr>
     <tr><td>Takvim etkinliklerine verdiğin yanıtlar ve bildirilen tüm gün etkinliklerinin adları</td><td>Telefonda ayar dosyasında, birkaç gün (yanıtlar 3 gün)</td></tr>
     <tr><td>Health Connect kayıtları</td><td>Saklanmaz; her okumada son 28 gün yeniden okunur</td></tr>
     <tr><td>Öğrenilen uyku saatleri özeti</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı bir dosyada; her okumada yenilenir. Bunun dışında yalnızca günün halkasındaki uyku dilimi olarak: saatte bir sonraki gönderime kadar, geçmiş günler arşivinde yaklaşık 14 ay</td></tr>
-    <tr><td>Reddettiğin uyku önerileri</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı bir dosyada; uygulama verisini temizleyene ya da uygulamayı kaldırana kadar</td></tr>
+    <tr><td>Reddettiğin uyku ve antrenman önerileri</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı bir dosyada; uygulama verisini temizleyene ya da uygulamayı kaldırana kadar</td></tr>
     <tr><td>Son hava durumu, yaklaşık konum ve seçtiğin şehir</td><td>Telefonda, sonraki güncellemeye ya da sen değiştirene kadar</td></tr>
     <tr><td>Günlerin hava kaydı (paylaşım kartı için; her gün için yalnızca hava kodu, konum yok)</td><td>Yalnızca telefonda, yedeğe girmeyen ayrı dosyada; yaklaşık 14 ay (430 gün)</td></tr>
     <tr><td>Paylaşım kartı dosyası (görsel ya da video)</td><td>Telefonda, uygulamanın önbelleğinde; bir sonraki kart yazılırken silinir</td></tr>
-    <tr><td>Saate giden paket</td><td>Saatte, bir sonraki gönderime kadar; saat uygulaması kaldırılınca silinir</td></tr>
+    <tr><td>Saate giden paket</td><td>Saatte, bir sonraki gönderime kadar; saat uygulaması kaldırılınca silinir. Saatte haritanın rotası ve yol bilgisi yalnızca saatin belleğinde durur, sürüş bitince silinir; saat kendi konumunu saklamaz</td></tr>
     <tr><td>Bize yazdığın e-postalar</td><td>Geliştiricinin e-posta kutusunda, talep sonuçlandıktan sonra en geç 1 yıl</td></tr>
     <tr><td>Üçüncü taraf servislerin kayıtları</td><td>O servislerin kuralları geçerlidir (Open-Meteo 90 gün, OpenFreeMap 7 gün olarak açıklıyor)</td></tr>
   </tbody>
@@ -395,10 +453,10 @@ E-posta: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h2 id="tr-silme">9. Verilerini silme ve izinleri geri alma</h2>
 <ul>
-  <li><strong>Tek tek:</strong> Kayıtlı yerlerini ve programlarını uygulamanın içinden silebilirsin.</li>
+  <li><strong>Tek tek:</strong> Kayıtlı yerlerini, programlarını, ilaçlarını ve fiyat alarmlarını uygulamanın içinden silebilirsin.</li>
   <li><strong>Hepsi:</strong> Telefonunda Ayarlar › Uygulamalar › Ritim › Depolama bölümünden uygulama verilerini sil ya da uygulamayı kaldır. Telefondaki bütün Ritim verisi silinir. Saattekiler için saatte Ritim'i kaldır ya da verilerini temizle.</li>
   <li><strong>Google yedeği:</strong> Uygulamayı kaldırdıktan sonra eski yedek Google hesabında bir süre kalabilir. Bunu telefonunun ya da Google hesabının yedekleme ayarlarından silebilirsin.</li>
-  <li><strong>İzinler:</strong> Konum, takvim, bildirim ve yakındaki cihazlar izinlerini telefonunun ayarlarından, sağlık izinlerini Health Connect ayarlarından istediğin an geri alabilirsin. Yalnızca o özellik durur.</li>
+  <li><strong>İzinler:</strong> Konum, takvim, bildirim ve yakındaki cihazlar izinlerini telefonunun ayarlarından, sağlık izinlerini Health Connect ayarlarından istediğin an geri alabilirsin. Yalnızca o özellik durur. Arka planda konumu geri almak için telefonunun ayarlarında Ritim'in konum iznini "Yalnızca uygulama kullanılırken izin ver"e çevir; sürüşlerin yolu ölçülmeden kaydedilmeye devam eder. Saatteki konum iznini saatin ayarlarından geri alırsın.</li>
   <li>Health Connect'teki ve takvimindeki asıl kayıtlar Ritim'e ait değildir. Ritim'i silmek onları silmez.</li>
   <li>Üçüncü taraf servislere giden isteklerin kayıtları o servislerin kurallarına tabidir; Ritim onları silemez.</li>
   <li>Bizde tuttuğumuz tek veri e-postalarındır. Silinmesini istersen bize yaz.</li>
@@ -429,42 +487,44 @@ Veri sorumlusu temsilcisi yoktur.</p>
 
 <h3>İşlenen kişisel veriler</h3>
 <ul>
-  <li><strong>Konum verisi:</strong> kayıtlı yerler, son ziyaretler, o anki konum durumu, konum günlüğü, geçmiş günler arşivindeki yer adları ve saatleri, navigasyon sırasındaki konum, servislere giden yuvarlanmış konum.</li>
-  <li><strong>Sağlık verisi (özel nitelikli kişisel veri):</strong> Health Connect'teki uyku oturumlarının başlangıç ve bitiş saatleri, bunlardan çıkan uyku saatleri özeti, halkadaki ve geçmiş günler arşivindeki uyku dilimi, uyguladığın önerilerle planına yazılan uyku saatleri.</li>
+  <li><strong>Konum verisi:</strong> kayıtlı yerler, son ziyaretler, o anki konum durumu, konum günlüğü, geçmiş günler arşivindeki yer adları ve saatleri, navigasyon sırasındaki konum, sürüş mesafesi ölçülürken okunan konum (saklanmaz; yalnızca toplam yol ve süren sürüşün son konumu tutulur), saatte harita açıkken saatin konumu (saklanmaz), servislere giden yuvarlanmış konum.</li>
+  <li><strong>Sağlık verisi (özel nitelikli kişisel veri):</strong> Health Connect'teki uyku oturumlarının başlangıç ve bitiş saatleri, bunlardan çıkan uyku saatleri özeti, halkadaki ve geçmiş günler arşivindeki uyku dilimi, uyguladığın önerilerle planına yazılan uyku saatleri; Health Connect'teki antrenman oturumlarının saatleri, türü ve başlığı ile kabul ettiğin önerilerle planına yazılan antrenman dilimleri; ilaç hatırlatıcıya yazdığın ilaçlar (ad, güç, doz, saatler, not) ve halkadaki, saatteki ve geçmiş günler arşivindeki ilaç dilimleri.</li>
   <li><strong>Takvim verisi:</strong> etkinlik adları ve saatleri.</li>
-  <li><strong>Cihaz ve bağlantı verisi:</strong> Wi‑Fi ağ adı, araç Bluetooth cihazının adı ve adresi, Health Connect'in ve Uyku takibi sayfasındaki sağlık uygulamalarının kurulu olup olmadığı (yalnızca ekranda gösterilir); internet isteklerinde servislerin gördüğü IP adresi.</li>
-  <li><strong>Senin girdiğin içerik:</strong> program, plan ve yer adları, yerlere eklediğin neden ve notlar, Taraftar takım adı, arama metinleri.</li>
+  <li><strong>Sürüş verisi:</strong> sürüşlerinin başlangıç ve bitiş saatleri, yolu, aracı ve tüketimi (sürüş defteri).</li>
+  <li><strong>Cihaz ve bağlantı verisi:</strong> Wi‑Fi ağ adı, araç Bluetooth cihazının adı ve adresi, araç Wi‑Fi ağının adı, Health Connect'in ve Uyku takibi sayfasındaki sağlık uygulamalarının kurulu olup olmadığı (yalnızca ekranda gösterilir); internet isteklerinde servislerin gördüğü IP adresi.</li>
+  <li><strong>Senin girdiğin içerik:</strong> program, plan ve yer adları, yerlere eklediğin neden ve notlar, Taraftar takım adı, arama metinleri, araç bilgilerin (ad, tüketim, yakıt fiyatı), finans modunda seçtiğin varlık ve fiyat alarmı seviyelerin.</li>
   <li><strong>İletişim verisi:</strong> bize yazarsan e-posta adresin ve yazışmanın içeriği.</li>
 </ul>
 
 <h3>Toplama yöntemi</h3>
-<p>Uygulamaya senin girdiklerin; verdiğin izinlerle Android'in konum, takvim, Wi‑Fi, Bluetooth ve Health Connect arayüzlerinden otomatik olarak alınanlar; bize gönderdiğin e-postalar. Uygulamadaki veriler cihazında, otomatik yollarla işlenir.</p>
+<p>Uygulamaya senin girdiklerin; verdiğin izinlerle Android'in konum, takvim, Wi‑Fi, Bluetooth ve Health Connect arayüzlerinden (saatte harita açıkken saatin konum arayüzünden) otomatik olarak alınanlar; bize gönderdiğin e-postalar. Uygulamadaki veriler cihazında, otomatik yollarla işlenir.</p>
 
 <h3>İşleme amaçları</h3>
 <ol>
   <li>Günlük programını kadranda, ana ekran bileşeninde ve saatinde göstermek; program bildirimlerini zamanında vermek.</li>
   <li>İstersen konumundan rutinini öğrenmek ve kayıtlı yerlerini tanımak.</li>
   <li>İstersen hava durumunu kadranda göstermek.</li>
-  <li>İstersen harita, yol tarifi ve yer araması sunmak.</li>
-  <li>İstersen uyku saatlerini halkaya işlemek ve plan önerisi getirmek.</li>
+  <li>İstersen harita, yol tarifi ve yer araması sunmak; sürüşlerinin süresini ve yolunu ölçmek, yakıt giderini hesaplamak.</li>
+  <li>İstersen uyku ve antrenman saatlerini halkaya işlemek, plan önerisi getirmek ve yazdığın ilaçların saatini hatırlatmak.</li>
   <li>İstersen takvim etkinliklerini halkaya eklemek.</li>
   <li>Programını eşleşmiş saatine göndermek.</li>
   <li>Yedekleme ve yeni telefona taşımayı sağlamak.</li>
+  <li>İstersen seçtiğin varlığın fiyatını göstermek ve fiyat alarmı vermek.</li>
   <li>Destek taleplerini yanıtlamak.</li>
 </ol>
 
 <h3>Hukuki sebepler</h3>
 <ul>
-  <li>Uygulamanın senin istediğin işlevlerini sunmak (amaç 1–4 ve 6–8): KVKK md. 5/2-(c), kullandığın hizmetin ifasıyla doğrudan ilgili ve gerekli olması.</li>
-  <li>Sağlık verileri (amaç 5): KVKK md. 6/3-(a), açık rızan. Rızanı Uyku takibi sayfasında "Sağlık kayıtlarına izin ver"e dokunup Health Connect izin ekranında uyku iznini vererek verirsin; istediğin an geri alabilirsin. Rıza vermemen uygulamanın öteki özelliklerini kullanmana engel değildir.</li>
-  <li>Destek e-postalarını yanıtlamak (amaç 9): KVKK md. 5/2-(f), temel hak ve özgürlüklerine zarar vermemek kaydıyla, talebine yanıt verebilmemiz için meşru menfaat.</li>
+  <li>Uygulamanın senin istediğin işlevlerini sunmak (amaç 1–4 ve 6–9): KVKK md. 5/2-(c), kullandığın hizmetin ifasıyla doğrudan ilgili ve gerekli olması.</li>
+  <li>Sağlık verileri (amaç 5): KVKK md. 6/3-(a), açık rızan. Uyku ve antrenman için rızanı, Uyku takibi sayfasında "Sağlık kayıtlarına izin ver"e ya da FİTNESS kartındaki izin düğmesine dokunup Health Connect izin ekranında uyku ya da antrenman iznini vererek verirsin. İlaç hatırlatıcı için rızanı, "Düzenli kullandığım ilaç var" anahtarını açıp ilacını kendin yazarak verirsin. İkisini de istediğin an geri alabilirsin: izni Health Connect ayarlarından, ilaç hatırlatıcıyı anahtarı kapatıp ilaçlarını silerek. Rıza vermemen uygulamanın öteki özelliklerini kullanmana engel değildir.</li>
+  <li>Destek e-postalarını yanıtlamak (amaç 10): KVKK md. 5/2-(f), temel hak ve özgürlüklerine zarar vermemek kaydıyla, talebine yanıt verebilmemiz için meşru menfaat.</li>
 </ul>
 
 <h3>Kişisel verilerin aktarılması</h3>
 <ul>
   <li><strong>Yurt içi:</strong> Kişisel verilerin yurt içinde kimseye aktarılmaz.</li>
-  <li><strong>Yurt dışı:</strong> <a href="#tr-internet">Bölüm 3</a>'te sayılan servislere, yalnızca ilgili özelliği kullandığında ve o işin gerektirdiği en az veri gider. Bu servisler İsviçre, Almanya, Macaristan ve Avusturya'dadır. Google, Cloudflare ve (yalnızca paylaştığın Yandex bağlantıları için) Yandex aracılığıyla ABD'de ya da başka ülkelerde de işlenebilir.</li>
-  <li>Ayrıca: Bluetooth yokken saate giden veri Google sunucularından uçtan uca şifreli geçer. Android yedeği açıksa ayar dosyan Google hesabına, yalnızca uçtan uca şifrelenebiliyorsa yedeklenir. Bize yazdığın e-postalar Gmail'de (Google) tutulur.</li>
+  <li><strong>Yurt dışı:</strong> <a href="#tr-internet">Bölüm 3</a>'te sayılan servislere, yalnızca ilgili özelliği kullandığında ve o işin gerektirdiği en az veri gider. Konum, harita ve hava servisleri İsviçre, Almanya, Macaristan ve Avusturya'dadır. Fiyat ve kur servislerinin (Frankfurter, gold-api.com, Binance, ExchangeRate-API) sunucularının hangi ülkede olduğunu doğrulayamadık; ABD'de ya da başka ülkelerde olabilir. Bu servislere konum ya da kimlik bilgisi gitmez; yalnızca varlık kısaltması gider. Veriler ayrıca Google, Cloudflare ve (yalnızca paylaştığın Yandex bağlantıları için) Yandex aracılığıyla ABD'de ya da başka ülkelerde de işlenebilir.</li>
+  <li>Ayrıca: Bluetooth yokken saate giden veri Google sunucularından uçtan uca şifreli geçer. Android yedeği açıksa ayar dosyan ve sürüş defterin Google hesabına, yalnızca uçtan uca şifrelenebiliyorsa yedeklenir. Bize yazdığın e-postalar Gmail'de (Google) tutulur.</li>
   <li>Bu aktarımlar için yeterlilik kararı ya da standart sözleşme yoktur; bu servisler herkese açık, ücretsiz servislerdir. Aktarım yalnızca senin başlattığın ya da açtığın bir özellik için yapılır. Yolları izleyen çizgi için önce sana sorulur; yakındaki mekân adları ayarı kapalı gelir ve sen açmadan çalışmaz.</li>
   <li><strong>Olası riskler:</strong> Bu ülkelerde Türkiye'dekiyle aynı koruma düzeyi bulunmayabilir. Servisler IP adresini ve isteği kendi kurallarına göre kaydedebilir. O ülkelerde hak aramak zor olabilir. İstemezsen ilgili özelliği kullanma ya da kapat; Ritim'in internetsiz özellikleri çalışmaya devam eder.</li>
 </ul>
@@ -498,7 +558,7 @@ Veri sorumlusu temsilcisi yoktur.</p>
 <p>Adil Baştuğ · <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h2 id="tr-grup">15. Deneme sürümü: grup gezisi</h2>
-<p class="note">Bu bölüm yalnızca Ritim'in deneme sürümündeki "Grup gezisi" özelliğini anlatır. Google Play'deki sürümde bu özellik yoktur; o sürüm için yukarıdaki bölümler aynen geçerlidir. Deneme sürümünde bir geziye katılırsan, yukarıdaki "Ritim'in kendi sunucusu yoktur" ve "konumun yalnızca Ritim açıkken okunur" cümlelerinin yerine gezi boyunca bu bölüm geçerlidir.</p>
+<p class="note">Bu bölüm yalnızca Ritim'in deneme sürümündeki "Grup gezisi" özelliğini anlatır. Google Play'deki sürümde bu özellik yoktur; o sürüm için yukarıdaki bölümler aynen geçerlidir. Deneme sürümünde bir geziye katılırsan, yukarıdaki "Ritim'in kendi sunucusu yoktur" cümlesinin ve konumun ne zaman okunduğunu anlatan cümlelerin yerine gezi boyunca bu bölüm geçerlidir.</p>
 <p>Bir grup gezisi kurduğunda ya da bir geziye katıldığında Ritim; konumunu, adını ve yazdıysan telefon numaranı o gezideki üyelere gönderir. Bunu senin onayınla yapar: geziye başlamadan önce ne paylaşılacağını gösterir ve onay kutusunu işaretlemeni ister.</p>
 <ul>
   <li><strong>Ne zaman:</strong> Yalnızca gezi boyunca. Gezi sürerken konumun Ritim ekranda değilken de paylaşılır; bu sırada sürekli bir bildirim görünür. Gezi, rehber bitirince ya da seçilen bitiş saati gelince herkes için kapanır. Paylaşımı bildirimden istediğin an duraklatabilir, geziden istediğin an ayrılabilirsin.</li>
@@ -517,18 +577,21 @@ Veri sorumlusu temsilcisi yoktur.</p>
 <section class="lang" id="en" lang="en">
 
 <h1>Ritim Privacy Policy</h1>
-<p class="meta">Effective date: 28 November 2026 · Last updated: 28 December 2026</p>
+<p class="meta">Effective date: 28 November 2026 · Last updated: 1 January 2027</p>
 
 <p>This policy explains what data the Ritim app processes and how. It covers the Ritim Android phone app, the Ritim Wear OS watch app and the Ritim watch face (package name <code>com.ritim.kadran</code>). Ritim is developed by Adil Baştuğ, an individual developer in Türkiye. In this text, "we" means the developer and "you" means the person using the app. If the Turkish and English texts differ, the Turkish text prevails.</p>
+
+<p class="note">This page describes Ritim 0.16 and later. Finance mode, the medication reminder, workout suggestions, drive distance and fuel cost, navigation that continues in the background, the map on the watch and the place file for Türkiye arrive with 0.16; earlier versions do not have these features or the data processing that belongs to them.</p>
 
 <div class="summary">
   <strong>In short</strong>
   <ul>
     <li>No accounts, no ads. Ritim does not collect usage statistics (analytics) or crash reports.</li>
     <li>Ritim has no server of its own. Your programs, places, location records and other data stay on your phone (and on your watch if you paired one). They never reach us.</li>
-    <li>Your location is read only while Ritim is open. Ritim does not ask for background location and does not check your location while the app is closed.</li>
-    <li>When you use certain features, the minimum data the task needs (usually a location or the text you typed) goes to the open internet services named below. If you don't use those features, nothing is sent.</li>
-    <li>Your calendar and Health Connect (sleep only) are read only. Ritim never writes to, changes or deletes them.</li>
+    <li>Ritim checks your location while the app is open. While the app is closed, location is read automatically only for drive distance: if you tap "Continue" in the "Location for drive distance" window and choose precise location and (on Android 10 and later) "Allow all the time" in the location permission, Ritim collects location data to measure your drive distance when your phone connects to your car's Bluetooth or Android Auto, even when the app is closed or not in use. That location does not leave your phone. If you do not allow it, your location is not checked automatically while the app is closed. In addition, navigation you start yourself and a test drive you start with "Test a drive" keep running in the background, with a notification, until they end.</li>
+    <li>When you use certain features, the minimum data the task needs (usually a location, the text you typed or, in Finance mode, the symbol of the asset you chose) goes to the open internet services named below. If you don't use those features, nothing is sent.</li>
+    <li>Your calendar and Health Connect (sleep and workouts) are read only. Ritim never writes to, changes or deletes them.</li>
+    <li>The medications you enter in the medication reminder stay only on your phone: they are not sent over the internet and are not included in any backup. If you paired a watch, your medication times go to it, with the medicine's name and dose, as part of the day's ring.</li>
     <li>To delete your data, uninstall the app or clear its data.</li>
     <li>We only receive your e-mail if you write to us.</li>
     <li>The group trip of the test version is separate: there your location is shared with the trip members, with your consent and encrypted (see <a href="#en-group">section 15</a>). The Google Play version does not have this feature.</li>
@@ -580,44 +643,70 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 <h3>Location and saved places (optional)</h3>
 <ul>
   <li>If you turn on "Learn from location" or the "Self-learning" mode, Ritim checks your location. It recognises home, work and the places you name. It works out how your day actually went (arriving at and leaving work, time on the road) and learns your working hours.</li>
-  <li>Location is read only while Ritim is open: when you open the app and at intervals while it stays open. Ritim does not ask for background location ("Allow all the time"); your location is not checked while the app is closed.</li>
+  <li>For place recognition, location is read only while Ritim is open: when you open the app and at intervals while it stays open. While the app is closed, your location is not checked for place recognition, arrival times or weather. Background location ("Allow all the time") is requested only for drive distance (see <a href="#en-drive">Driving, car and fuel</a>).</li>
   <li>The name and location of your saved places are stored. If you are connected to a Wi‑Fi network when you save a place, the network name is stored with that place by default; you can turn this off with the "Also recognise it when connected to …" switch in the save window. Android only gives the name of the connected Wi‑Fi network to apps with precise location permission. Ritim uses it only to recognise a saved place.</li>
   <li>When you save or edit a place other than home or work, you can choose why you came there and write a short note in your own words (up to 40 characters). Both are optional and are stored with that place in the settings file. Time spent at a place for which you chose a reason goes onto the ring as a slice of that reason, with the place's name. Your note is shown only on the app's screens (for example in the day's record); it is not sent to the watch or written to the archive of past days.</li>
+  <li>If the country of your Google Play account is Türkiye, Play installs a place file (Overture Maps) together with Ritim. When you save a new place, or at the "Which one are you at?" question, nearby venues are read on your phone from this file; your location is not sent anywhere for this. Google Play installs the file according to your account's country; Ritim does not learn your country.</li>
   <li>The state of the last check is kept in a separate file that is not backed up: which saved place you are at, the location of the last spot where you stopped and when you arrived there, and, if a "Which one are you at?" question is waiting for your answer, its location. This state is renewed at each check and deleted when you turn off learning from location.</li>
   <li>Each check (time, location and which saved place you were at) and the start and end times of your drives are written to a location log. This log is deleted automatically after <strong>35 days</strong>, even if you turn off learning from location. The names of places known from your location and your times there, however, stay in the archive of past days as part of the day's ring for about 14 months (see <a href="#en-past">Past days</a>).</li>
   <li>Daily summary times derived from the log (arriving at and leaving work, leaving and returning home) are kept for 60 days. A list of your last 30 visits (place name and times) is also kept in that same separate file; visits older than 35 days are deleted.</li>
   <li>You can view your location records on the Map tab and, if you want, export them as a GPX file; you choose where the file is saved.</li>
-  <li>During navigation your location is followed only while the app is on screen. Navigation does not start listening to your location in the background, and it stops when the app goes to the background. Routes and navigation history are not stored.</li>
+  <li>Navigation starts only from the app's screen, by your tap, and follows your location until you end it or arrive. If you switch to another app or turn the screen off, navigation continues with an ongoing notification that shows the next turn; you stop it with "End navigation" in the notification. Routes and navigation history are not stored.</li>
 </ul>
 
-<h3>Driving and car (optional)</h3>
+<h3 id="en-drive">Driving, car and fuel (optional)</h3>
 <ul>
-  <li>If you choose your car's Bluetooth, the names of your paired Bluetooth devices are shown in a list. The name and address of the device you choose are stored, and Ritim notices when it connects and disconnects, so a drive starts and ends by itself.</li>
+  <li><strong>My vehicles.</strong> In Travel mode you can describe your vehicles: the vehicle's name, consumption, fuel price and currency. If you choose a Bluetooth device for a vehicle, the names of your paired Bluetooth devices are shown in a list; the name and address of the device you choose are stored. You can also choose your car's Wi‑Fi network; its name is stored. Ritim notices when the device connects and disconnects, so a drive starts and ends by itself. When a starting price is suggested for an electric vehicle, the country is read from the app's language setting or, if that has none, from the country code of your SIM card or the network you are connected to; it is used only on your phone, to pick from a price list that ships with the app, and is not stored or sent.</li>
+  <li><strong>Drive distance: location in the background.</strong> Ritim collects location data to measure your drive distance and calculate fuel cost when your phone connects to your car's Bluetooth or Android Auto, even when the app is closed or not in use. This needs your permission: before the permission screen, Ritim explains it in a separate window called "Location for drive distance" (when you choose a Bluetooth device for a vehicle, or tap the "Allow all the time" button on the Travel mode page). Unless you tap "Continue", the permission is not requested and nothing is measured automatically when your car connects. Measuring needs precise location to be on and (on Android 10 and later) "Allow all the time" to be chosen in the location permission; if either is missing, drives still start and end, only their distance is not measured. The "Recording drive" notification is shown for the whole measurement. Location is read only while the car is connected, stays on your phone and is not sent anywhere. Apart from that, it is read only if you tap "Test a drive": a test drive runs with the same notification until you tap "End drive", and it is not written to the drive log.</li>
+  <li>The route of a drive is not stored: the points you pass are not written down, only the total distance is kept. The counter of the drive in progress (the distance so far and the last measured location) is kept in a separate file that is not backed up and is deleted when the next drive starts at the latest.</li>
+  <li><strong>Drive log.</strong> Each finished drive is written to a log as one line: start and end time, distance (km), which vehicle and the vehicle's average consumption at the time (the value in the vehicle's details; it is not measured during the drive). The log contains no location. Fuel cost is calculated from this log, on your phone. If you have not allowed background location, or precise location is off, drives are still recorded, but without a distance. With "Download log (CSV)" you can write the log to a file in a place you choose, or share it.</li>
+  <li>If you want to see fuel cost in a currency other than your vehicle's, daily exchange rates are fetched from the internet (see <a href="#en-internet">section 3</a>).</li>
   <li>Ritim can also read the Android Auto connection state.</li>
   <li>If you allow it, Ritim turns on your phone's Do Not Disturb mode while driving.</li>
-  <li>This data stays on your phone.</li>
+  <li>This data stays on your phone. Your vehicle details and drive log go only into the encrypted Android backup (see <a href="#en-backup">Backup</a>); if you turn on the map on the watch, the distance driven also goes to your watch (see <a href="#en-watch">Smartwatch</a>).</li>
 </ul>
 
-<h3>Health Connect: sleep (read only, optional)</h3>
+<h3>Health Connect: sleep and workouts (read only, optional)</h3>
 <ul>
-  <li>If you tap "Allow health records" on the Sleep tracking page and grant the permission, Ritim reads the sleep sessions of the last 28 days from Health Connect: only their start and end time and which app wrote the record are used. Even if a record contains sleep stages, they are not used or stored. Ritim reads no Health Connect records other than sleep.</li>
+  <li>If you tap "Allow health records" on the Sleep tracking page and grant the permission, Ritim reads the sleep sessions of the last 28 days from Health Connect: only their start and end time and which app wrote the record are used. Even if a record contains sleep stages, they are not used or stored. Ritim reads no Health Connect records other than sleep and (if you allow it separately) workout sessions.</li>
+  <li>If you also grant the workout permission from the FITNESS card on the Health &amp; fitness page, Ritim reads the workout sessions of the last 28 days: only their start and end time, the type of workout and its title. Routes, heart rate, calories and distance are not read. Ritim finds workouts that fall at the same time on the same days and suggests adding them to your plan; you accept or reject each suggestion. A suggestion you accept is written to your plan as a workout slice (the workout's title may become the slice's name) and goes with your plan into the backup and to your watch. Suggestions you reject are kept in a separate file that is not backed up, so that they are not offered again. Raw workout records are not stored.</li>
   <li>It does this only while the app is open. The purpose is to place your sleep on the ring and show last night's sleep and your usual bedtime and wake-up time. If "Take sleep times from records automatically" is on, the learned times go onto the ring directly; you can turn this option off at any time. When the option is off, moving the sleep time in your plan to your real times is offered as a suggestion, which you apply or reject. If you apply a suggestion, those times are written to your plan and go with your plan into the backup and to your watch. Suggestions you reject are kept in a separate file that is not backed up, so that they are not offered again.</li>
   <li>Raw records are not stored. The short summary derived from them (your usual bedtime and wake-up time, how many nights it is based on, and last night's times) is kept only on your phone, in a separate file that is not included in the Android backup or in the backup file. The sleep slice placed on the ring (its start and end time) is also written, with the day's ring, to the archive of past days; this archive also stays only on your phone, is not backed up and is deleted after about 14 months (see <a href="#en-past">Past days</a>). If you paired a watch, the sleep slice also goes to it with the day's ring (see <a href="#en-watch">Smartwatch</a>).</li>
   <li>Ritim does not write data to Health Connect and does not change or delete records there.</li>
   <li>Ritim checks whether Health Connect is installed and available on your phone. The Sleep tracking page also checks whether nine common health apps that can write sleep records (Samsung Health, Huawei Health, Google Fit, Fitbit, Mi Fitness, Zepp, Garmin Connect, Sleep as Android, Health Sync) are installed on your phone, and shows the installed ones in its "Health apps on this phone" section, with whether they have written sleep records to Health Connect. For this, Ritim looks up only these apps, one by one by name; it does not get the list of all apps on your phone. The result is only shown on screen: it is not stored and is not sent to us or anywhere else.</li>
-  <li>Records read from Health Connect and the sleep times learned from them are not sent to any internet service and are not shared with anyone. They can leave your phone only end-to-end encrypted: the sleep slice goes to your own watch, and a suggestion you apply becomes part of your plan, which goes into the encrypted Google backup with the rest of your plan if Android backup is on. The only exception is a backup file you create yourself: suggestions you applied are written to that unencrypted file with your plan (see <a href="#en-backup">Backup</a>). They are not used for advertising, profiling, or credit, insurance or employment decisions. They are used only for these features shown to you.</li>
-  <li>Ritim is not a medical device. It does not use sleep records to diagnose or treat anything.</li>
-  <li>You can revoke the permission at any time in Health Connect settings.</li>
+  <li>Records read from Health Connect, the sleep times learned from them and the workout suggestions are not sent to any internet service and are not shared with anyone. They can leave your phone only end-to-end encrypted: the sleep slice goes to your own watch, and a suggestion you apply becomes part of your plan, which goes into the encrypted Google backup with the rest of your plan if Android backup is on. The only exception is a backup file you create yourself: suggestions you applied are written to that unencrypted file with your plan (see <a href="#en-backup">Backup</a>). They are not used for advertising, profiling, or credit, insurance or employment decisions. They are used only for these features shown to you.</li>
+  <li>Ritim is not a medical device. It does not use sleep or workout records to diagnose or treat anything.</li>
+  <li>You can revoke the permissions at any time in Health Connect settings; the sleep and workout permissions are separate.</li>
+</ul>
+
+<h3 id="en-meds">Medication reminder (optional)</h3>
+<ul>
+  <li>If you turn on "I take medication regularly" on the Health &amp; fitness page, you can enter your medications: the medicine's name, its strength, the dose you take each time, the times and, if you want, a short note. You enter these yourself; Ritim does not read them from anywhere else.</li>
+  <li>Your medication list is kept on your phone, in a separate file. It is not included in the Android backup, in the backup file or in a phone-to-phone transfer; on a new phone you have to enter it again. It is not sent to any internet service or to us.</li>
+  <li>Each medication time becomes a short health slice on the day's ring. For that reason the medicine's name and dose also appear in these places: in the notification shown at that time (and in the notification on your smartwatch, if your phone sends its notifications there); on the home screen widget and the live wallpaper; in the archive of past days (about 14 months, only on your phone); and, if you paired a watch, on your watch with the day's ring (see <a href="#en-watch">Smartwatch</a>). Medications do not go onto the "Share the day" card.</li>
+  <li>Lock screen: the medicine's name can show on the lock screen. If your phone's lock screen notification setting hides sensitive content, the medication notification only says "Medication time" while the phone is locked; the name and dose appear once you unlock it. If the setting shows notification content, the medicine's name is visible on the lock screen too. If you also use the live wallpaper on the lock screen, the next medicine's name may be visible there as well.</li>
+  <li>The suggestions that appear while you type a medicine's name are read from a list that ships inside the app (the list of licensed medicinal products for human use of the Turkish Medicines and Medical Devices Agency, TİTCK). The search runs on your phone; the name you type is not looked up online.</li>
+  <li>Ritim only reminds. It does not recommend medicines or doses, does not check drug interactions and does not give medical advice. Enter doses and times as your doctor or pharmacist told you.</li>
+  <li>You can delete your medications one by one. If you turn the switch off, your medication times no longer appear on the ring, in notifications or on your watch. Medication slices already written to the archive of past days stay there until the archive expires or you clear the app's data.</li>
+</ul>
+
+<h3 id="en-finance">Finance mode (optional)</h3>
+<ul>
+  <li>If you turn on Finance mode and choose an asset (an exchange rate, gold or a cryptocurrency), Ritim shows its price and chart on the dial, on the home screen widget and on your paired watch.</li>
+  <li>Stored on your phone: the asset and view you chose, the price alarm levels you typed, the last price fetched, for gold the price samples of the last 4 days, the cryptocurrency list (for at most 12 hours) and exchange rates. None of these is included in the Android backup or in the backup file.</li>
+  <li>Price alarm: when the price reaches the level you typed, your phone notifies you once. The notification is created on your phone.</li>
+  <li>To fetch the price, the symbol of the asset you chose is sent to the price services (see <a href="#en-internet">section 3</a>). No other information about you is sent.</li>
+  <li>Ritim has no accounts, wallets or trading. Prices are for information only; they may be delayed or wrong and are not investment advice.</li>
 </ul>
 
 <h3 id="en-past">Past days</h3>
-<p>For the monthly view of the Calendar tab, each day's ring is written every few minutes to an archive of past days on your phone. For each slice its type, name, start and end time are stored. These slices can include your programs, the titles of calendar events added to the ring, the names of places known from your location and your times there (home, work, travel and places you named), and the sleep slice learned from your health records. The archive stays only on your phone: it is not included in the Android backup, in the backup file or in a phone-to-phone transfer, and it is not sent to the watch. Months older than about 14 months are deleted automatically.</p>
+<p>For the monthly view of the Calendar tab, each day's ring is written every few minutes to an archive of past days on your phone. For each slice its type, name, start and end time are stored. These slices can include your programs, the titles of calendar events added to the ring, the names of places known from your location and your times there (home, work, travel and places you named), the sleep slice learned from your health records and, if the medication reminder is on, your medication slices (the medicine's name and dose). The archive stays only on your phone: it is not included in the Android backup, in the backup file or in a phone-to-phone transfer, and it is not sent to the watch. Months older than about 14 months are deleted automatically.</p>
 
 <h3 id="en-card">Share the day</h3>
 <ul>
   <li>If you tap the share icon on the Dial tab, or the "Share the day" button for a day on the Calendar tab, Ritim shows that day's card. You can share the card as an image or a video.</li>
-  <li>The card contains: the day's ring, the names of the types on the ring, the day of the week and the date, the name of the weather or the season, on today's card the temperature (if it was fetched in the last three hours), the time spent at work and the number of saved places you visited that day. You can remove the work time and the number of places from the card.</li>
-  <li>The ring shows only the type (by its colour) and the time of each slice. These slices can come from your programs, your calendar events and the times known from your location. No place names, addresses, locations, maps, program or event titles and no sleep go onto the card.</li>
+  <li>The card contains: the day's ring, the names of the types on the ring, the day of the week and the date, the name of the weather or the season, on today's card the temperature (if it was fetched in the last three hours), the time spent at work, the number of saved places you visited that day and, if the drive log has entries for that day, the distance driven (km) and the time at the wheel. You can remove these four figures from the card.</li>
+  <li>The ring shows only the type (by its colour) and the time of each slice. These slices can come from your programs, your calendar events and the times known from your location. No place names, addresses, locations, maps, program or event titles, no sleep and no medications go onto the card.</li>
   <li>So that the card of a past day can show that day's weather, Ritim keeps the weather code of each day on which it fetched the weather (without a location) on your phone for about 14 months. This record is not included in the backup or in the backup file.</li>
   <li>When you tap "Share", the card is written to a file and Android's share menu opens; you choose who to send it to. Ritim never sends the card anywhere itself. The file stays in the app's cache and is deleted when the next card is written.</li>
   <li>When you open today's card, the weather may be requested (see <a href="#en-internet">section 3</a>).</li>
@@ -625,8 +714,8 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h3>Notifications, widgets and screens</h3>
 <ul>
-  <li>Program, break and calendar notifications are created on your phone. Depending on your Wear OS settings they may also appear on your watch.</li>
-  <li>The home screen widget, live wallpaper, night clock and screen saver show your programs on screen. If you use the live wallpaper on the lock screen, your programs may be visible without unlocking the phone.</li>
+  <li>Program, medication, break, calendar and price alarm notifications are created on your phone. Depending on your Wear OS settings they may also appear on your watch. An ongoing notification is shown while a drive is being measured and while navigation is running.</li>
+  <li>The home screen widget, live wallpaper, night clock and screen saver show your programs (and, if the medication reminder is on, your medication slices) on screen. If you use the live wallpaper on the lock screen, your programs may be visible without unlocking the phone.</li>
 </ul>
 
 <h2 id="en-internet">3. Data sent over the internet</h2>
@@ -646,16 +735,16 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <dl>
     <dt>What is sent</dt><dd>Requests for the map tiles of the area you are looking at. This reveals that area to the service.</dd>
     <dt>To whom</dt><dd>OpenFreeMap, <code>tiles.openfreemap.org</code> (Hyperknot Software Kft., Hungary). OpenFreeMap may use Cloudflare for content delivery. According to OpenFreeMap, its regular logs do not contain IP addresses and are deleted after 7 days.</dd>
-    <dt>When</dt><dd>While the Map tab (including the map of your location records), the pick-on-map screen or the navigation screen is open.</dd>
+    <dt>When</dt><dd>While the Map tab (including the map of your location records), the pick-on-map screen or the navigation screen is open. If the map on the watch is turned on, the watch also requests the tiles of the area it shows while its Travel screen is open (see <a href="#en-watch">Smartwatch</a>).</dd>
   </dl>
 </div>
 
 <div class="svc">
-  <h3>Navigation (walking route)</h3>
+  <h3>Navigation (walking and driving route)</h3>
   <dl>
     <dt>What is sent</dt><dd>The exact location of where you are and of your destination. If you leave the route, it is requested again with your new location.</dd>
     <dt>To whom</dt><dd>FOSSGIS e.V. (Germany) routing services: <code>valhalla1.openstreetmap.de</code>; if it does not respond, <code>routing.openstreetmap.de</code>.</dd>
-    <dt>When</dt><dd>Only when you pick a destination and start navigation.</dd>
+    <dt>When</dt><dd>Only when you pick a destination and start navigation, and when you leave the route while navigation is running (also while the app is in the background).</dd>
   </dl>
 </div>
 
@@ -682,7 +771,7 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <dl>
     <dt>What is sent</dt><dd>The location of the place you are about to save.</dd>
     <dt>To whom</dt><dd>First Photon, <code>photon.komoot.io</code> (komoot, Germany). If it does not respond, the OpenStreetMap Overpass services: <code>overpass-api.de</code> (FOSSGIS, Germany) and, if that does not respond either, <code>overpass.kumi.systems</code> (Private.coffee, Austria).</dd>
-    <dt>When</dt><dd>If you turned on "Get place names from OpenStreetMap", when you save a new place other than home or work, or answer "Which one are you at?". Nothing is sent while the setting is off.</dd>
+    <dt>When</dt><dd>If you turned on "Get place names from OpenStreetMap", when you save a new place other than home or work, or answer "Which one are you at?". Nothing is sent while the setting is off. If the place file for Türkiye is on your phone (see <a href="#en-device">section 2</a>), nearby venues are listed from that file even while the setting is off; nothing is sent for this.</dd>
   </dl>
 </div>
 
@@ -704,6 +793,24 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   </dl>
 </div>
 
+<div class="svc">
+  <h3>Finance mode: prices</h3>
+  <dl>
+    <dt>What is sent</dt><dd>The symbol of the asset you chose (for example a currency pair or the ticker of a cryptocurrency). For gold the same request is always made (the US dollar price of an ounce of gold); if you chose another currency, the rate of that currency is requested as well. No symbol is sent when the cryptocurrency list is requested. No location, name or account information is sent.</dd>
+    <dt>To whom</dt><dd>Exchange rates: Frankfurter, <code>api.frankfurter.dev</code> (reference rates of the European Central Bank; served through Cloudflare). Gold: gold-api.com, <code>api.gold-api.com</code>. Cryptocurrency: Binance's public market data, <code>data-api.binance.vision</code>.</dd>
+    <dt>When</dt><dd>Only while Finance mode is on and an asset is chosen. Once a minute while the price is on screen. While the app is closed, every 15 minutes, and only if you set a price alarm, your watch is connected, you use the home screen widget or gold is chosen. The cryptocurrency list at most every 12 hours.</dd>
+  </dl>
+</div>
+
+<div class="svc">
+  <h3>Fuel cost: exchange rates</h3>
+  <dl>
+    <dt>What is sent</dt><dd>Only a request for "daily rates against the US dollar". The currency you chose, your vehicle and your location are not sent.</dd>
+    <dt>To whom</dt><dd>The open service of ExchangeRate-API, <code>open.er-api.com</code>.</dd>
+    <dt>When</dt><dd>Only when you display fuel cost in a currency other than your vehicle's, at most every 20 hours.</dd>
+  </dl>
+</div>
+
 <p class="note">Your location itself is determined by Android's location services. If settings such as Google Location Accuracy are on, Google may process data under its own policy. This is outside Ritim's control.</p>
 
 <h2 id="en-watch">4. Smartwatch (Wear OS)</h2>
@@ -712,24 +819,28 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>your day plans and programs, and your special-day date,</li>
   <li>today's calendar events (title and time),</li>
   <li>your watch face design settings,</li>
-  <li>today's computed ring (including home, work and travel slices known from location; the time spent at places for which you chose a reason, and the names of those places; and the sleep slice learned from Health Connect),</li>
-  <li>for the Weather &amp; Season design: the weather code, an approximate latitude (0.1°) and the time of solar noon.</li>
+  <li>today's computed ring (including home, work and travel slices known from location; the time spent at places for which you chose a reason, and the names of those places; the sleep slice learned from Health Connect; and, if the medication reminder is on, your medication slices, that is the medicine's name, dose and time),</li>
+  <li>for the Weather &amp; Season design: the weather code, an approximate latitude (0.1°) and the time of solar noon,</li>
+  <li>if Finance mode is on: the price view of the asset you chose (a ready-made image and a few numbers for its animation),</li>
+  <li>if the map on the watch is turned on, during a drive or navigation: the navigation route, the destination's name and the distance driven.</li>
 </ul>
 <ul>
   <li>The transfer is done by the Google Play services phone–watch data layer. With a Bluetooth connection the data goes directly and encrypted. Without Bluetooth it is relayed through Google's servers with end-to-end encryption. Only the Ritim app on the phone and on the watch can access this data (both are signed with the same key).</li>
   <li>The Ritim watch face (<code>com.ritim.kadran.watchfacepush.ritim</code>) comes with the watch app and is signed with a separate signing key. The watch face has no code and no permissions of its own and does not connect to the internet. Apart from the time and date, it gets what it shows from the Ritim app on the watch.</li>
-  <li>The watch keeps this package only on itself. The Ritim watch app does not connect to the internet and is not backed up.</li>
-  <li>You can stop sending to the watch in Menu › Smartwatch › Sync.</li>
+  <li>The watch keeps this package only on itself; the Ritim watch app is not backed up.</li>
+  <li><strong>Map on the watch.</strong> When you turn on "Open the map screen on the watch while driving" in Travel mode on your phone, a Travel screen with a map opens on the watch during a drive or navigation. The Ritim watch app connects to the internet only while this screen is open: it downloads map tiles from OpenFreeMap (this reveals the area you are looking at to the service; see <a href="#en-internet">section 3</a>) and reads the watch's own location to show where you are on the map and, during navigation, the next turn. The watch does not store its location or send it anywhere, and it stops reading location when the screen closes. The route and distance information are kept only in the watch's memory and are deleted when the drive ends. The watch asks for its own location and notification permission, on the watch, when you turn this setting on; it never asks while you are driving. Outside this screen the Ritim watch app does not connect to the internet and does not read location.</li>
+  <li>You can stop sending to the watch in Menu › Smartwatch › Sync, and turn the map on the watch off with the "Open the map screen on the watch while driving" setting in Travel mode.</li>
   <li>The watch app can also be installed without a phone and then works with a sample day.</li>
 </ul>
 
 <h2 id="en-backup">5. Backup and export</h2>
 <ul>
-  <li><strong>Android (Google) backup.</strong> If Google backup is on, Android puts Ritim's settings file into the backup in your Google account; when you switch phones with a direct transfer, only this file moves to the new phone. This file contains your programs, plans (including sleep suggestions you applied), saved places (name, location, Wi‑Fi name if any, and the reason and note if you added them), the team name and colours you entered for Supporter, your car's Bluetooth name and address, your calendar settings and answers, the titles of notified all-day calendar events (for a few days) and your other settings.</li>
-  <li>Not backed up: the learned sleep times, sleep suggestions you rejected, the location log, the daily summary times, the archive of past days, the road cache, weather data (including the daily weather record) and the share card file.</li>
+  <li><strong>Android (Google) backup.</strong> If Google backup is on, Android puts Ritim's settings file and drive log into the backup in your Google account; when you switch phones with a direct transfer, only this file and the drive log move to the new phone. The settings file contains your programs, plans (including sleep and workout suggestions you applied), saved places (name, location, Wi‑Fi name if any, and the reason and note if you added them), the team name and colours you entered for Supporter, your vehicles (name, consumption, fuel price, currency, Bluetooth name and address, and the car's Wi‑Fi name if any), your calendar settings and answers, the titles of notified all-day calendar events (for a few days) and your other settings. The drive log contains the times, distance, vehicle and consumption of each drive; it contains no location.</li>
+  <li>Not backed up: your medications, the learned sleep times, sleep and workout suggestions you rejected, your choice in Finance mode, your price alarm levels and price records, the location log, the daily summary times, the archive of past days, the counter of a drive in progress, the consent you gave for drive distance, the road cache, exchange rates, weather data (including the daily weather record) and the share card file.</li>
   <li><strong>Encrypted backup only.</strong> Ritim is included in the Google backup only if your phone can encrypt the backup end-to-end. According to Google, this is possible on Android 9 and later with a screen lock; the backup is kept in a hidden private area of your Google Drive. If your phone cannot encrypt the backup (for example, without a screen lock), Ritim's data is not sent to the Google backup. You can turn backup off in your phone's backup settings.</li>
-  <li><strong>Backup file.</strong> If you tap "Create backup file" in Menu › Backup, the same settings file is written as a plain text file to the place you choose. Temporary state of that moment (such as your current location state, a drive in progress and notified calendar events) is not included in this file. Neither are the learned sleep times, the sleep suggestions you rejected or the archive of past days. The file is not encrypted; you decide where to keep it.</li>
+  <li><strong>Backup file.</strong> If you tap "Create backup file" in Menu › Backup, the same settings file is written as a plain text file to the place you choose. Temporary state of that moment (such as your current location state, a drive in progress and notified calendar events) is not included in this file. Neither are your medications, the learned sleep times, the sleep and workout suggestions you rejected, your choice in Finance mode, the drive log or the archive of past days. The file is not encrypted; you decide where to keep it.</li>
   <li><strong>GPX file.</strong> If you export your location records, the file is written unencrypted to the place you choose.</li>
+  <li><strong>Drive log (CSV).</strong> If you tap "Download log (CSV)" in Travel mode, your drive log is written as an unencrypted file to the place you choose; if you tap "Share", Android's share menu opens and you choose who to send it to.</li>
 </ul>
 
 <h2 id="en-us">6. Data that reaches us</h2>
@@ -744,7 +855,9 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
   <li>We don't require an account and we don't show ads.</li>
   <li>We don't use any analytics, tracking, advertising or crash-reporting library.</li>
   <li>We don't sell, rent or share your data with anyone.</li>
-  <li>We don't build profiles from your location, health records or calendar, and we don't use them for advertising.</li>
+  <li>We don't build profiles from your location, health records, medications or calendar, and we don't use them for advertising.</li>
+  <li>We don't recommend medicines or doses, and we don't offer medical advice, diagnosis or treatment.</li>
+  <li>We don't offer trading, we don't hold accounts or wallets and we don't give investment advice. Finance mode only shows prices.</li>
   <li>Ritim currently has no paid features or in-app purchases.</li>
 </ul>
 
@@ -756,17 +869,22 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
     <tr><td>Location log (location checks, drives)</td><td>On the phone, 35 days; not backed up. Place names and times known from location also stay in the archive of past days (below)</td></tr>
     <tr><td>Daily summary times (arriving at and leaving work, leaving and returning home)</td><td>On the phone, 60 days</td></tr>
     <tr><td>Recent visits</td><td>On the phone, in a separate file that is not backed up; last 30 visits, older than 35 days deleted</td></tr>
-    <tr><td>Archive of past days (Calendar tab; each day's ring: programs, calendar events, place names and times known from location, sleep slice)</td><td>Only on the phone, about 14 months; not backed up</td></tr>
+    <tr><td>Archive of past days (Calendar tab; each day's ring: programs, calendar events, place names and times known from location, sleep slice, medication slices)</td><td>Only on the phone, about 14 months; not backed up</td></tr>
+    <tr><td>Your vehicles (name, consumption, fuel price, Bluetooth and Wi‑Fi name)</td><td>On the phone in the settings file, until you change them, clear the app's data or uninstall the app; included only in the encrypted backup</td></tr>
+    <tr><td>Drive log (times, distance, vehicle and consumption of each drive; no location)</td><td>On the phone, until you clear the app's data or uninstall the app (kept for years, for period totals); included only in the encrypted backup</td></tr>
+    <tr><td>Counter of a drive in progress (distance so far and the last measured location)</td><td>On the phone, in a separate file that is not backed up; deleted when the next drive starts at the latest. The route of a drive is never stored</td></tr>
+    <tr><td>Your medications (name, strength, dose, times, note)</td><td>Only on the phone, in a separate file that is not included in any backup; until you delete them or uninstall the app. Medication slices also in the archive of past days (above) and on the watch until the next transfer</td></tr>
+    <tr><td>Finance mode: the asset you chose, alarm levels, last price</td><td>Only on the phone, not backed up; until you change them. Gold price samples 4 days, the cryptocurrency list at most 12 hours, exchange rates until the next update</td></tr>
     <tr><td>Current location state (saved place you are at, last stop, a "Which one are you at?" question waiting for your answer)</td><td>On the phone, in a separate file that is not backed up; renewed at each check, deleted when you turn off learning from location</td></tr>
     <tr><td>Road cache (line that follows roads)</td><td>On the phone; each road segment is deleted 35 days after the last day that used it (like the location records), at most 700 segments</td></tr>
     <tr><td>Your answers to calendar events and the titles of notified all-day events</td><td>On the phone in the settings file, a few days (answers 3 days)</td></tr>
     <tr><td>Health Connect records</td><td>Not stored; the last 28 days are read again each time</td></tr>
     <tr><td>Learned sleep-time summary</td><td>Only on the phone, in a separate file that is not backed up; refreshed at each read. Apart from that, only as the sleep slice of the day's ring: on the watch until the next transfer, in the archive of past days for about 14 months</td></tr>
-    <tr><td>Sleep suggestions you rejected</td><td>Only on the phone, in a separate file that is not backed up; until you clear the app's data or uninstall the app</td></tr>
+    <tr><td>Sleep and workout suggestions you rejected</td><td>Only on the phone, in a separate file that is not backed up; until you clear the app's data or uninstall the app</td></tr>
     <tr><td>Latest weather, approximate location and chosen city</td><td>On the phone, until the next update or until you change it</td></tr>
     <tr><td>Daily weather record (for the share card; only a weather code for each day, no location)</td><td>Only on the phone, in a separate file that is not backed up; about 14 months (430 days)</td></tr>
     <tr><td>Share card file (image or video)</td><td>On the phone, in the app's cache; deleted when the next card is written</td></tr>
-    <tr><td>Package sent to the watch</td><td>On the watch, until the next transfer; deleted when the watch app is removed</td></tr>
+    <tr><td>Package sent to the watch</td><td>On the watch, until the next transfer; deleted when the watch app is removed. The route and distance information of the map on the watch are kept only in the watch's memory and deleted when the drive ends; the watch does not store its own location</td></tr>
     <tr><td>E-mails you send us</td><td>In the developer's mailbox, no later than 1 year after the request is resolved</td></tr>
     <tr><td>Logs of third-party services</td><td>Their own rules apply (Open-Meteo states 90 days, OpenFreeMap states 7 days)</td></tr>
   </tbody>
@@ -774,10 +892,10 @@ E-mail: <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h2 id="en-delete">9. Deleting your data and revoking permissions</h2>
 <ul>
-  <li><strong>One by one:</strong> You can delete saved places and programs inside the app.</li>
+  <li><strong>One by one:</strong> You can delete saved places, programs, medications and price alarms inside the app.</li>
   <li><strong>Everything:</strong> On your phone go to Settings › Apps › Ritim › Storage and clear the app's data, or uninstall the app. All Ritim data on the phone is deleted. For the watch, uninstall Ritim or clear its data on the watch.</li>
   <li><strong>Google backup:</strong> After uninstalling, an old backup may stay in your Google account for a while. You can delete it in your phone's or Google account's backup settings.</li>
-  <li><strong>Permissions:</strong> You can revoke location, calendar, notification and nearby devices permissions in your phone's settings, and health permissions in Health Connect settings, at any time. Only that feature stops.</li>
+  <li><strong>Permissions:</strong> You can revoke location, calendar, notification and nearby devices permissions in your phone's settings, and health permissions in Health Connect settings, at any time. Only that feature stops. To take back background location, change Ritim's location permission in your phone's settings to "Allow only while using the app"; your drives are still recorded, without a distance. You revoke the watch's location permission in the watch's settings.</li>
   <li>The original records in Health Connect and in your calendar do not belong to Ritim. Deleting Ritim does not delete them.</li>
   <li>Logs of requests sent to third-party services are subject to those services' rules; Ritim cannot delete them.</li>
   <li>The only data we hold is your e-mails. Write to us if you want them deleted.</li>
@@ -808,42 +926,44 @@ There is no data controller representative.</p>
 
 <h3>Personal data processed</h3>
 <ul>
-  <li><strong>Location data:</strong> saved places, recent visits, your current location state, the location log, place names and times in the archive of past days, your location during navigation, rounded locations sent to services.</li>
-  <li><strong>Health data (special category):</strong> the start and end times of sleep sessions from Health Connect, the sleep-time summary derived from them, the sleep slice on the ring and in the archive of past days, and sleep times written to your plan through suggestions you applied.</li>
+  <li><strong>Location data:</strong> saved places, recent visits, your current location state, the location log, place names and times in the archive of past days, your location during navigation, the location read while drive distance is measured (not stored; only the total distance and the last location of a drive in progress are kept), the watch's location while the map on the watch is open (not stored), rounded locations sent to services.</li>
+  <li><strong>Health data (special category):</strong> the start and end times of sleep sessions from Health Connect, the sleep-time summary derived from them, the sleep slice on the ring and in the archive of past days, and sleep times written to your plan through suggestions you applied; the times, type and title of workout sessions from Health Connect and the workout slices written to your plan through suggestions you accepted; the medications you enter in the medication reminder (name, strength, dose, times, note) and the medication slices on the ring, on the watch and in the archive of past days.</li>
   <li><strong>Calendar data:</strong> event titles and times.</li>
-  <li><strong>Device and connection data:</strong> Wi‑Fi network name, your car's Bluetooth device name and address, whether Health Connect and the health apps named on the Sleep tracking page are installed (only shown on screen); the IP address seen by services in internet requests.</li>
-  <li><strong>Content you enter:</strong> program, plan and place names, reasons and notes you add to places, your Supporter team name, search text.</li>
+  <li><strong>Driving data:</strong> the start and end times, distance, vehicle and consumption of your drives (the drive log).</li>
+  <li><strong>Device and connection data:</strong> Wi‑Fi network name, your car's Bluetooth device name and address, your car's Wi‑Fi network name, whether Health Connect and the health apps named on the Sleep tracking page are installed (only shown on screen); the IP address seen by services in internet requests.</li>
+  <li><strong>Content you enter:</strong> program, plan and place names, reasons and notes you add to places, your Supporter team name, search text, your vehicle details (name, consumption, fuel price), the asset you chose in Finance mode and your price alarm levels.</li>
   <li><strong>Contact data:</strong> if you write to us, your e-mail address and the content of the correspondence.</li>
 </ul>
 
 <h3>How data is collected</h3>
-<p>What you enter in the app; what is collected automatically, with your permission, through Android's location, calendar, Wi‑Fi, Bluetooth and Health Connect interfaces; and the e-mails you send us. Data in the app is processed on your device by automated means.</p>
+<p>What you enter in the app; what is collected automatically, with your permission, through Android's location, calendar, Wi‑Fi, Bluetooth and Health Connect interfaces (and, while the map on the watch is open, the watch's location interface); and the e-mails you send us. Data in the app is processed on your device by automated means.</p>
 
 <h3>Purposes</h3>
 <ol>
   <li>Showing your daily program on the dial, the home screen widget and your watch, and sending program notifications on time.</li>
   <li>If you want, learning your routine from your location and recognising your saved places.</li>
   <li>If you want, showing the weather on the dial.</li>
-  <li>If you want, providing maps, directions and place search.</li>
-  <li>If you want, placing your sleep times on the ring and suggesting plan times.</li>
+  <li>If you want, providing maps, directions and place search; measuring the duration and distance of your drives and calculating fuel cost.</li>
+  <li>If you want, placing your sleep and workout times on the ring, suggesting plan times and reminding you of the times of the medications you entered.</li>
   <li>If you want, adding calendar events to the ring.</li>
   <li>Sending your program to your paired watch.</li>
   <li>Enabling backup and moving to a new phone.</li>
+  <li>If you want, showing the price of the asset you chose and giving price alarms.</li>
   <li>Answering support requests.</li>
 </ol>
 
 <h3>Legal grounds</h3>
 <ul>
-  <li>Providing the features you ask for (purposes 1–4 and 6–8): KVKK Art. 5(2)(c), processing is directly related to and necessary for performing the service you use.</li>
-  <li>Health data (purpose 5): KVKK Art. 6(3)(a), your explicit consent. You give it by tapping "Allow health records" on the Sleep tracking page and granting the sleep permission on the Health Connect screen, and you can withdraw it at any time. Not giving consent does not stop you from using the rest of the app.</li>
-  <li>Answering support e-mails (purpose 9): KVKK Art. 5(2)(f), our legitimate interest in being able to answer your request, provided it does not harm your fundamental rights and freedoms.</li>
+  <li>Providing the features you ask for (purposes 1–4 and 6–9): KVKK Art. 5(2)(c), processing is directly related to and necessary for performing the service you use.</li>
+  <li>Health data (purpose 5): KVKK Art. 6(3)(a), your explicit consent. For sleep and workouts you give it by tapping "Allow health records" on the Sleep tracking page, or the permission button on the FITNESS card, and granting the sleep or workout permission on the Health Connect screen. For the medication reminder you give it by turning on "I take medication regularly" and entering your medication yourself. You can withdraw either at any time: the permission in Health Connect settings, the medication reminder by turning the switch off and deleting your medications. Not giving consent does not stop you from using the rest of the app.</li>
+  <li>Answering support e-mails (purpose 10): KVKK Art. 5(2)(f), our legitimate interest in being able to answer your request, provided it does not harm your fundamental rights and freedoms.</li>
 </ul>
 
 <h3>Transfers of personal data</h3>
 <ul>
   <li><strong>Within Türkiye:</strong> Your personal data is not transferred to anyone in Türkiye.</li>
-  <li><strong>Abroad:</strong> Only when you use the related feature, the minimum data needed goes to the services listed in <a href="#en-internet">section 3</a>. These services are in Switzerland, Germany, Hungary and Austria. Through Google, Cloudflare and (only for Yandex links you share) Yandex, data may also be processed in the USA or other countries.</li>
-  <li>Also: without Bluetooth, data sent to the watch passes through Google's servers with end-to-end encryption. If Android backup is on, your settings file is backed up to your Google account, only if it can be encrypted end-to-end. E-mails you send us are kept in Gmail (Google).</li>
+  <li><strong>Abroad:</strong> Only when you use the related feature, the minimum data needed goes to the services listed in <a href="#en-internet">section 3</a>. The location, map and weather services are in Switzerland, Germany, Hungary and Austria. We could not verify in which country the servers of the price and exchange-rate services (Frankfurter, gold-api.com, Binance, ExchangeRate-API) are located; they may be in the USA or other countries. No location or identity information goes to these services, only the asset's symbol. Through Google, Cloudflare and (only for Yandex links you share) Yandex, data may also be processed in the USA or other countries.</li>
+  <li>Also: without Bluetooth, data sent to the watch passes through Google's servers with end-to-end encryption. If Android backup is on, your settings file and drive log are backed up to your Google account, only if they can be encrypted end-to-end. E-mails you send us are kept in Gmail (Google).</li>
   <li>These transfers are not covered by an adequacy decision or by standard contractual clauses; these are public, free services. A transfer is made only for a feature you start or turn on. For the line that follows roads you are asked first; the nearby place names setting is off by default and does not work until you turn it on.</li>
   <li><strong>Possible risks:</strong> These countries may not offer the same level of protection as Türkiye. The services may log your IP address and request under their own rules. Enforcing your rights in those countries may be difficult. If you don't want this, don't use or turn off the related feature; Ritim's offline features keep working.</li>
 </ul>
@@ -878,7 +998,7 @@ There is no data controller representative.</p>
 <p>Adil Baştuğ · <a href="mailto:ritimdestek3@gmail.com">ritimdestek3@gmail.com</a></p>
 
 <h2 id="en-group">15. Test version: group trip</h2>
-<p class="note">This section describes only the "Group trip" feature of the test version of Ritim. The version on Google Play does not have this feature; for that version the sections above apply unchanged. If you join a trip in the test version, this section applies during the trip in place of the statements above that "Ritim has no server of its own" and that "your location is read only while Ritim is open".</p>
+<p class="note">This section describes only the "Group trip" feature of the test version of Ritim. The version on Google Play does not have this feature; for that version the sections above apply unchanged. If you join a trip in the test version, this section applies during the trip in place of the statement above that "Ritim has no server of its own" and of the statements about when your location is read.</p>
 <p>When you set up or join a group trip, Ritim sends your location, your name and, if you entered it, your phone number to the members of that trip. It does so with your consent: before the trip starts it shows what will be shared and asks you to tick the consent box.</p>
 <ul>
   <li><strong>When:</strong> Only during the trip. While the trip is on, your location is shared even when Ritim is not on screen; an ongoing notification is shown during that time. The trip closes for everyone when the guide ends it or when the chosen end time arrives. You can pause sharing from the notification at any time, and leave the trip whenever you want.</li>
